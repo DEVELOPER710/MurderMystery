@@ -1,11 +1,18 @@
 import { useEffect, useState } from 'react'
-import { MARK, RANKS, load, save, chosen, stars, shareText } from './game.js'
+import { MARK, RANKS, load, save, chosen, stars, shareText, duration } from './game.js'
+import Menu from './Menu.jsx'
 
-const Badge = ({ name }) => (
-  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full border-2 border-amber-500 font-display text-amber-500">
-    {name.split(' ').map((w) => w[0]).join('')}
-  </span>
-)
+const Badge = ({ name }) => {
+  const hue = [...name].reduce((n, ch) => n + ch.charCodeAt(0), 0) % 360
+  return (
+    <svg viewBox="0 0 40 40" className="h-12 w-12 shrink-0 rounded-full" role="img" aria-label={name}>
+      <rect width="40" height="40" fill={`hsl(${hue} 55% 35%)`} />
+      <circle cx="20" cy="17" r="8" fill="#fde7c7" />
+      <path d="M5 40c1-20 29-20 30 0z" fill="#0f172a" />
+      <path d="M10 13h20M14 13c0-10 12-10 12 0" stroke="#0f172a" strokeWidth="3" fill="#0f172a" />
+    </svg>
+  )
+}
 
 function Briefing({ c }) {
   const b = c.briefing
@@ -112,7 +119,7 @@ function Verdict({ c, submit }) {
   )
 }
 
-function Results({ c, state }) {
+function Results({ c, state, back }) {
   const [msg, setMsg] = useState('Copy Result')
   const n = stars(c, state)
   const text = shareText(c, state)
@@ -124,7 +131,9 @@ function Results({ c, state }) {
       <h2 className="h">{n ? 'Culprit caught' : 'The killer got away'}</h2>
       <p className="text-3xl text-amber-500">{'★'.repeat(n)}{'☆'.repeat(3 - n)} <span className="text-lg">{RANKS[n]}</span></p>
       <pre className="whitespace-pre-wrap border border-slate-700 p-3 font-body">{text}</pre>
+      {state.startedAt && state.finishedAt && <p className="h">⏱️ Solved in {duration(state.finishedAt - state.startedAt)}</p>}
       <button className="btn" onClick={copy}>{msg}</button>
+      <button className="card !text-center" onClick={back}>← Back to case files</button>
       <h3 className="h">Case solution</h3>
       <p>The killer was <b>{c.suspects.find((s) => s.id === c.culprit_id).name}</b>. {c.solution_explanation}</p>
       <h3 className="h">Your 12 questions</h3>
@@ -139,7 +148,7 @@ function Results({ c, state }) {
   )
 }
 
-function Game({ c }) {
+function Game({ c, back }) {
   const [state, setState] = useState(() => load(c))
   const [open, setOpen] = useState(false)
   const count = Object.values(state.picks).reduce((n, a) => n + a.length, 0)
@@ -164,13 +173,13 @@ function Game({ c }) {
   return (
     <main className="mx-auto max-w-[640px] space-y-4 p-4">
       <header className="flex items-center justify-between gap-2 border-b border-slate-700 pb-3">
-        <h1 className="font-display text-2xl">Murder Mystery</h1>
+        <button className="font-display text-xl" onClick={back}>← Cases</button>
         {state.started && !state.result && (
           <button className="card !w-auto pick" onClick={() => setOpen(true)}>Notebook ({count})</button>
         )}
       </header>
 
-      {state.result ? <Results c={c} state={state} /> : !state.started ? (
+      {state.result ? <Results c={c} state={state} back={back} /> : !state.started ? (
         <div className="space-y-4">
           <p className="text-sm text-slate-400">by DEVELOPER710</p>
           <h2 className="h">Case #{String(c.case_number).padStart(2, '0')}: {c.title}</h2>
@@ -185,7 +194,7 @@ function Game({ c }) {
               </div>
             ))}
           </div>
-          <button className="btn" onClick={() => update((s) => ({ ...s, started: true }))}>Begin Interrogation</button>
+          <button className="btn" onClick={() => update((s) => ({ ...s, started: true, startedAt: s.startedAt || Date.now() }))}>Begin Interrogation</button>
         </div>
       ) : (
         <>
@@ -196,7 +205,7 @@ function Game({ c }) {
             </div>
           </div>
           <Interrogation c={c} picks={state.picks} ask={ask} />
-          {count === 12 && <Verdict c={c} submit={(result) => update((s) => (s.result ? s : { ...s, result }))} />}
+          {count === 12 && <Verdict c={c} submit={(result) => update((s) => (s.result ? s : { ...s, finishedAt: Date.now(), result: { ...result, stars: stars(c, { ...s, result }) } }))} />}
         </>
       )}
 
@@ -207,13 +216,31 @@ function Game({ c }) {
 }
 
 export default function App() {
+  const [list, setList] = useState()
   const [c, setCase] = useState()
-  const [error, setError] = useState(false)
+  const [error, setError] = useState('')
+  const [, tick] = useState(0)
+  const get = (f) => fetch(`./cases/${f}`, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject()))
+  const fail = () => setError('The case file didn’t load. Refresh the page to try again.')
+
   useEffect(() => {
-    fetch('./cases/case_01.json')
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then(setCase, () => setError(true))
+    get('index.json').then(setList, fail)
+    const timer = setInterval(() => tick((n) => n + 1), 1000)
+    return () => clearInterval(timer)
   }, [])
-  if (c) return <Game c={c} />
-  return <p className="p-6">{error ? 'The case file didn’t load. Refresh the page to try again.' : 'Opening the case file…'}</p>
+
+  const open = (x) => get(x.file).then((data) => { setCase(data); scrollTo(0, 0) }, fail)
+  if (c) return <Game key={c.case_id} c={c} back={() => setCase()} />
+  const today = new Date().toISOString().slice(0, 10)
+  // case_01 keeps its original id so existing saved progress still works.
+  const released = list?.filter((x) => x.date <= today)
+    .map((x) => ({ ...x, case_id: x.file === 'case_01.json' ? '2026-12-22' : `d-${x.date}` }))
+  return (
+    <main className="mx-auto max-w-[640px] space-y-4 p-4">
+      <h1 className="font-display text-3xl text-amber-500">🕵️ Murder Mystery</h1>
+      {error && <p role="alert">{error}</p>}
+      {released ? <Menu list={released} open={open} /> : <p>Opening the case files…</p>}
+      <footer className="pt-6 text-center text-sm text-slate-500">Murder Mystery • Created by DEVELOPER710</footer>
+    </main>
+  )
 }
