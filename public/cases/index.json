@@ -16,5 +16,23 @@
     "number": 3,
     "title": "The Stolen Symphony",
     "file": "case_2026-12-23.json"
+  },
+  {
+    "date": "2026-12-24",
+    "number": 4,
+    "title": "Echoes in the Observatory",
+    "file": "case_2026-12-24.json"
+  },
+  {
+    "date": "2026-12-25",
+    "number": 5,
+    "title": "Blood on the Vineyard Estate",
+    "file": "case_2026-12-25.json"
+  },
+  {
+    "date": "2026-12-26",
+    "number": 6,
+    "title": "Poison at the Gallery Opening",
+    "file": "case_2026-12-26.json"
   }
 ]

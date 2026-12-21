@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2026-12-24",
+  "case_number": 4,
+  "title": "Echoes in the Observatory",
+  "briefing": {
+    "victim": "Dr. Julian Vance, 52 — Lead Astronomer",
+    "cause_of_death": "Blunt force trauma to the temple from a heavy brass astrolabe at approximately 10:15 PM.",
+    "crime_scene": "Found inside the locked dome observatory. The automated roof mechanism was jammed, and Dr. Vance's research notes on the desk were scattered.",
+    "timeline_anchor": "At 10:10 PM, the observatory's emergency reserve generator automatically kicked in for five minutes, plunging the main telescope hall into darkness."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Dr. Hayes had motive because Julian denied her grant, but she was seen in the courtyard."
+    },
+    {
+      "id": "v_2",
+      "text": "Marcus deliberately jammed the dome's emergency hatch and knew details about the generator switch."
+    },
+    {
+      "id": "v_3",
+      "text": "Chloe manipulated the telescope logs to cover up her missing equipment."
+    },
+    {
+      "id": "v_4",
+      "text": "Marcus knew about the generator's exact timing and unique sound before anyone else could have witnessed it."
+    }
+  ],
+  "correct_verdict_id": "v_2",
+  "solution_explanation": "Marcus claimed he was miles away in the lower valley, yet he specifically described the unique electrical hum of the emergency generator switching on at 10:10 PM—a sound only audible inside the main dome room. Furthermore, Chloe confirmed she saw him climbing the exterior maintenance ladder to the dome roof just before the murder.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Dr. Clara Hayes",
+      "role": "Astrophysics Professor",
+      "relation": "Colleague whose funding was recently redirected by Dr. Vance.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you at 10:15 PM when Dr. Vance was killed?",
+              "answer": "I was in the eastern courtyard calibrating my portable spectrometer under the moonlight.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara claims she was in the eastern courtyard during the murder."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you argue with Julian about the grant money?",
+              "answer": "We disagreed, yes, but academic disputes don't lead to murder. He wanted my project scrapped.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara and Julian had a professional dispute over grant money."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Did you see anyone near the dome around 10:00 PM?",
+              "answer": "I saw Marcus sneaking toward the exterior maintenance ladder carrying a heavy metal toolkit.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Clara saw Marcus heading to the maintenance ladder with a toolkit."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "What did you hear when the generator kicked in at 10:10 PM?",
+              "answer": "Just the loud shudder of the turbine. It always makes a distinct metallic screech.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara noted the generator made a distinct metallic screech."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Did you notice the observatory roof jamming?",
+              "answer": "The automated slit jammed right after the lights flickered. Someone must have blocked the track.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The observatory roof slit was deliberately blocked to trap someone inside."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Were you alone in the courtyard?",
+              "answer": "Chloe walked past me around 10:05 PM carrying her observation logbooks.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Chloe walked past Clara in the courtyard at 10:05 PM."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Could anyone have entered the dome without a keycard?",
+              "answer": "Only by using the manual override lever on the roof hatch, which requires a physical crank.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The dome can be entered via a roof hatch manual crank."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "Did Marcus have a reason to dislike Julian?",
+              "answer": "Julian caught Marcus stealing rare meteorite samples last month and threatened to fire him.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian caught Marcus stealing meteorite samples."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Did you check on Julian after the power came back?",
+              "answer": "No, I stayed outside until the campus security alarms started blaring.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara stayed outside until security alarms sounded."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Marcus Vance",
+      "role": "Lab Technician",
+      "relation": "Distant nephew of the victim; recently reprimanded for theft.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you when the generator started at 10:10 PM?",
+              "answer": "I was down in the lower valley parking lot in my car, listening to the radio.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus claims he was in the lower valley parking lot."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "How did you know about the generator's specific hum?",
+              "answer": "Everyone knows it hums in B-flat right before the backup relays engage in the sub-basement.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus described the generator's precise sub-basement relay sound."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Why did Julian threaten to fire you?",
+              "answer": "It was a misunderstanding over some misplaced rock samples. It was all resolved.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus downplays the dispute over misplaced rock samples."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did you use the maintenance ladder tonight?",
+              "answer": "No way, I'm terrified of heights. I stayed on solid ground the entire evening.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus denies using the maintenance ladder due to a fear of heights."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Were you seen leaving your car in the valley?",
+              "answer": "The automated gate camera logged my car leaving at 9:30 PM and coming back at 10:45 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Gate camera logs Marcus's car leaving at 9:30 PM and returning at 10:45 PM."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "What do you know about the brass astrolabe?",
+              "answer": "It's just a heavy antique sitting on Julian's desk. Why are you asking about it?",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus acknowledges the heavy brass astrolabe on Julian's desk."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Did Chloe see you near the dome?",
+              "answer": "Chloe doesn't know what she's talking about; she was stuck inside her computer lab all night.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus dismisses Chloe's potential observations."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "How was the dome roof hatch jammed?",
+              "answer": "Somebody probably wedged a iron crowbar into the manual gear teeth.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus details how an iron crowbar could jam the dome roof hatch."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Did you have access to the sub-basement generator?",
+              "answer": "All technicians have keycard access to the sub-basement utilities.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus confirms technician keycards grant access to the sub-basement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Chloe Lin",
+      "role": "Graduate Student",
+      "relation": "Dr. Vance's top student working on his stellar mapping project.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you during the 10:10 PM generator blackout?",
+              "answer": "I was inside the computer annex downloading telescope telemetry files.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Chloe was in the computer annex downloading telemetry during the blackout."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did you see anyone acting suspiciously?",
+              "answer": "I saw Marcus climbing up the exterior maintenance ladder toward the dome roof around 10:00 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Chloe witnessed Marcus climbing the exterior maintenance ladder at 10:00 PM."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Were you worried about your thesis review with Julian?",
+              "answer": "Julian loved my thesis! He was going to submit it for publication next month.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Chloe had a positive working relationship with Julian regarding her thesis."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Did you notice anything unusual about the dome roof?",
+              "answer": "The shutter control light was flashing amber, meaning someone manually overrode the gears from the outside.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The dome shutter control light indicated an external manual override."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Did Clara pass by your lab?",
+              "answer": "Yeah, she walked past my window heading toward the courtyard around 10:05 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Chloe confirms Clara was walking near the courtyard at 10:05 PM."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Why were your fingerprints on the telescope eyepiece?",
+              "answer": "Because I was using the telescope earlier in the evening to map sector four.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Chloe's fingerprints on the telescope are explained by her routine usage."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Who else had keys to the private office?",
+              "answer": "Only Julian and Marcus, since Marcus was supposed to clean the office every evening.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Only Julian and Marcus had regular access to clean the private office."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did you hear any scuffling from the dome above?",
+              "answer": "The computer annex is soundproofed; I didn't hear a single thing until the security sirens went off.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The computer annex soundproofing prevented Chloe from hearing any struggle."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Did Julian mention any threats against him?",
+              "answer": "He mentioned someone was trying to sabotage his stellar mapping data, but he didn't name names.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian mentioned data sabotage to Chloe without naming the culprit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Arthur Pendelton",
+      "role": "Facility Director",
+      "relation": "Administrator responsible for observatory budget and maintenance.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when the power tripped?",
+              "answer": "In my administrative office on the ground floor doing quarterly budget reports.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Arthur was in his ground-floor office doing budget reports during the power trip."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Why did the emergency generator trigger?",
+              "answer": "Someone manually flipped the safety breaker switch in the sub-basement corridor.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The emergency generator was triggered by a manual switch in the sub-basement."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Was the observatory budget under review?",
+              "answer": "Julian wanted more funds for telescope repairs, which I had to deny due to university cutbacks.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Arthur denied Julian's requests for additional telescope repair funds."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you see Marcus leave the building?",
+              "answer": "I saw his car leave the parking lot at 9:30 PM, but I didn't see him return.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Arthur saw Marcus's car leave at 9:30 PM."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Who manages the maintenance ladder access?",
+              "answer": "Maintenance staff keep the roof ladder unlocked for emergency repairs.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The roof maintenance ladder is kept unlocked for emergencies."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Did anyone else have access to the sub-basement breaker?",
+              "answer": "Only authorized technicians like Marcus who carry electronic keycards.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Only technicians like Marcus had keycard access to the sub-basement breaker."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Did you notice any missing equipment from the facility?",
+              "answer": "A heavy iron crowbar from the utility closet went missing earlier today.",
+              "clue_type": "key_clue",
+              "notebook_summary": "An iron crowbar was reported missing from the utility closet."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Were you in contact with Julian tonight?",
+              "answer": "We spoke on the intercom at 9:45 PM about the faulty roof seal.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Arthur spoke with Julian via intercom at 9:45 PM."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "What do you think happened to Dr. Vance?",
+              "answer": "It has to be related to the stolen meteorite samples Marcus was caught with.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Arthur suspects the murder ties back to Marcus's stolen meteorite samples."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

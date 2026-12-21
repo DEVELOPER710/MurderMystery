@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2026-12-26",
+  "case_number": 6,
+  "title": "Poison at the Gallery Opening",
+  "briefing": {
+    "victim": "Julian Vance, 45 — Renowned Art Collector and Gallery Owner",
+    "cause_of_death": "Cyanide poisoning ingested via a customized glass of sparkling wine at approximately 8:20 PM.",
+    "crime_scene": "Found slumped in his private back office during the grand unveiling. The office door was unlocked, but the private wine chiller required a personalized four-digit PIN known only to Julian and his closest associates.",
+    "timeline_anchor": "At 8:15 PM, the gallery's overhead track lighting experienced a 2-minute blackout, plunging the main exhibition hall and back office into total darkness until emergency lamps restored visibility at 8:17 PM."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Maya targeted Julian because he was planning to replace her art exhibits with foreign acquisitions."
+    },
+    {
+      "id": "v_2",
+      "text": "Lucas claimed he was in the courtyard during the blackout, yet he inadvertently described the unique interior layout of the private wine chiller."
+    },
+    {
+      "id": "v_3",
+      "text": "Elena slipped into the office during the blackout to steal the master key ring and cover up her embezzlement."
+    },
+    {
+      "id": "v_4",
+      "text": "Lucas used his knowledge of the gallery's fuse box to kill Julian and poison the sparkling wine during the darkness."
+    }
+  ],
+  "correct_verdict_id": "v_4",
+  "solution_explanation": "Lucas claimed he was entirely outside in the courtyard during the 8:15 PM blackout and had never entered the back office. However, he specifically mentioned the customized digital keypad and interior compartment of Julian's private wine chiller—details that are completely invisible from the outside and can only be observed by someone who opened it inside the back office during the blackout.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Maya Lin",
+      "role": "Resident Curator",
+      "relation": "Longtime artistic partner who recently argued with Julian over creative direction.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the lights cut out at 8:15 PM?",
+              "answer": "I was standing right beside the front reception podium greeting late VIP arrivals. Half the crowd saw me when the power died.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Maya was at the front reception podium during the blackout."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you know Julian kept cyanide in his private office?",
+              "answer": "Everyone knew he used minor chemical preservatives for restoring antique frames, but nobody thought he'd drink it.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian used chemical preservatives for restoring antique frames."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Were you arguing with Julian earlier tonight?",
+              "answer": "We had a sharp disagreement about the catalog layout at 7:00 PM, but we patched things up before the doors opened.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Maya argued with Julian over the catalog layout at 7:00 PM."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone approach the back office before the blackout?",
+              "answer": "I saw Lucas walking briskly down the service corridor toward Julian's office around 8:10 PM carrying a silver tray.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Maya saw Lucas heading toward Julian's office with a silver tray at 8:10 PM."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Did you touch the private wine chiller tonight?",
+              "answer": "I don't even know the PIN code for it. Only Julian and Elena handled the refreshments.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Only Julian and Elena supposedly knew the wine chiller PIN code."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Was Elena near the reception desk during the power cut?",
+              "answer": "No, Elena was busy organizing catering trays in the pantry down the hall.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena was in the pantry during the blackout."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Why did your security badge scan near the back office at 8:12 PM?",
+              "answer": "I went to grab extra guest pamphlets from the storage cupboard right next to Julian's office door.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Maya's badge scanned near the storage cupboard at 8:12 PM."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "What was Lucas's relationship with Julian like?",
+              "answer": "Strained. Julian rejected Lucas's sculpture collection last week and threatened to ban him from future shows.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian rejected Lucas's art and threatened to ban him."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Did anyone else have access to the fuse box?",
+              "answer": "Only the gallery maintenance staff, though Lucas used to work as an electrician before becoming an artist.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Lucas has a background working as an electrician."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Lucas Vance",
+      "role": "Exhibiting Sculptor",
+      "relation": "Julian's estranged younger brother and frustrated local artist.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you during the 8:15 PM blackout?",
+              "answer": "I was smoking a cigarette out in the back courtyard, completely away from everyone inside.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Lucas claims he was alone in the courtyard during the blackout."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "How do you know about the private wine chiller inside the office?",
+              "answer": "Everyone knows it has a blue digital keypad and a dual-tier cooling rack inside where he kept his special vintage.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Lucas describes the internal blue digital keypad of the private wine chiller."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Did you trip the gallery's main fuse box?",
+              "answer": "Why would I do that? I don't know the first thing about electrical breaker systems.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Lucas denies knowing how to operate electrical breaker systems."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did Julian review your sculpture collection before the event?",
+              "answer": "Yeah, and he passed on it. Said it didn't fit his high-end aesthetic. Whatever, I'm over it.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Lucas admits Julian rejected his sculpture collection."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Did anyone see you in the courtyard during the blackout?",
+              "answer": "It was pouring rain out there, so nobody else stepped outside. I was totally by myself.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "No witnesses can verify Lucas was in the courtyard due to rain."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Did you enter Julian's office at any point tonight?",
+              "answer": "Never stepped foot in there. I stayed strictly in the main gallery and the courtyard.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Lucas denies ever entering Julian's office tonight."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Why were your fingerprints found on the fuse box cover in the service hallway?",
+              "answer": "I... I walked past the service hallway looking for the restroom earlier and leaned against the wall to tie my shoe.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Lucas claims he leaned against the service hallway wall to tie his shoe."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Did you know Julian's wine chiller PIN?",
+              "answer": "Of course not! He changed all his security codes after our father died.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Lucas claims he did not know the wine chiller PIN code."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "How did you react when the lights went out?",
+              "answer": "I just stood by the courtyard door waiting for the emergency generator to kick in.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Lucas waited by the courtyard door during the power failure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Elena Rostova",
+      "role": "Gallery Assistant & Accountant",
+      "relation": "Trusted employee who managed gallery finances and guest lists.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you when the lights failed at 8:15 PM?",
+              "answer": "I was in the pantry counting spare champagne flutes. Maya walked past and saw me holding a box.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena was counting champagne flutes in the pantry during the blackout."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did you notice any financial discrepancies in the gallery accounts?",
+              "answer": "Julian was a strict boss, but the books were always balanced down to the last penny.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena claims gallery financial books were balanced."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Who knew the PIN code to Julian's private wine chiller?",
+              "answer": "Only Julian himself and me. I had to input it every morning to stock his preferred sparkling mineral water.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena and Julian were the only ones who knew the wine chiller PIN code."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Did you see Lucas near the back office before the blackout?",
+              "answer": "I saw him lingering near the service corridor around 8:10 PM looking very tense and clutching something in his jacket.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena saw Lucas lingering near the service corridor at 8:10 PM."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Did you leave the pantry during the 2-minute blackout?",
+              "answer": "I stayed put because it was pitch black and I didn't want to trip over any equipment.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena stayed inside the pantry during the entire blackout."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Did Julian threaten to fire anyone recently?",
+              "answer": "He mentioned replacing our catering vendor tomorrow, but nobody on staff was getting fired.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian planned to replace the catering vendor the next day."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Why was a small vial of cyanide found in your desk drawer?",
+              "answer": "It's a replica prop left over from our last avant-garde art installation last month! Check the property tag on it.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The vial in Elena's desk was a tagged prop from a past art installation."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did you share the wine chiller PIN with anyone?",
+              "answer": "Never. Julian would have fired me on the spot if I gave that code out to outsiders.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena never shared the wine chiller PIN with outsiders."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Did you hear the fuse box click when the power went out?",
+              "answer": "Yes, it's right outside the pantry. Someone deliberately threw the main breaker lever.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena heard the main breaker lever thrown right outside the pantry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Dr. Marcus Thorne",
+      "role": "Art Critic & Patron",
+      "relation": "Influential critic who had a public falling-out with Julian over a fake painting scandal.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when the lights failed at 8:15 PM?",
+              "answer": "I was examining the central portrait exhibit surrounded by a dozen other guests. Everyone can vouch for my location.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus was surrounded by guests near the central portrait exhibit during the blackout."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did you and Julian resolve your feud over the counterfeit scandal?",
+              "answer": "Publicly, yes. Privately, I was still planning to publish an exposé revealing his shady acquisition methods.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus planned to publish an exposé on Julian's shady acquisition methods."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did you enter the back office tonight?",
+              "answer": "Julian invited me in at 7:45 PM to show me a newly acquired Renaissance sketch.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian invited Marcus into his back office at 7:45 PM."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you notice anything unusual in Julian's office during your visit?",
+              "answer": "He had a glass of sparkling wine poured and sitting on his desk, waiting for a special toast.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian had a glass of sparkling wine waiting on his desk at 7:45 PM."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Did you leave the main hall during the blackout?",
+              "answer": "I didn't move an inch because I hate stumbling around in the dark.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus stayed in the main hall during the blackout."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Did you see Lucas near the office earlier?",
+              "answer": "I saw Lucas arguing with Julian through the open office door around 7:50 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus saw Lucas arguing with Julian through the office door at 7:50 PM."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Why did you keep your distance from Julian during the reception?",
+              "answer": "Professional courtesy. We tolerated each other for the cameras, nothing more.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus maintained professional distance from Julian during the event."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did you notice anyone tampering with the electrical panel?",
+              "answer": "Not directly, but I saw someone wearing a heavy canvas artist's apron heading toward the service corridor right before the lights went out.",
+              "clue_type": "key_clue",
+              "notebook_summary": "A person in a canvas artist's apron headed to the service corridor before the lights failed."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Were you planning to confront Julian tonight about the fake painting?",
+              "answer": "Tonight was for celebration. The exposé was scheduled to drop on Monday morning.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus planned to release his exposé on Monday morning."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

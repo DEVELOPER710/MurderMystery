@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2026-12-25",
+  "case_number": 5,
+  "title": "Blood on the Vineyard Estate",
+  "briefing": {
+    "victim": "Julian Vance, 52 — Wealthy Winemaker",
+    "cause_of_death": "Blunt force trauma to the temple from a heavy bronze winepress lever at approximately 10:20 PM.",
+    "crime_scene": "Discovered inside the locked subterranean tasting cellar. The heavy oak door was bolted from the inside, but a ventilation shaft wide enough for an adult arm leads directly from the adjacent greenhouse.",
+    "timeline_anchor": "A severe thunderstorm knocked out the estate's primary power grid at 10:15 PM, plunging the tasting cellar into total darkness until the automatic backup generator engaged at 10:25 PM."
+  },
+  "culprit_id": "suspect_3",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Marcus engineered the blackout and used his knowledge of the estate's hidden wiring to trap Julian underground."
+    },
+    {
+      "id": "v_2",
+      "text": "Elena slipped through the greenhouse ventilation shaft during the storm to eliminate Julian before he could alter his will."
+    },
+    {
+      "id": "v_3",
+      "text": "Elena claimed she was locked in the main library during the blackout, yet she accidentally mentioned hearing the specific squeak of the greenhouse vent latch."
+    },
+    {
+      "id": "v_4",
+      "text": "Samuel managed to unlock the cellar door remotely, proving he had access despite his alibi."
+    }
+  ],
+  "correct_verdict_id": "v_3",
+  "solution_explanation": "Elena claimed she was trapped inside the main estate library during the entire duration of the 10:15 PM blackout. However, she accidentally revealed she heard the distinct, rusted squeak of the greenhouse ventilation latch being opened—a sound completely inaudible from the sealed library, proving she was actually in the greenhouse near the cellar entrance when the murder took place.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Marcus Vance",
+      "role": "Estate Manager",
+      "relation": "Julian's estranged younger brother who managed day-to-day vineyard operations.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the power failed at 10:15 PM?",
+              "answer": "I was down in the fermentation barn checking the temperature gauges on the new vintage vats.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus was in the fermentation barn during the blackout."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you have access to the subterranean tasting cellar?",
+              "answer": "Only Julian had the master key for the oak door, though I had a key to the surface tool shed right next to the greenhouse.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus had a key to the tool shed next to the greenhouse."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Were you fighting with Julian over vineyard profits?",
+              "answer": "We disagreed on expansion, but he was my brother. I wouldn't kill over a bad harvest.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus and Julian disagreed on vineyard expansion plans."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone near the tasting cellar around 10:15 PM?",
+              "answer": "I saw Elena walking hurriedly toward the greenhouse pavilion just as the storm clouds broke.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus saw Elena heading toward the greenhouse pavilion right before the blackout."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Why was the bronze winepress lever missing from the main floor?",
+              "answer": "Julian kept his prized antique tools wherever he pleased. I didn't notice it missing.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The antique bronze winepress lever was missing."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Can anyone verify your location in the barn?",
+              "answer": "The automated security logs recorded my keycard scanning the barn door at 10:12 PM and 10:30 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Security logs confirm Marcus's presence in the barn during the crime window."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "How did someone bypass the bolted cellar door?",
+              "answer": "The only other way in is the old ventilation shaft connecting the greenhouse to the back of the cellar wall.",
+              "clue_type": "key_clue",
+              "notebook_summary": "A ventilation shaft connects the greenhouse directly to the tasting cellar."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "Did Samuel visit the estate tonight?",
+              "answer": "He arrived around 9:00 PM to review financial documents with Julian in the study.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Samuel arrived at 9:00 PM to review financial documents."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Did you tamper with the estate's main electrical breaker?",
+              "answer": "Why would I? The lightning strike hit the transformer on the north ridge; everyone heard it.",
+              "clue_type": "red_herring",
+              "notebook_summary": "A lightning strike on the north ridge caused the power failure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Samuel Thorne",
+      "role": "Family Attorney",
+      "relation": "Longtime legal counsel who drafted Julian's disputed estate wills.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you when the lights went out at 10:15 PM?",
+              "answer": "I was sitting in the main study organizing my briefcase after wrapping up my meeting with Julian.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Samuel was in the main study during the blackout."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Did Julian make any changes to his will tonight?",
+              "answer": "He intended to, but he was murdered before I could witness his signature on the new document.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian intended to sign a new will tonight."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Could anyone hear sounds from the cellar inside the study?",
+              "answer": "Not a chance. The study is on the opposite wing of the manor, heavily soundproofed.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The study is heavily soundproofed and located on the opposite wing."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did you leave the study at any point during the evening?",
+              "answer": "I stepped out briefly around 9:45 PM to fetch a glass of water from the pantry.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Samuel stepped out to the pantry at 9:45 PM."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Who stood to gain the most from Julian's existing will?",
+              "answer": "Elena, his fiancée. She was set to inherit the entire vineyard estate upon his passing.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena stood to inherit the entire estate under Julian's current will."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Did you notice anything unusual about the study windows?",
+              "answer": "The storm blew one shutter wide open right when the thunder rolled.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The storm blew a study shutter open during the thunder."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Did you see Elena enter the manor tonight?",
+              "answer": "She came in through the conservatory entrance around 10:00 PM looking quite agitated.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena entered the conservatory at 10:00 PM looking agitated."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Were you aware of the ventilation shaft leading to the cellar?",
+              "answer": "I drew up the original architectural blueprints years ago, so I know every brick in this house.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Samuel knows about the ventilation shaft from architectural blueprints."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Why are your legal files missing from Julian's desk?",
+              "answer": "I packed them into my briefcase before the power failed; I wasn't leaving them out in the dark.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Samuel packed his legal files into his briefcase before the power cut."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Elena Rostova",
+      "role": "Botanist & Julian's Fiancée",
+      "relation": "Resident botanist at the estate engaged to marry Julian next month.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you when the power cut out at 10:15 PM?",
+              "answer": "I was locked inside the main estate library reading by emergency candlelight until the backup generator kicked in.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena claims she was locked inside the main library during the blackout."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did you know Julian was planning to alter his will?",
+              "answer": "Our relationship was wonderful; why would he change anything?",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena denies knowing about any changes to Julian's will."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Did you visit the greenhouse this evening?",
+              "answer": "Not after sunset. The tropical specimens are sensitive, so I locked up the greenhouse at 8:00 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena claims she locked the greenhouse at 8:00 PM."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "How did you react when you heard about Julian's murder?",
+              "answer": "I was devastated! Marcus came running from the barn and told us the dreadful news.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus informed Elena of the murder."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "If you were in the library, how did you hear the greenhouse vent latch squeak?",
+              "answer": "I... I meant I heard the wind rattling the greenhouse glass from across the courtyard!",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena stumbles and changes her story about hearing the greenhouse sounds."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Why were your gardening gloves found near the tasting cellar door?",
+              "answer": "I left them on the potting bench outside earlier today; someone must have moved them.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena's gardening gloves were found near the tasting cellar."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Did you have a key to the greenhouse ventilation grate?",
+              "answer": "Everyone on the botanical staff has one, but it was bolted shut from the inside.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Botanical staff have keys to the greenhouse ventilation grate."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did you speak with Samuel before the blackout?",
+              "answer": "I passed him in the hallway around 10:00 PM on my way upstairs to change my shoes.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena passed Samuel in the hallway at 10:00 PM."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Why did Julian's financial advisor visit today?",
+              "answer": "That's a business matter between Julian and Samuel; I didn't pry into their meetings.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena claims ignorance regarding Julian and Samuel's business."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Dr. Clara Sterling",
+      "role": "Vineyard Consultant",
+      "relation": "Visiting soil scientist hired to evaluate the estate's southern acreage.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you during the 10:15 PM blackout?",
+              "answer": "Working in the guest cottage sorting soil samples under a battery-powered desk lamp.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara was in the guest cottage working during the blackout."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did you hear any disturbances from the main manor house?",
+              "answer": "Just the thunder rolling across the hills and the wind howling through the courtyard.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Clara heard thunder and howling wind, but no indoor noises."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "What was your professional relationship with Julian?",
+              "answer": "Strictly contractual. He hired me to test the soil ph levels for the new grape clones.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara was hired for professional soil testing."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you leave the guest cottage at all last night?",
+              "answer": "Not once after dinner. I went straight to my room around 9:00 PM and stayed put.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara stayed in the guest cottage after 9:00 PM."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Did you notice anyone walking around the grounds in the storm?",
+              "answer": "I saw someone with a lantern heading toward the greenhouses around 9:30 PM, but I couldn't make out who it was.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Clara saw a person with a lantern heading toward the greenhouse at 9:30 PM."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Why was your soil testing kit left in the tasting cellar?",
+              "answer": "Julian asked me to test some sediment samples from the old wine casks yesterday afternoon.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara's testing kit was in the cellar for cask sediment analysis."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Did you know about the ventilation shaft connecting the greenhouse to the cellar?",
+              "answer": "I noticed it on the property map in the guest binder, but it's far too narrow for a grown person to fit through easily.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara saw the ventilation shaft noted in the guest property binder."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did Marcus or Samuel visit the guest cottage tonight?",
+              "answer": "Neither of them came near my cottage. I was completely alone.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara confirms she was alone without visitors in her cottage."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Did Elena seem stressed when you spoke to her yesterday?",
+              "answer": "She mentioned feeling insecure about her position on the estate, but nothing alarming.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena felt insecure about her position on the estate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
