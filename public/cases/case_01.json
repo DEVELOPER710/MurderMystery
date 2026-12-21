@@ -1,0 +1,378 @@
+{
+  "case_id": "2026-12-22",
+  "case_number": 1,
+  "title": "Last Call at SkyLounge",
+  "briefing": {
+    "victim": "Vikramaditya 'Vik' Verma, 38 — Nightclub Owner",
+    "cause_of_death": "Blunt force trauma to the back of the head from a heavy crystal decanter at approximately 11:40 PM.",
+    "crime_scene": "Found behind the locked door of his private VIP office on the top floor. The office safe was untouched, and the only spare keycard went missing from the reception desk at 11:25 PM.",
+    "timeline_anchor": "At 11:35 PM, the club's main power tripped for 3 minutes, disabling CCTV cameras and electronic hallway locks until the backup generator kicked in at 11:38 PM."
+  },
+  "culprit_id": "suspect_4",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Rhea had the spare keycard and needed to destroy the debt ledger inside Vik's office."
+    },
+    {
+      "id": "v_2",
+      "text": "Kabir sabotaged the breaker box to cut the CCTV and used the manager's master override to enter."
+    },
+    {
+      "id": "v_3",
+      "text": "Nikhil slipped upstairs during the blackout to stop Vik from firing him and exposing his theft."
+    },
+    {
+      "id": "v_4",
+      "text": "Ananya claimed she was on the terrace, yet she knew details about the blackout and tripped the breaker from the storage corridor."
+    }
+  ],
+  "correct_verdict_id": "v_4",
+  "solution_explanation": "Ananya claimed she was isolated on the outdoor terrace during the 11:35 PM blackout, yet she accidentally revealed she heard the basement generator switch click—something only audible from the indoor service corridor next to the breaker room and Vik's office. Furthermore, other suspects confirm she was missing from the terrace before the lights went out.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Rhea Kapoor",
+      "role": "Event Manager",
+      "relation": "Business partner who owed Vik ₹15 Lakhs after a failed music festival.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the power went out at 11:35 PM?",
+              "answer": "At the main bar arguing with the DJ about his volume. Half the staff saw me standing right under the neon sign when it died.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Rhea claims she was at the main bar during the 11:35 PM blackout."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you take the spare office keycard from reception?",
+              "answer": "I took it at 11:25 PM to put guest passes inside Vik's office, yes—but I dropped it straight into the mail slot under his door because he wasn't there.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Rhea took the spare keycard at 11:25 PM and slid it under Vik's office door."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Were you threatening Vik over the ₹15 Lakh debt?",
+              "answer": "Other way around! Vik was threatening to sue me tomorrow morning if I didn't sign over my share of the club.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Vik was planning to sue Rhea the next morning over a ₹15 Lakh debt."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone heading toward the VIP stairs before 11:35 PM?",
+              "answer": "I saw Ananya walking briskly away from the outdoor terrace toward the service hallway around 11:30 PM. She looked furious.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Rhea saw Ananya leave the terrace toward the service hallway at 11:30 PM."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "How do you know the crystal decanter was the murder weapon?",
+              "answer": "Wait—I didn't say anything about a decanter! That heavy thing sits on Vik's desk for show; he never even drank scotch.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Rhea knew about the crystal decanter on Vik's desk."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Was Nikhil behind the bar the whole time?",
+              "answer": "Pretty much. He was busy restocking ice right next to me until the lights cut out.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Rhea confirms Nikhil was restocking ice at the main bar right before the blackout."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Why did your wristband scan near the VIP corridor at 11:26 PM?",
+              "answer": "Like I said, that's when I walked up to slide the spare keycard under Vik's door. I went straight back down to the bar.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Rhea's wristband scanned at the VIP corridor at 11:26 PM."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "What was Ananya's relationship with Vik really like?",
+              "answer": "Toxic. Vik told me yesterday he was cutting her off financially and changing the club's locks today.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Vik planned to cut Ananya off financially and change the locks."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Could Kabir have reached the VIP floor without scanning in?",
+              "answer": "Only through the dusty maintenance stairwell behind the breaker box—nobody ever uses that door.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "A maintenance stairwell behind the breaker box leads directly to the VIP floor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Kabir Menon",
+      "role": "Head of Security",
+      "relation": "Ex-bouncer promoted by Vik; recently caught skimming cash from VIP table bookings.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Why did the CCTV cameras go offline during the blackout?",
+              "answer": "Cheap wiring. The backup battery on the DVR fried last week, so when the main breaker tripped at 11:35 PM, everything went blind for three minutes.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Kabir explains the CCTV battery was dead, causing cameras to fail during the blackout."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Where were you between 11:30 PM and 11:45 PM?",
+              "answer": "At the ground-floor entrance dealing with two rowdy guests. The street-side traffic camera across the road probably caught me standing outside.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Kabir was outside the ground-floor entrance handling rowdy guests during the blackout."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Who else knew how to trip the main breaker box?",
+              "answer": "Anyone who worked here over a month. You just pull the big red lever in the service corridor—and you can hear the loud relay clunk right outside the door.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Tripping the breaker in the service corridor produces a loud relay clunk audible nearby."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did Vik confront you about the missing VIP table cash?",
+              "answer": "Yeah, at 10:00 PM. He docked my pay for two months, which sucks, but at least I kept my job.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Vik docked Kabir's pay for skimming cash instead of firing him."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Did you check the VIP office door after the power returned?",
+              "answer": "I went up at 11:45 PM when Vik didn't answer his radio. The door was locked from the outside, and the spare keycard was lying on the carpet just inside the door.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Kabir found the spare keycard lying on the carpet inside Vik's locked office."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Was the outdoor terrace door locked during the blackout?",
+              "answer": "No, fire code keeps the terrace latch magnetic-free. Anyone on the terrace can walk straight into the service corridor.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The outdoor terrace connects directly to the indoor service corridor without a lock."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Did you see Rhea near the main bar during the blackout?",
+              "answer": "Couldn't miss her—she was yelling at the DJ using her phone flashlight while I was by the front doors.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Kabir confirms Rhea was at the main bar during the blackout."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Why were your fingerprints found on the breaker box handle?",
+              "answer": "Because I'm the one who flipped it back on at 11:38 PM after running in from the front entrance!",
+              "clue_type": "key_clue",
+              "notebook_summary": "Kabir's prints are on the breaker box because he reset the power at 11:38 PM."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Did Nikhil have access to the VIP floor?",
+              "answer": "Only when delivering bottle service, and his wristband never scanned upstairs tonight.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Nikhil's staff wristband never scanned on the VIP floor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Nikhil Joshi",
+      "role": "Head Bartender",
+      "relation": "Vik's younger cousin who was secretly selling diluted liquor to pocket the difference.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Did you leave the bar at any point around 11:35 PM?",
+              "answer": "Not for a second. When the lights went out, I stayed guarding the cash register so nobody grabbed tips in the dark.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Nikhil stayed guarding the bar register during the 3-minute blackout."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did you serve Ananya any drinks tonight?",
+              "answer": "She ordered a tonic water at 11:15 PM and said she was going to the terrace for fresh air—but I saw her empty glass sitting near the service corridor at 11:32 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Nikhil found Ananya's empty glass near the service corridor at 11:32 PM."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Why did Vik call you into his office at 9:30 PM?",
+              "answer": "He tasted a watered-down vodka bottle and chewed me out. Embarrassing, sure, but we're family—he wouldn't press charges.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Vik scolded Nikhil earlier for watering down liquor."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Could you hear the generator switch from the main bar?",
+              "answer": "Impossible. Even with the music dead, the crowd was screaming too loud to hear anything from the service corridor.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Crowd noise made it impossible to hear the breaker/generator click from the bar or terrace."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Did you see Kabir leave the building before the blackout?",
+              "answer": "Yeah, he walked past the bar toward the front exit around 11:30 PM with his flashlight out.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Nikhil saw Kabir heading to the front exit at 11:30 PM."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Why was a bar towel with blood found in your ice bin?",
+              "answer": "I sliced my thumb opening a tonic crate at 10:45 PM! Check my left hand, there's still a bandage on it.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The bloody bar towel came from Nikhil cutting his thumb on a crate."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Who had a key to the maintenance stairwell?",
+              "answer": "Vik kept a physical brass key on his keyring—and Ananya always borrowed his car keys and keyring whenever she went upstairs.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Ananya frequently had access to Vik's keyring, which held the maintenance stairwell key."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did Rhea leave the bar area during the blackout?",
+              "answer": "No, she literally grabbed my shoulder when the lights cut out because she thought the DJ blew a fuse.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Nikhil confirms Rhea was right next to him when the lights went out."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Were you planning to quit tonight?",
+              "answer": "I was actually asking Kabir if I could transfer to his security team next month.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Nikhil was looking to transfer to the security team."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Ananya Deshmukh",
+      "role": "Interior Designer & Vik's Fiancée",
+      "relation": "Designed SkyLounge; recently discovered Vik was secretly transferring the club's lease solely into his own name.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when the club lost power at 11:35 PM?",
+              "answer": "Out on the open-air terrace all by myself from 11:15 PM until midnight. I only realized the power cut when I heard the breaker relay clunk inside and saw the patio fairy lights go dark.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Ananya claims she was on the outdoor terrace, yet says she heard the indoor breaker relay clunk."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did you know Vik was cutting you out of the club's lease?",
+              "answer": "What? No, that's ridiculous. We were literally picking wedding venues last week.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Ananya denies knowing Vik was removing her from the club's lease."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did you see anyone on the terrace between 11:15 PM and midnight?",
+              "answer": "Nobody came out there at all. It was chilly, so everyone stayed inside dancing.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "No witnesses can confirm Ananya was on the terrace."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Why did you leave your tonic glass near the service corridor at 11:32 PM?",
+              "answer": "I... I stepped inside for ten seconds to use the washroom near the hallway, then went straight back out to the terrace!",
+              "clue_type": "key_clue",
+              "notebook_summary": "Ananya admits stepping into the service corridor right before the blackout."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Did you have Vik's personal keyring tonight?",
+              "answer": "I borrowed his car key around 9:00 PM to grab my shawl from his SUV, and I left the whole ring on his office desk before the party started.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Ananya claims she left Vik's keyring on his office desk earlier."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "How did you react when you heard Vik was dead?",
+              "answer": "I was devastated! Kabir came out to the terrace around midnight and told me there had been an accident.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Ananya claims she stayed on the terrace until midnight."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "If you were on the terrace, how did you hear the breaker relay clunk?",
+              "answer": "I meant—the music stopped so suddenly! You could feel the bass cut out from anywhere in the building.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Ananya backtracks nervously when confronted about hearing the breaker relay."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did you ever go up to Vik's VIP office after 11:00 PM?",
+              "answer": "Never. My wristband didn't even scan on the VIP floor tonight—check the logs!",
+              "clue_type": "red_herring",
+              "notebook_summary": "Ananya points out her wristband never scanned at the VIP door (ignoring the maintenance stairs)."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Who do you think wanted Vik dead?",
+              "answer": "Rhea, obviously. She owed him lakhs of rupees and had the spare keycard from reception.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Ananya tries to frame Rhea using the spare keycard."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
