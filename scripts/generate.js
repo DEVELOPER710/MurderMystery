@@ -30,7 +30,7 @@ Do not reuse these titles: ${list.map((x) => x.title).join('; ')}`
 }
 
 let fails = 0
-while (list.filter((x) => x.date > today).length < BUFFER && fails < 3) {
+while (list.filter((x) => x.date > today).length < BUFFER && fails < 10) {
   try {
     const c = await generate()
     const last = list.at(-1).date
@@ -45,6 +45,6 @@ while (list.filter((x) => x.date > today).length < BUFFER && fails < 3) {
     fails++
     console.error(e.message)
   }
-  await new Promise((r) => setTimeout(r, 10000))
+  await new Promise((r) => setTimeout(r, 30000))
 }
 if (fails) process.exitCode = 1
