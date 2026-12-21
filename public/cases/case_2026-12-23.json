@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2026-12-23",
+  "case_number": 3,
+  "title": "The Stolen Symphony",
+  "briefing": {
+    "victim": "Julian Vance, 52 — Maestro and Conservatory Director",
+    "cause_of_death": "Poisoned with aconite mixed into his private post-concert tea at approximately 9:15 PM.",
+    "crime_scene": "Found locked inside his private green room. The tea cup was wiped clean of prints, but a rare vintage silver teaspoon belonging to the orchestra's collection was left beside it.",
+    "timeline_anchor": "At 9:00 PM, the conservatory's automatic fire-suppression test triggered a sudden five-minute water deluge in the backstage loading bay, drawing all backstage staff away from the green room corridors."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Bela poisoned the tea because Julian threatened to expose her forged orchestra credentials."
+    },
+    {
+      "id": "v_2",
+      "text": "Darius took advantage of the loading bay deluge to slip into the green room and laced the tea with aconite from his botanical collection."
+    },
+    {
+      "id": "v_3",
+      "text": "Clara used her master stage key to enter during the applause and slipped the poison into the cup."
+    },
+    {
+      "id": "v_4",
+      "text": "Darius claimed he was securing the loading bay, yet he specifically knew the exact concentration of aconite used and possessed the missing silver teaspoon."
+    }
+  ],
+  "correct_verdict_id": "v_2",
+  "solution_explanation": "Darius claimed he was trapped in the loading bay during the water deluge, but other witnesses saw him leave that area before the alarms sounded. Furthermore, he possessed the rare silver teaspoon from the green room and specialized in cultivating toxic botany like aconite, which he accidentally revealed when discussing the poison's fast-acting properties.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Bela Kovacs",
+      "role": "First Violinist",
+      "relation": "Julian's former star pupil who had a falling out over her performance contracts.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the fire suppression system tested at 9:00 PM?",
+              "answer": "I was tuning my violin in dressing room B, right down the hall from the Maestro.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Bela was tuning in dressing room B during the 9:00 PM system test."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you have a dispute with Julian over your contract?",
+              "answer": "He tried to slash my solo payout by half. Everyone in the orchestra knew he was tightening the budget unfairly.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian slashed Bela's solo payout, causing tension."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Did you see anyone enter Julian's green room around 9:10 PM?",
+              "answer": "I saw Darius carrying a silver tray toward the green room just as the loading bay alarms were ringing.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Bela saw Darius carrying a silver tray toward Julian's green room at 9:10 PM."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you touch the silver teaspoon found at the crime scene?",
+              "answer": "I never touched it. Those antique spoons are locked in the prop master's cabinet anyway.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Antique spoons are supposedly kept locked in the prop cabinet."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Were you alone in dressing room B?",
+              "answer": "Clara dropped by to deliver extra rosin for my bow around 8:50 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara visited Bela in dressing room B at 8:50 PM."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "What was your relationship with Julian really like?",
+              "answer": "Professionally cold. He loved control more than music.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Bela describes Julian as controlling."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Did Darius have a reason to dislike the Maestro?",
+              "answer": "Julian rejected Darius's proposal to feature exotic plant displays on the stage, calling it a distraction.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian rejected Darius's stage plant displays."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "Did you hear the tea being delivered?",
+              "answer": "I heard a knock on his door right after the deluge stopped, but I didn't look out.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "A knock was heard at Julian's door right after the water deluge stopped."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Could anyone else have accessed the poison?",
+              "answer": "Only someone with access to the conservatory's botanical greenhouse.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Access to the conservatory greenhouse was required to get the poison."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Darius Thorne",
+      "role": "Stage Botanist and Groundskeeper",
+      "relation": "Maintains the conservatory's extensive indoor botanical gardens and exotic plant greenhouse.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you during the 9:00 PM water deluge?",
+              "answer": "Trapped in the loading bay! The drainage valve jammed, and I spent five minutes ankle-deep in water trying to clear it.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Darius claims he was clearing a jammed drainage valve in the loading bay."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Do you keep toxic plants in the greenhouse?",
+              "answer": "We have educational specimens, sure, including wolfsbane, but they are strictly monitored under lock and key.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Darius acknowledges wolfsbane is kept in the greenhouse under lock."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Why was your jacket found near the green room corridor?",
+              "answer": "I took it off because it got soaked during the loading bay flood and threw it over a chair.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Darius left his soaked jacket near the green room corridor."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did you have any grievances with Julian?",
+              "answer": "He threatened to rip out my greenhouse budget to buy new brass instruments. Without heat, my rare flowers would die.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian threatened Darius's greenhouse budget to buy brass instruments."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Did anyone see you in the loading bay during the test?",
+              "answer": "Clara walked past the loading bay doors around 9:02 PM and saw me struggling with the drain.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Darius claims Clara saw him in the loading bay at 9:02 PM."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "How do you explain the aconite traces in Julian's cup?",
+              "answer": "Aconite kills within minutes by paralyzing the nervous system. Anyone could have bought it online if they knew chemistry.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Darius displays intimate technical knowledge of aconite's effects."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "How did the rare silver teaspoon end up in your locker?",
+              "answer": "I... I found it on the floor outside the green room while cleaning up after the police left! I just picked it up!",
+              "clue_type": "key_clue",
+              "notebook_summary": "The missing silver teaspoon was found inside Darius's locker."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Did you speak to Julian earlier in the evening?",
+              "answer": "We had a brief word at 8:30 PM about trimming the ivy near his window.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Darius spoke to Julian briefly at 8:30 PM."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Did anyone else have keys to the greenhouse?",
+              "answer": "Only the Maestro and myself. Nobody else goes near the restricted botany wing.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Only Darius and Julian had keys to the restricted botany wing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Clara Sterling",
+      "role": "Stage Manager",
+      "relation": "Coordinates all backstage cues, lighting, and access for the conservatory artists.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you when the fire suppression system malfunctioned?",
+              "answer": "At the main master console on stage right, overriding the sprinkler valves so the stage floor wouldn't warp.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara was at the master console on stage right during the deluge."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did you notice anything unusual backstage?",
+              "answer": "The loading bay doors were propped open with a wedge right when the water started pouring, which shouldn't happen.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The loading bay doors were improperly propped open during the flood."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Did Julian request anything special for his green room tonight?",
+              "answer": "Just his usual Earl Grey tea, delivered by the catering runner at 8:45 PM.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian's tea was delivered by a catering runner at 8:45 PM."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Did you see Darius in the loading bay at 9:02 PM?",
+              "answer": "No. I ran down to the loading bay to check the drainage pumps at 9:02 PM, and Darius wasn't there at all.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Clara confirms Darius was NOT in the loading bay at 9:02 PM."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Do you have a master key to all backstage rooms?",
+              "answer": "Yes, as Stage Manager I carry a master key ring to handle emergencies.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara carries a master key ring."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Were you on good terms with Julian?",
+              "answer": "We worked together for ten years. He could be difficult, but we respected each other's work.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara had a stable working relationship with Julian."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Did anyone ask you for access to the green room tonight?",
+              "answer": "Nobody asked me. The green room door was unlocked anyway because Julian was expecting his tea.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The green room door was left unlocked for the tea delivery."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did you see who took the antique silver teaspoon?",
+              "answer": "I noticed the set was missing one spoon from the prop cart earlier this week. Darius borrowed the cart to move soil bags.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Darius borrowed the prop cart containing the silverware to move soil."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Where were you when the concert ended?",
+              "answer": "Standing right beside the curtain release, ready to bring the orchestra down.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara was at the curtain release when the concert ended."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Marcus Vance",
+      "role": "Composer and Julian's Estranged Brother",
+      "relation": "Wrote symphonies that Julian routinely shelved or refused to conduct.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you during the concert and the subsequent deluge?",
+              "answer": "Sitting in row three of the auditorium listening to the performance, then backstage in the foyer greeting patrons.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus was in the auditorium and foyer during the concert and deluge."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Why did Julian refuse to conduct your latest symphony?",
+              "answer": "He claimed my style was too avant-garde for the conservatory's donors, but it was pure professional jealousy.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian rejected Marcus's symphonies out of alleged jealousy."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did you try to visit Julian in his green room tonight?",
+              "answer": "I knocked on his door at 8:35 PM to hand him my revised score, but he shouted at me to go away.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus knocked on Julian's door at 8:35 PM and was turned away."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you notice anyone tampering with the green room door?",
+              "answer": "I saw someone in green overalls—like the ones Darius wears—sneaking away from the corridor right after my visit.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus saw someone in greenhouse overalls near Julian's door at 8:40 PM."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Were you hoping to inherit Julian's estate?",
+              "answer": "We haven't shared finances in decades. His money goes to the conservatory, not me.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian's estate goes to the conservatory, not Marcus."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Did you speak to anyone in the foyer after the concert?",
+              "answer": "I spoke with several board members about my score until the police sirens started wailing.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus spoke with board members in the foyer until police arrived."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Do you know anything about aconite poisoning?",
+              "answer": "Only what I read in detective novels. It's not something a composer spends time studying.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus claims no technical knowledge of poisons."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did you see Bela or Clara near the green room?",
+              "answer": "Bela stayed in her dressing room the whole time, and Clara was busy running the stage machinery.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus confirms Bela and Clara were occupied elsewhere."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Did Julian mention drinking anything unusual?",
+              "answer": "He always brewed his own special herbal blend before going on stage, but tonight he complained the kettle tasted bitter.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian complained his kettle tasted bitter before the performance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

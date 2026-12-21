@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2026-12-22",
+  "case_number": 2,
+  "title": "Midnight at the Midnight Quill",
+  "briefing": {
+    "victim": "Julian Vance, 45 — Rare Book Collector and Archivist",
+    "cause_of_death": "Blunt force trauma to the head with a heavy brass globe at approximately 10:15 PM inside his private study.",
+    "crime_scene": "The study was locked from the inside with a deadbolt. The only window was painted shut from decades of neglect, and the fireplace flue was too narrow for an adult to pass through. A rare illuminated manuscript lay missing from the desk.",
+    "timeline_anchor": "At 10:10 PM, a localized power surge tripped the archive's old fuse box, plunging the second-floor hallway and Julian's study into total darkness for exactly five minutes."
+  },
+  "culprit_id": "suspect_3",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Beatrice forced her way into the study during the power surge to steal back her mortgaged family letters."
+    },
+    {
+      "id": "v_2",
+      "text": "Dr. Sterling used the secret door behind the bookshelf to slip in and eliminate Julian before his academic fraud was exposed."
+    },
+    {
+      "id": "v_3",
+      "text": "Miles claimed he was at the front desk, but he knew the study's heavy deadbolt was left unlatched and used the blackout to strike."
+    },
+    {
+      "id": "v_4",
+      "text": "Miles knew precise details about the interior lock mechanism and admitted to entering the pitch-dark study when no one else could see."
+    }
+  ],
+  "correct_verdict_id": "v_4",
+  "solution_explanation": "Miles claimed he stayed at the ground-floor reception desk during the blackout, yet he displayed intimate knowledge that Julian's study deadbolt was stuck halfway and successfully slipped inside during the pitch-darkness. Furthermore, multiple witnesses confirmed Miles abandoned the front desk right before the power tripped.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Beatrice Vance",
+      "role": "Socialite & Estranged Sister",
+      "relation": "Needed Julian to return her ancestral jewelry collection held as collateral for a massive gambling debt.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the fuse blew at 10:10 PM?",
+              "answer": "I was standing by the grand staircase arguing with Dr. Sterling about my family's estate papers.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrice was arguing with Dr. Sterling by the grand staircase during the blackout."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you visit Julian in his study earlier that evening?",
+              "answer": "I knocked at 9:50 PM to beg for my jewelry back, but he refused to open the heavy oak door.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice knocked on Julian's study door at 9:50 PM, noting it was shut."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Were you trying to steal the family letters?",
+              "answer": "I didn't need to steal them; I was going to pay him off by Friday morning!",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice claims she intended to pay Julian back by Friday."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone near the second-floor hallway before the lights went out?",
+              "answer": "I saw Miles rushing up the service stairs toward the archives around 10:05 PM looking quite sweaty.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice saw Miles heading up the service stairs toward the archives at 10:05 PM."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "How did you react when the power went out?",
+              "answer": "I tripped over my own heels and dropped my evening purse right on the marble floor.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice dropped her purse on the marble floor during the blackout."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Was Dr. Sterling with you the entire time?",
+              "answer": "He walked away toward the tea room just a minute before the fuse popped.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Sterling left Beatrice's vicinity right before the power failure."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Why was your handkerchief found outside Julian's study?",
+              "answer": "I dropped it earlier when I begged him to open the door. I didn't go back up there.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice claims her handkerchief fell when she knocked earlier."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "Did Julian mention changing his will recently?",
+              "answer": "He told me last week that he was leaving the entire archive to a university museum, cutting us all out.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian planned to leave his entire archive to a museum, disinheriting family."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Could Miles have entered the study without a key?",
+              "answer": "Only if Julian forgot to throw the interior deadbolt all the way.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The study could only be entered without a key if the deadbolt wasn't fully thrown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Dr. Arthur Sterling",
+      "role": "Resident Historian",
+      "relation": "Collaborated with Julian on rare manuscripts; recently caught falsifying provenance records.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Why did the fuse box trip at 10:10 PM?",
+              "answer": "Someone overloaded the circuit by plugging a high-wattage heater into the hallway outlet.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Sterling suggests an overloaded circuit caused the fuse to trip."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Where were you during the 5-minute blackout?",
+              "answer": "In the ground-floor tea room pouring myself a cup of chamomile. Ask the kitchen porter.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Sterling claims he was in the ground-floor tea room during the blackout."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Did Julian threaten to expose your forged provenance records?",
+              "answer": "He was a perfectionist, yes, but we resolved our academic disagreement over afternoon tea.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian and Dr. Sterling had a severe academic disagreement over forgeries."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did you see Miles at the front desk before the lights failed?",
+              "answer": "No, the reception desk was completely empty when I walked past it at 10:08 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dr. Sterling noticed the front reception desk was empty at 10:08 PM."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Did you touch the brass globe on Julian's desk?",
+              "answer": "I haven't set foot in his private study in over a month. My research is strictly in the west wing.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Sterling denies entering Julian's study recently."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Who had access to the master keys?",
+              "answer": "Only Julian and Miles, the archive assistant who manages the front desk and building locks.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Only Julian and Miles possessed building master keys."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Did you hear any commotion from the second floor during the blackout?",
+              "answer": "Just a dull heavy thud right around 10:15 PM, followed by hurried footsteps running down the back hall.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dr. Sterling heard a heavy thud and running footsteps upstairs at 10:15 PM."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Why was your fountain pen found near the study door?",
+              "answer": "I must have dropped it earlier when we were reviewing manuscripts together in the hallway.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Sterling claims his pen fell during an earlier hallway meeting."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Was Beatrice acting suspiciously tonight?",
+              "answer": "She was quite hysterical about her financial ruin, but nothing more than usual.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Sterling confirms Beatrice was hysterical about her finances."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Miles O'Connor",
+      "role": "Archive Assistant & Front Desk Clerk",
+      "relation": "Trusted employee who secretly sold stolen page fragments to black-market dealers.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you when the power cut out at 10:10 PM?",
+              "answer": "I was sitting right at the front reception desk logging evening visitors into the ledger.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Miles claims he was logging visitors at the front desk during the blackout."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did you know Julian discovered page fragments were missing?",
+              "answer": "He mentioned an inventory audit yesterday, but he didn't suspect anyone specific yet.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Miles knew Julian was planning an inventory audit for missing pages."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "How did you manage to get into the locked study?",
+              "answer": "I didn't! The study deadbolt is notoriously stiff, and Julian always threw it completely locked from the inside.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Miles claims Julian always threw the study deadbolt completely locked."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Dr. Sterling said the front desk was empty at 10:08 PM. Is that true?",
+              "answer": "I stepped away for thirty seconds to grab a glass of water from the cooler around the corner!",
+              "clue_type": "key_clue",
+              "notebook_summary": "Miles admits he left the front desk unattended right before the blackout."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Why do you have ink stains on your left cuff?",
+              "answer": "From refilling the fountain pens at the reception desk this afternoon. It's archival blue-black ink.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Miles claims his ink stains came from refilling reception pens."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Did you see Beatrice go upstairs tonight?",
+              "answer": "She marched past reception around 9:45 PM looking like she wanted to murder somebody.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Miles saw Beatrice head upstairs toward Julian's office around 9:45 PM."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "How did you know the deadbolt was stiff if you weren't up there?",
+              "answer": "Everyone in the building knows that old brass lock sticks unless you jiggle it just right!",
+              "clue_type": "key_clue",
+              "notebook_summary": "Miles nervously explains how the stiff deadbolt mechanism works."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did anyone else have keys to the display cases?",
+              "answer": "Only Julian kept the display case keys on his personal key ring.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Miles notes Julian kept display case keys on his personal key ring."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "What were you doing when the lights came back on at 10:15 PM?",
+              "answer": "I was standing right back at the front desk flicking the desk lamp switch to see if power returned.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Miles claims he was at the front desk when the lights came back on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Clara Thorne",
+      "role": "Rare Book Dealer & Investor",
+      "relation": "Had a lucrative contract to purchase the missing illuminated manuscript from Julian.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you during the 10:10 PM blackout?",
+              "answer": "Browsing the ground-floor poetry section by flashlight while waiting for my appointment with Julian.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara was browsing the ground-floor poetry section with a flashlight during the blackout."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did you have a financial agreement with Julian?",
+              "answer": "I put down a substantial deposit for the illuminated manuscript he promised to sell me this week.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara had paid a deposit for the illuminated manuscript."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did you go upstairs to the private study at any point?",
+              "answer": "I stayed on the ground floor the entire evening. The upper archives are strictly off-limits to visitors after hours.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Clara confirms visitors are barred from the upper archives after hours."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you notice anyone acting strangely near the stairs?",
+              "answer": "I saw Miles sneaking down the back service stairs right after the lights flickered back on at 10:15 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Clara saw Miles sneaking down the back service stairs at 10:15 PM."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Why was your business card found on Julian's desk?",
+              "answer": "I handed it to him during our morning meeting to confirm my purchase details.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara left her business card during a morning meeting."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Did you hear Beatrice shouting earlier?",
+              "answer": "Yes, her voice echoed down the stairwell around 9:50 PM. She sounded furious about her jewels.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara heard Beatrice shouting about her jewelry from downstairs."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Did Julian mention backing out of your book sale?",
+              "answer": "Never. He was thrilled about the sale because it funded his archive's new restoration wing.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara claims Julian was happy about their book sale."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did you see anyone else near the front desk?",
+              "answer": "The desk was completely unstaffed when I walked over to ask for a glass of water around 10:08 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Clara confirms the front desk was empty at 10:08 PM."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "What did you do when the police arrived?",
+              "answer": "I cooperated fully and handed over my flashlight and handbag for inspection.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara cooperated with police and submitted to inspection."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
