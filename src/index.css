@@ -1,11 +1,11 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-body { @apply bg-[#0f172a] text-slate-200 font-body; }
+body { background-image: radial-gradient(circle at top, #312e81, #0f172a 60%); @apply min-h-screen bg-[#0f172a] text-slate-200 font-body; }
 button:focus-visible { @apply outline outline-2 outline-amber-400; }
 @layer components {
   .btn { @apply w-full rounded bg-amber-500 px-4 py-3 font-display text-slate-900 transition hover:bg-amber-400 disabled:opacity-40; }
-  .card { @apply w-full border border-slate-700 bg-slate-800/60 p-3 text-left transition; }
+  .card { @apply w-full rounded-xl border border-slate-700 shadow-lg bg-slate-800/60 p-3 text-left transition; }
   .pick { @apply border-amber-500 bg-amber-500/10; }
   .h { @apply font-display text-xl text-amber-500; }
 }
