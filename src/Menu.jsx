@@ -19,7 +19,7 @@ export default function Menu({ list, open }) {
     <div className="reveal space-y-4">
       <Scene />
       <div className="grid grid-cols-3 gap-2 text-center">
-        {[['🔥', streak(saves), 'day streak'], ['📁', solved.length, 'closed'], ['⏳', duration(next), 'to midnight UTC']].map(([icon, v, label]) => (
+        {[['🔥', streak(saves), 'day streak'], ['📁', solved.length, 'closed'], ['⏳', duration(next), 'until next Murder']].map(([icon, v, label]) => (
           <div key={label} className="card !text-center"><div className="h">{icon} {v}</div><div className="text-xs text-slate-400">{label}</div></div>
         ))}
       </div>
