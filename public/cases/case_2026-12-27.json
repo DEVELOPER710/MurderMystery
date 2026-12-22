@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2026-12-27",
+  "case_number": 7,
+  "title": "Midnight at Starlight Manor",
+  "briefing": {
+    "victim": "Julian Vance, 52 — Wealthy Antiquities Collector",
+    "cause_of_death": "Poisoning by a rare aconite-laced brandy consumed in his private study at 11:45 PM.",
+    "crime_scene": "Found slumped over his mahogany desk. The study door was bolted from the inside, and his personal antique glass tumbler showed traces of purple aconite extract.",
+    "timeline_anchor": "At 11:30 PM, the manor's central chandelier short-circuited and plunged the ground floor into darkness for exactly five minutes, prompting all guests to gather in the grand foyer."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Beatrice poisoned the decanter earlier in the evening to protect her inheritance."
+    },
+    {
+      "id": "v_2",
+      "text": "Marcus slipped into the study during the chandelier blackout, poisoned the brandy glass, and locked the door behind him."
+    },
+    {
+      "id": "v_3",
+      "text": "Dr. Aris used his medical access to plant the aconite extract in Julian's private liquor cabinet."
+    },
+    {
+      "id": "v_4",
+      "text": "Marcus claimed he was stuck in the conservatory during the blackout, yet he displayed hyper-specific knowledge of the study's interior layout and possessed the missing skeleton key."
+    }
+  ],
+  "correct_verdict_id": "v_4",
+  "solution_explanation": "Marcus claimed he was trapped in the locked conservatory during the 11:30 PM blackout, yet he accurately described the exact position of the spilled brandy glass on Julian's desk—a detail only visible from inside the locked study. Furthermore, other witnesses placed him near the service corridor right before the lights failed, and he held the estate's unrecorded skeleton key.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Beatrice Vance",
+      "role": "Dutiful Daughter",
+      "relation": "Julian's estranged daughter who stood to inherit the estate's massive debts.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the chandelier shorted out at 11:30 PM?",
+              "answer": "I was standing right beside the grand piano talking to Dr. Aris. Dozens of people saw us when the lights went out.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrice was talking to Dr. Aris by the grand piano during the blackout."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you know your father kept aconite in his private collection?",
+              "answer": "Everyone knew! He kept a vile of it locked in his cabinet as an antique botanical specimen.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian kept a vial of aconite in his private cabinet."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Were you fighting with your father over money?",
+              "answer": "He was about to cut me out of his will to donate everything to a museum. I had every reason to be furious.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian planned to cut Beatrice out of his will."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone near the study corridor before the lights died?",
+              "answer": "I saw Marcus sneaking toward the west wing with a heavy metal ring around 11:25 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice saw Marcus heading toward the west wing at 11:25 PM with a metal ring."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Did you touch the brandy decanter in the study?",
+              "answer": "I never go into his study unless I'm invited. Why would I touch his liquor?",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice denies entering Julian's study."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Who else was in the grand foyer when the lights went out?",
+              "answer": "The entire house staff and half the local gentry were milling about right there.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The grand foyer was crowded when the power cut."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Why did your fingerprints appear on the conservatory door?",
+              "answer": "I went in there earlier to water the winter ferns for the upcoming gala.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice's prints are on the conservatory door from watering ferns."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "Did Marcus have access to the estate's skeleton keys?",
+              "answer": "Only Julian kept them, though Marcus managed the estate accounts and often handled the master ring.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus handled the master ring of keys for estate accounts."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Could Dr. Aris have poisoned your father?",
+              "answer": "Aris was right next to me at the piano; he didn't move an inch.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Aris stayed near the piano with Beatrice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Marcus Sterling",
+      "role": "Estate Manager",
+      "relation": "Trusted employee recently caught embezzling funds from the manor's maintenance budget.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you during the 11:30 PM chandelier blackout?",
+              "answer": "I was locked inside the conservatory checking the fuse box because the storm messed with the greenhouse relays.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus claims he was trapped in the conservatory checking fuses during the blackout."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Did Julian confront you about the embezzled funds?",
+              "answer": "He found out yesterday, but we agreed I would pay it back over six months. There was no bad blood left.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian discovered embezzlement but agreed to a repayment plan."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "How did the study get locked from the inside if Julian was dead?",
+              "answer": "The study has a spring-loaded latch that clicks shut automatically, but the deadbolt can only be thrown by someone standing right outside the heavy oak door using a skeleton key.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The study's deadbolt can be thrown from the outside using a skeleton key."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Why did Beatrice see you heading toward the west wing at 11:25 PM?",
+              "answer": "I was just delivering fresh candles to the upstairs guest rooms before the party really got started.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus claims he was delivering candles to guest rooms."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "How did you know the brandy glass was tipped over on the blotter?",
+              "answer": "Wait—I never said the glass was tipped over! I only heard he died at his desk.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus accidentally revealed intimate knowledge of the crime scene layout."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Were you carrying the master key ring tonight?",
+              "answer": "Julian kept it in his pocket at all times. Nobody else had access to the master set.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus claims only Julian held the master key ring."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Who could have opened the study door during the blackout?",
+              "answer": "Only someone with the physical skeleton key kept in the estate manager's desk drawer.",
+              "clue_type": "key_clue",
+              "notebook_summary": "A spare skeleton key is kept in the estate manager's desk drawer."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Did Dr. Aris leave the grand foyer during the blackout?",
+              "answer": "No, I saw him standing right by the punch bowl as soon as the emergency lights flickered on.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus saw Dr. Aris by the punch bowl when emergency lights came on."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Why is your handwriting on the embezzlement ledger?",
+              "answer": "I handle all the estate bookkeeping, so of course my writing is all over the ledgers.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus's handwriting appears on ledgers due to his bookkeeping duties."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Dr. Aris Thorne",
+      "role": "Family Physician",
+      "relation": "Longtime family friend who prescribed Julian's routine heart medication.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you when the power failed at 11:30 PM?",
+              "answer": "By the grand piano discussing sheet music with Beatrice. We didn't move until the emergency generator kicked in.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Aris stayed by the piano with Beatrice during the blackout."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Could aconite be mistaken for heart medication?",
+              "answer": "Never. Aconite causes rapid cardiac arrest and numbness, whereas Julian's pills were mild beta-blockers.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Aconite and Julian's heart medication have entirely different effects."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Did Julian ask you for any botanical extracts recently?",
+              "answer": "He asked me about toxic garden plants last month out of academic curiosity, but nothing more.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian asked Dr. Aris about toxic garden plants last month."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Did you notice anyone acting strangely before the blackout?",
+              "answer": "Marcus looked quite sweaty and pale when he walked past the library around 11:20 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dr. Aris noticed Marcus looking pale near the library at 11:20 PM."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Were you carrying your medical bag during the party?",
+              "answer": "Always. I carry emergency smelling salts and bandages whenever I attend large gatherings.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Aris brought his medical bag to the party."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Could anyone have stolen poison from your medical bag?",
+              "answer": "It has a combination lock that only I know. It hasn't left my side all evening.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Aris's medical bag remained locked and by his side."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Did you examine Julian's body after he was found?",
+              "answer": "Yes, at midnight. The dilated pupils and cherry-red discoloration strongly pointed to aconite poisoning.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Aris confirmed physical signs of aconite poisoning at midnight."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Who had access to the private study besides Julian?",
+              "answer": "Only Marcus, who kept the spare keys in his desk, and Julian himself.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dr. Aris confirms Marcus had access to the spare study keys."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "What was your relationship with Julian like?",
+              "answer": "We played chess every Tuesday. We had no disputes whatsoever.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Aris and Julian shared a friendly relationship."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Elena Rostova",
+      "role": "Head Housekeeper",
+      "relation": "Loyal employee who managed the manor's daily operations for over two decades.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when the chandelier short-circuited?",
+              "answer": "In the downstairs scullery gathering extra napkins for the banquet tables.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena was in the scullery gathering napkins during the blackout."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did you notice anything unusual about the study door?",
+              "answer": "When I brought Mr. Vance his tea at 11:00 PM, the door was unlocked, but by midnight it was bolted shut.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena confirms the study door was unlocked at 11:00 PM before being bolted shut later."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did you have any disagreements with Julian?",
+              "answer": "He was a demanding employer, but he always paid a fair wage. I had no quarrel with him.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena had a normal working relationship with Julian."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you see Marcus around the west wing tonight?",
+              "answer": "He came into the pantry around 11:25 PM asking for extra keys, claiming he lost his own set.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus asked Elena for extra keys in the pantry at 11:25 PM."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Did you clean the study after the police arrived?",
+              "answer": "Heavens no! The authorities sealed the room immediately.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena left the crime scene untouched."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Was anyone else in the scullery with you?",
+              "answer": "Two of the kitchen maids were helping me fold linens when the lights went out.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Kitchen maids confirmed Elena's location in the scullery."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Who kept the spare keys to the private rooms?",
+              "answer": "Marcus kept the master ring in his office drawer, though I occasionally saw him take the west wing key.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus kept the master ring in his office drawer and handled the west wing key."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did Beatrice visit her father's study tonight?",
+              "answer": "Not that I saw. She stayed near the drawing rooms all evening.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena confirms Beatrice remained in the drawing rooms."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Why was the tea tray missing from the study?",
+              "answer": "I picked it up at 11:10 PM before the party got too loud.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena retrieved the tea tray from the study at 11:10 PM."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

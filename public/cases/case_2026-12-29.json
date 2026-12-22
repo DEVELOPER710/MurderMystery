@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2026-12-29",
+  "case_number": 9,
+  "title": "Murder on the Midnight Express",
+  "briefing": {
+    "victim": "Lord Julian Vance, 62 — Wealthy Industrialist and Collector",
+    "cause_of_death": "Stabbed in the chest with an ornate silver letter opener inside his private sleeper car at approximately 12:15 AM.",
+    "crime_scene": "Found locked inside compartment 4 of the luxury sleeper carriage. The window was bolted shut from the inside, and the compartment door could only be locked using a conductor's mechanical latch.",
+    "timeline_anchor": "At 12:10 AM, the train passed through a long, unlit mountain tunnel, causing all overhead lights in the sleeper carriage to flicker off for three minutes."
+  },
+  "culprit_id": "suspect_3",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Beatrice had motive due to her disinheritance, but lacked the conductor key needed to lock compartment 4 from the outside."
+    },
+    {
+      "id": "v_2",
+      "text": "Dr. Aris had access to medical supplies, yet he was confirmed to be treating a passenger in carriage 2 during the tunnel blackout."
+    },
+    {
+      "id": "v_3",
+      "text": "Marcus claimed he was smoking between carriages, yet he accidentally revealed detailed knowledge about the interior latch of compartment 4."
+    },
+    {
+      "id": "v_4",
+      "text": "Violet attempted to frame Marcus by hiding the silver letter opener in his coat pocket."
+    }
+  ],
+  "correct_verdict_id": "v_3",
+  "solution_explanation": "Marcus claimed he was standing between carriages in the open air during the 12:10 AM tunnel crossing, yet he casually mentioned that compartment 4 was bolted shut using its interior sliding latch—something only visible or testable from *inside* the locked compartment itself. Furthermore, other witnesses place him near the VIP sleeping quarters during the exact time of the murder.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Beatrice Vance",
+      "role": "Daughter & Heir",
+      "relation": "Julian's estranged daughter who was recently cut out of his revised will.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the lights flickered in the tunnel at 12:10 AM?",
+              "answer": "I was sitting in the dining car sipping chamomile tea. The carriage steward served me right before the tunnel hit.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrice was in the dining car during the tunnel blackout."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you know about your father's new will?",
+              "answer": "Everyone knew! He threatened to leave his entire estate to a stray cat foundation if I didn't marry into nobility.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian threatened to disinherit Beatrice over a marriage dispute."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Who had access to the conductor's mechanical door latches?",
+              "answer": "Only the train staff carry the universal latch keys—though Marcus was once a railway porter before working for my father.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Universal door latch keys are held by train staff and former porter Marcus."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see Marcus around midnight?",
+              "answer": "Yes, I saw him walking briskly down the sleeper corridor toward carriage 4 right before the tunnel swallowed the lights.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice saw Marcus heading toward compartment 4 right before the tunnel."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "How do you feel about your father's death?",
+              "answer": "Shocked, obviously. Even if we fought, I didn't want him murdered in his sleep!",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice expresses shock over her father's murder."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Was the dining car crowded during the blackout?",
+              "answer": "Packed. Dr. Aris was sitting right across from me discussing insomnia remedies.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Aris corroborates Beatrice's presence in the dining car."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Did anyone verify your tea order?",
+              "answer": "The junior steward dropped it off at 12:05 AM and stayed until the lights came back on.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "A junior steward verified Beatrice's alibi through the blackout."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "Why was your handkerchief found near the sleeper carriage?",
+              "answer": "I walked past compartment 4 at 11:55 PM to drop off my luggage before dinner.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice dropped her handkerchief near compartment 4 before dinner."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Did Violet have any disputes with Julian?",
+              "answer": "Violet and father argued constantly over the antique collection he purchased from her family under dubious terms.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Violet argued with Julian over a disputed antique collection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Dr. Aris Thorne",
+      "role": "Ship's / Train Doctor",
+      "relation": "Julian's personal physician who prescribed his nightly sedatives.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "What were you doing when the train entered the tunnel?",
+              "answer": "I was administering a sedative to a seasick passenger in carriage 2. The entire procedure took twenty minutes.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Aris was treating a passenger in carriage 2 during the tunnel crossing."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Did Julian take his prescribed sleeping draught tonight?",
+              "answer": "Yes, I handed it to him personally at 11:45 PM. It was strong enough to keep him dead to the world for hours.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Aris gave Julian a strong sleeping draught at 11:45 PM."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Could anyone else access Julian's medicine chest?",
+              "answer": "Only Violet, his executive assistant, who kept the spare medical key for emergency travel injections.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Violet held the spare key to Julian's medical chest."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did you notice anything unusual in the sleeper corridor?",
+              "answer": "Marcus was pacing near carriage 4 right after I finished in carriage 2. He looked extremely jittery.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Aris saw Marcus pacing near carriage 4 after midnight."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Was Julian's health deteriorating?",
+              "answer": "Not physically. His heart was strong, though he complained of severe stress regarding his business partners.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian was in good physical health despite business stress."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Did you hear any scuffle during the tunnel blackout?",
+              "answer": "The train makes a deafening screech in that tunnel. You couldn't hear a gunshot, let alone a scuffle.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Loud tunnel noise made it impossible to hear sounds from inside the compartments."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Who confirmed your patient treatment in carriage 2?",
+              "answer": "The carriage conductor was standing right outside the compartment holding my medical bag.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The conductor confirmed Dr. Aris was busy in carriage 2."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Why were medical gloves found in the corridor waste bin?",
+              "answer": "Standard hygiene protocol after handling a passenger's nausea. I always dispose of them immediately.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Aris discarded medical gloves per standard hygiene protocol."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Did Marcus have any medical training?",
+              "answer": "None at all. He used to handle luggage and maintenance before joining Julian's personal staff.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus has no medical background."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Marcus Vance",
+      "role": "Personal Secretary",
+      "relation": "Adopted nephew and loyal aide who managed Julian's daily correspondence.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you during the 12:10 AM tunnel blackout?",
+              "answer": "I was standing out between carriages 3 and 4 getting some fresh air while smoking a cigarette in the dark.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus claims he was smoking between carriages during the blackout."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did Julian plan to change his will again?",
+              "answer": "He talked about leaving everything to charity, but I didn't care. I earned every penny I was paid.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus claims indifference toward Julian's fluctuating will."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Did anyone see you between carriages?",
+              "answer": "The ticket collector walked past me at midnight just before the train entered the tunnel.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Ticket collector saw Marcus between carriages right before midnight."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "How was compartment 4 locked from the outside?",
+              "answer": "It wasn't locked from the outside! The interior sliding deadbolt was thrown across from the inside before the killer escaped through the ceiling vent.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus accidentally reveals intimate knowledge of the interior deadbolt."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Did you handle Julian's correspondence tonight?",
+              "answer": "Yes, I delivered his final letters to the mail drop at the last station stop before midnight.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus mailed Julian's final letters before midnight."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Were you arguing with Julian earlier?",
+              "answer": "He scolded me for misspelling a client's name, but we resolved it over a glass of wine by 11:30 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus and Julian resolved a minor argument over wine."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Why did you stutter when asked about the compartment door?",
+              "answer": "I didn't stutter! I just assumed how it was locked based on how lord Julian always secures his room at night.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus defensively explains his knowledge of compartment security."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did you ever work as a railway porter?",
+              "answer": "Years ago, yes. That's how I know the layout of these vintage sleeper cars inside and out.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus's past as a railway porter gave him deep knowledge of the carriage layout."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Did Violet speak to you before the blackout?",
+              "answer": "She asked me if I had seen Julian's silver letter opener lying around his desk.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Violet asked Marcus about the silver letter opener before the blackout."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Violet Sterling",
+      "role": "Executive Assistant",
+      "relation": "Trusted employee of 10 years who managed Julian's rare artifact acquisitions.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when the lights went out in the tunnel?",
+              "answer": "I was organizing inventory in the luggage van at the front of the train. It took me five minutes to sort the crates.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Violet was sorting inventory in the front luggage van during the blackout."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Why were you asking about the silver letter opener?",
+              "answer": "Lord Julian asked me to polish it for a museum exhibition tomorrow morning. I went to his compartment at 11:50 PM, but he told me to come back later.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Violet saw Julian alive in his compartment at 11:50 PM."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did you have any disagreements with Julian?",
+              "answer": "None at all. He appreciated my meticulous cataloging of his antiques.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Violet claims a harmonious professional relationship with Julian."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did anyone see you in the luggage van?",
+              "answer": "The baggage handler dropped off two trunks right as the lights flickered off.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "A baggage handler confirmed Violet was in the luggage van."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "How did you react to the news of the murder?",
+              "answer": "I dropped the inventory ledger! It's devastating—he was a brilliant patron of the arts.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Violet reacted with shock and distress."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Did Marcus visit the luggage van tonight?",
+              "answer": "He came down around 11:30 PM to drop off extra luggage tags, then hurried straight back to the sleeper cars.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus visited the luggage van at 11:30 PM before returning to the sleepers."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Did you notice anything missing from Julian's desk?",
+              "answer": "Only the silver letter opener, which disappeared from his blotter right before the murder.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The silver letter opener vanished from Julian's desk."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Could someone enter compartment 4 without a universal key?",
+              "answer": "Only if the occupant opened the door for them willingly—or if someone picked the mechanical latch during the tunnel darkness.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Compartment 4 required either voluntary opening or latch picking during darkness."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Do you suspect anyone of the crime?",
+              "answer": "Marcus seemed unusually desperate about his inheritance status lately, though I have no proof.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Violet suggests Marcus was stressed about his inheritance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

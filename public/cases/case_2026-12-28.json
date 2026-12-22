@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2026-12-28",
+  "case_number": 8,
+  "title": "Midnight at the Neon Masquerade",
+  "briefing": {
+    "victim": "Julian 'Jules' Vance, 42 — Art Collector and Gallery Owner",
+    "cause_of_death": "Stab wound to the chest from a ceremonial silver letter opener at approximately 12:15 AM.",
+    "crime_scene": "Found locked inside his private gallery vault on the second floor. The vault door can only be sealed electronically from the inside or via an override code known only to Julian.",
+    "timeline_anchor": "At 12:10 AM, the gallery's display power short-circuited for 5 minutes, plunging the main exhibition halls into total darkness while emergency lights flickered in the corridors."
+  },
+  "culprit_id": "suspect_3",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Bane had the gallery blueprints and needed to steal back the forged painting before Julian could notify the authorities."
+    },
+    {
+      "id": "v_2",
+      "text": "Silvia used her master key to access the inner hallway and disabled the circuit breaker during the blackout."
+    },
+    {
+      "id": "v_3",
+      "text": "Dante claimed he was locked outside on the patio, yet he accidentally cited the exact flickering pattern of the interior emergency lights."
+    },
+    {
+      "id": "v_4",
+      "text": "Lyra planted the bloody velvet gloves in the cloakroom to frame Dante for the murder."
+    }
+  ],
+  "correct_verdict_id": "v_3",
+  "solution_explanation": "Dante claimed he was stranded outside on the locked patio during the entire 12:10 AM blackout, yet he specifically mentioned noticing the distinct dual-flash pattern of the indoor corridor emergency lights. Because the patio is walled in frosted glass, those interior lights are completely invisible from the outside, proving Dante lied about his location and slipped inside during the darkness.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Bane Sterling",
+      "role": "Art Appraiser",
+      "relation": "Business associate recently exposed by Julian for authenticating counterfeit Renaissance paintings.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the display power short-circuited at 12:10 AM?",
+              "answer": "I was standing right by the refreshment table talking with the caterer. Several guests saw me when the lights died.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Bane was at the refreshment table during the 12:10 AM power cut."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you argue with Julian earlier in the evening?",
+              "answer": "We had words about his public accusations, yes, but I didn't threaten him. My career is ruined either way.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Bane and Julian argued earlier over counterfeit accusations."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Did you know how to operate the gallery vault mechanism?",
+              "answer": "Only Julian could seal the vault electronically. Everyone in the art world knew his security system was custom-built.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Only Julian knew how to operate the custom vault security system."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone heading toward the second-floor gallery before the blackout?",
+              "answer": "I saw Dante walking briskly toward the private staircase around 12:05 AM, holding a heavy leather folio.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Bane saw Dante heading toward the private staircase at 12:05 AM with a folio."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Why were your fingerprints on the handle of the service door?",
+              "answer": "Because I went out to smoke a cigarette on the terrace at 11:50 PM. Is that a crime?",
+              "clue_type": "red_herring",
+              "notebook_summary": "Bane's fingerprints are on the service door from smoking outside earlier."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Was Silvia near the main exhibition hall during the blackout?",
+              "answer": "Yes, she was helping me calm down guests who panicked when the room went pitch black.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Silvia was helping calm guests in the main hall during the blackout."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Did you notice anything unusual about the gallery's electrical setup?",
+              "answer": "The breaker box in the basement has a manual override switch that anyone can flip if they find the master key.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The basement breaker box has a manual override switch."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "What was Dante's demeanor like before the lights cut out?",
+              "answer": "Visibly sweating and paranoid. He kept staring at Julian's private office door.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dante appeared sweaty and paranoid, staring at Julian's office door."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Did Lyra leave the main gallery area during the party?",
+              "answer": "Not that I noticed. She was managing the guest list at the front podium all night.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Lyra remained at the front podium managing guests throughout the evening."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Silvia Moretti",
+      "role": "Gallery Curator",
+      "relation": "Loyal employee who recently discovered Julian was embezzling funds from the acquisition trust.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you when the gallery lost power?",
+              "answer": "At the front reception desk trying to reset the digital guest terminals.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Silvia was at the reception desk trying to reset terminals during the blackout."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Did you know about Julian's embezzlement?",
+              "answer": "I found the discrepancy in the ledger yesterday. I was planning to confront him tomorrow morning, not murder him.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Silvia discovered Julian's financial embezzlement in the trust ledger."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "How did the killer lock the vault from the inside without Julian?",
+              "answer": "There's a manual deadbolt thumb-turn on the interior side of the vault door that can be engaged before slipping out through the transom window.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The vault can be deadbolted from the inside and exited via the transom window."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did you see Dante around 12:10 AM?",
+              "answer": "He tried to slip out the side patio door right as the lights went out, looking extremely panicked.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Silvia saw Dante trying to slip out the side patio door as lights went out."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Why was your master keycard logged near the second-floor stairwell?",
+              "answer": "I went up at 11:45 PM to drop off the new exhibition catalogs on Julian's desk.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Silvia's keycard scanned near the second-floor stairwell at 11:45 PM."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Was Bane anywhere near the exhibition stairs during the blackout?",
+              "answer": "No, Bane was standing right beside me at the refreshment table when the lights failed.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Silvia confirms Bane was beside her at the refreshment table."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Did anyone else have access to the vault transom window?",
+              "answer": "Only someone small enough to squeeze through, or someone who brought a step stool from the janitor's closet.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Squeezing through the transom window requires a step stool from the closet."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Did you speak with Lyra during the party?",
+              "answer": "We chatted briefly about ticket sales around 11:30 PM. She seemed completely normal.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Silvia spoke with Lyra about ticket sales earlier in the evening."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Could Dante have reached the second floor without being seen?",
+              "answer": "If he used the service corridor behind the catering kitchen, absolutely.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The catering service corridor provides hidden access to the second floor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Dante Vance",
+      "role": "Restorer & Julian's Estranged Brother",
+      "relation": "Owed heavy gambling debts and was cut out of the family estate inheritance last week.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you when the power failed at 12:10 AM?",
+              "answer": "Trapped outside on the back patio because the smart-lock jammed. I watched the emergency lights flicker twice before the power came back.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dante claims he was on the patio and noticed the interior emergency lights flickering twice."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did Julian cut you out of the estate inheritance?",
+              "answer": "That's between me and my brother. It didn't mean I wanted him dead.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dante confirms Julian cut him out of the family inheritance."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Were you carrying a leather folio into the gallery tonight?",
+              "answer": "Just restoration tools and portfolio sketches for my upcoming exhibit proposal.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dante claims his folio contained only restoration tools and sketches."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "How did you know the emergency lights flickered twice?",
+              "answer": "I... well, someone inside mentioned it when I came back inside after the blackout ended.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dante stumbles when explaining how he knew about the indoor emergency light pattern."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Why were your muddy footprints found near the vault transom window?",
+              "answer": "I stepped in a puddle on the patio! The garden sprinklers always flood that corner.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dante claims muddy footprints came from a puddle on the patio."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Did Lyra see you go out to the patio?",
+              "answer": "Yeah, she unlocked the glass door for me around midnight so I could get some air.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Lyra reportedly unlocked the patio door for Dante around midnight."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Did you enter Julian's office before the blackout?",
+              "answer": "I never went upstairs at all. I stayed strictly on the ground floor near the gardens.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dante claims he never went upstairs or near Julian's office."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Why was the ceremonial letter opener found hidden in your portfolio?",
+              "answer": "Somebody must have slipped it in there while I left my bag unattended by the bar!",
+              "clue_type": "key_clue",
+              "notebook_summary": "The murder weapon was found hidden inside Dante's personal portfolio bag."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Did Bane talk to you during the evening?",
+              "answer": "We nodded at each other across the room, but we didn't exchange words.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dante acknowledges seeing Bane across the room earlier in the night."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Lyra Chen",
+      "role": "PR Coordinator",
+      "relation": "Hired to manage gallery publicity; secretly leaked confidential auction lists to rival galleries.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you stationed when the power cut out at 12:10 AM?",
+              "answer": "At the front entrance checking VIP digital invitations on my tablet.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Lyra was at the front entrance checking VIP invites during the blackout."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did Julian catch you leaking auction lists?",
+              "answer": "That's a malicious rumor. My contract was secure and my relationship with Julian was spotless.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Lyra denies leaking confidential auction lists to rival galleries."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did you let Dante out onto the patio?",
+              "answer": "Yes, he asked for fresh air around midnight, so I slid the patio bolt open for him.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Lyra confirms she unlocked the patio door for Dante at midnight."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you notice anyone tampering with the electrical panel?",
+              "answer": "Not directly, but I heard a sharp metallic click from the utility closet near the front desk right before the lights went out.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Lyra heard a metallic click from the utility closet before the blackout."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Why did you have Julian's spare vault key in your purse?",
+              "answer": "Julian gave it to me last week so I could hang new promotional banners inside the vault display.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Lyra claims Julian gave her a spare vault key to hang promotional banners."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Was Silvia at her desk during the blackout?",
+              "answer": "She rushed over to the front desk right when the screens went dark to grab a flashlight.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Silvia rushed to the front desk for a flashlight when screens went dark."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Did Dante return through the patio door immediately after the power came back?",
+              "answer": "No, the patio door remained locked from the outside until I slid it open for him again around 12:16 AM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The patio door remained shut from the outside until Lyra opened it at 12:16 AM."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did you see Bane leave the party room?",
+              "answer": "He stayed near the caterer the whole time complaining about the hors d'oeuvres.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Lyra confirms Bane stayed near the caterer complaining about food."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Did you hear anyone arguing on the second floor?",
+              "answer": "The music was too loud to hear anything from upstairs before the power failure.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Loud music prevented hearing any arguments from the second floor."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -34,5 +34,41 @@
     "number": 6,
     "title": "Poison at the Gallery Opening",
     "file": "case_2026-12-26.json"
+  },
+  {
+    "date": "2026-12-27",
+    "number": 7,
+    "title": "Midnight at Starlight Manor",
+    "file": "case_2026-12-27.json"
+  },
+  {
+    "date": "2026-12-28",
+    "number": 8,
+    "title": "Midnight at the Neon Masquerade",
+    "file": "case_2026-12-28.json"
+  },
+  {
+    "date": "2026-12-29",
+    "number": 9,
+    "title": "Murder on the Midnight Express",
+    "file": "case_2026-12-29.json"
+  },
+  {
+    "date": "2026-12-30",
+    "number": 10,
+    "title": "Homicide at Horizon Tower",
+    "file": "case_2026-12-30.json"
+  },
+  {
+    "date": "2026-12-31",
+    "number": 11,
+    "title": "Death at the Grand Horizon Hotel",
+    "file": "case_2026-12-31.json"
+  },
+  {
+    "date": "2027-01-01",
+    "number": 12,
+    "title": "Death at Velvet Horizon",
+    "file": "case_2027-01-01.json"
   }
 ]

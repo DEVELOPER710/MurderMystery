@@ -1,0 +1,379 @@
+{
+  "case_id": "d-2026-12-31",
+  "case_number": 11,
+  "title": "Death at the Grand Horizon Hotel",
+  "briefing": {
+    "victim": "Julian Vance, 45 — Luxury Hotel General Manager",
+    "cause_of_death": "Suffocation caused by a weighted velvet pillow pressed over the face in his suite at approximately 10:15 PM.",
+    "crime_scene": "Found inside his locked penthouse suite. The room's electronic deadbolt was engaged from the inside, but the balcony french doors were left unlatched.",
+    "timeline_anchor": "At 10:10 PM, the hotel's central fuse box blew out for five minutes, plunging the hallway lights and security monitors into darkness until emergency power restored at 10:15 PM."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Marcus had a stolen master keycard and a financial motive to silence Julian."
+    },
+    {
+      "id": "v_2",
+      "text": "Beatrice claimed she was in the lobby library, but she accidentally described the balcony drop and was seen entering the maintenance ladder during the power outage."
+    },
+    {
+      "id": "v_3",
+      "text": "Elena staged a break-in at the front desk to cover up her missing ledger pages."
+    },
+    {
+      "id": "v_4",
+      "text": "Julian threatened Victor over missing cellar inventory, proving Victor had a violent temper."
+    }
+  ],
+  "correct_verdict_id": "v_2",
+  "solution_explanation": "Beatrice claimed she remained safely inside the ground-floor lobby library during the 10:10 PM blackout, yet she slipped up by mentioning the cold wind from the penthouse balcony—something only someone on the upper exterior could feel. Furthermore, Marcus placed her climbing the exterior service ladder toward the penthouse roof right as the lights failed.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Marcus Sterling",
+      "role": "Head of Hotel Security",
+      "relation": "Ex-police officer hired by Julian; recently reprimanded for failing to report missing guest valuables.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the power cut out at 10:10 PM?",
+              "answer": "I was down in the basement security office manually checking the emergency generator breakers.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus was in the basement checking generator breakers during the blackout."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did Julian threaten to fire you over the missing valuables?",
+              "answer": "He wrote me a harsh reprimand yesterday, but we cleared the air over drinks at 9:00 PM.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus received a written reprimand yesterday but claims they patched things up."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "How did the killer enter the penthouse if the deadbolt was thrown?",
+              "answer": "The penthouse balcony doors don't lock automatically. Anyone who scales the exterior maintenance ladder from the sixth-floor terrace can step right inside.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The penthouse balcony can be reached via the exterior maintenance ladder from the sixth-floor terrace."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone near the service stairs right before the blackout?",
+              "answer": "I saw Beatrice sneaking toward the sixth-floor terrace carrying a heavy canvas tool bag at 10:05 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus saw Beatrice heading toward the sixth-floor terrace with a tool bag at 10:05 PM."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Were the security cameras recording during the outage?",
+              "answer": "No, the main DVR unit resets whenever the grid drops, so the whole 10:05 to 10:15 window is blank.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Security cameras failed completely during the power outage."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Did Elena have access to the master keys?",
+              "answer": "Only front desk staff keys, which can't open penthouse deadbolts from the outside.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena's front desk keys cannot open penthouse deadbolts."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Why were your fingerprints on the fuse box cover?",
+              "answer": "Because I had to rip the main breaker panel open with a crowbar when the emergency switches jammed!",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus touched the fuse box to force open jammed emergency switches."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "Did Beatrice mention where she was going tonight?",
+              "answer": "She complained earlier that Julian was going to expose her financial fraud to the hotel board.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian was planning to expose Beatrice's financial fraud to the board."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Could Victor reach the penthouse without being seen?",
+              "answer": "Not through the main lobby elevators, but he works the kitchen service elevator all night.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Victor had access to the kitchen service elevator."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Beatrice Higgins",
+      "role": "Chief Accountant",
+      "relation": "Longtime employee embezzling hotel funds; recently confronted by Julian about discrepancies.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you when Julian was murdered?",
+              "answer": "Sitting quietly in the ground-floor lobby library reading a ledger until the emergency lights came back on at 10:15 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice claims she sat in the lobby library throughout the entire blackout."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Were you embezzling money from the hotel accounts?",
+              "answer": "That's a malicious rumor! Julian and I were working together to optimize the tax reports.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice denies embezzling hotel funds."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Did anyone see you in the library?",
+              "answer": "The night librarian went home early, but the front desk receptionist must have seen me walk in.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrice claims the receptionist saw her enter the library."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "How do you respond to Marcus seeing you near the terrace?",
+              "answer": "Marcus is lying! He probably planted that story to cover up his own incompetence with the security cameras.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice accuses Marcus of lying about seeing her."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "What did you discuss with Julian at yesterday's meeting?",
+              "answer": "He just wanted routine expense receipts. Nothing heated at all, I promise.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrice claims her meeting with Julian was entirely routine."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Did you feel the sudden temperature drop during the blackout?",
+              "answer": "How would I know about a temperature drop? I was trapped inside the warm lobby library the whole time!",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice accidentally reveals knowledge of the penthouse temperature drop before anyone mentioned it."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Why was a canvas tool bag found abandoned on the sixth-floor terrace?",
+              "answer": "I don't know anything about tools! I only carry a leather handbag.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice denies owning the canvas tool bag found on the sixth-floor terrace."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Did you know how to access the exterior maintenance ladder?",
+              "answer": "The terrace emergency door is alarmed, but maintenance leaves the override code taped right next to the handle.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice knows the override code is taped next to the terrace emergency door."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Could Elena have held a grudge against Julian?",
+              "answer": "Julian rejected her promotion request last week, but Elena isn't violent.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena was recently denied a promotion by Julian."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Elena Rostova",
+      "role": "Front Desk Supervisor",
+      "relation": "Ambitious employee passed over for assistant manager; secretly copying guest reservation lists.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you stationed during the 10:10 PM blackout?",
+              "answer": "Behind the main lobby desk helping panicked guests find candles and flashlights.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena was at the main lobby desk handing out flashlights during the blackout."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Why were you copying guest reservation data onto a flash drive?",
+              "answer": "That's standard backup procedure for VIP check-ins. Julian authorized it last month.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena claims copying guest data was authorized backup procedure."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Did you see Beatrice walk into the library tonight?",
+              "answer": "No. I was standing right by the front desk sightlines, and Beatrice never came into the lobby at all during that hour.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena confirms Beatrice never entered the lobby library during the blackout."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Were you upset about being denied the assistant manager position?",
+              "answer": "Disappointed, sure, but Victor told me another opening was coming up soon anyway.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena was disappointed about her promotion but remained hopeful."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Did anyone visit the front desk asking for penthouse access?",
+              "answer": "Victor came by at 10:00 PM asking if Julian was still awake in his suite.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Victor asked if Julian was awake at 10:00 PM."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Could Marcus have slipped away from the basement?",
+              "answer": "He came up to the lobby around 10:20 PM looking sweaty and stressed.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus came to the lobby looking stressed shortly after the power returned."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Did you notice anything unusual about the hotel's circuit breakers?",
+              "answer": "Somebody jammed a wooden wedge into the main fuse box lever so it couldn't spring back automatically.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The main fuse box was deliberately sabotaged with a wooden wedge."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did you leave the front desk at any point?",
+              "answer": "Not until the backup generator kicked in and the lobby lights stabilized.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena remained at the front desk until emergency power restored."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "What is Victor's relationship with Julian really like?",
+              "answer": "They argued constantly over kitchen supply budgets and spoiled wine shipments.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Victor and Julian argued frequently over kitchen supply budgets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Victor Moreau",
+      "role": "Executive Chef",
+      "relation": "Old friend of Julian's; recently caught selling premium hotel caviar and wine to external restaurants.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when the lights went out at 10:10 PM?",
+              "answer": "In the ground-floor industrial kitchen prepping dough for breakfast service with two pastry chefs.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Victor was prepping breakfast dough in the kitchen with two pastry chefs."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did Julian catch you stealing luxury caviar and wine?",
+              "order": 1,
+              "answer": "He noticed a couple of missing crates, but we agreed I would pay for them out of my bonus.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Victor claims he agreed to pay for missing caviar out of his bonus."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Why did you ask Elena if Julian was awake at 10:00 PM?",
+              "answer": "I wanted to drop off a late-night truffle tasting platter at his suite before heading home.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Victor wanted to deliver a truffle platter to Julian's suite at 10:00 PM."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you actually deliver that truffle platter?",
+              "answer": "No, I got way too busy in the pastry station and sent a kitchen porter up instead.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Victor sent a kitchen porter to deliver the platter instead of going himself."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Did you see anyone tampering with the electrical fuses?",
+              "answer": "I saw Beatrice lingering near the staff service hallway carrying a strange canvas bag right before 10:05 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Victor saw Beatrice carrying a canvas bag near the service hallway at 10:05 PM."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Can your pastry chefs confirm your alibi during the blackout?",
+              "answer": "Absolutely. We stood right by the emergency oven lights chatting while the rest of the hotel was pitch black.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Two pastry chefs confirm Victor was in the kitchen during the blackout."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "What do you know about the wooden wedge found in the fuse box?",
+              "answer": "That's a butcher's block wedge! I missed one from my prep station earlier today.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The wooden wedge used to jam the fuse box came from Victor's prep station."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did you ever go up to the penthouse elevators tonight?",
+              "answer": "Never stepped foot on the guest floors after dinner service ended at 9:00 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Victor claims he never visited the guest floors after 9:00 PM."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Who do you think wanted Julian dead?",
+              "answer": "Beatrice was sweating bullets ever since Julian started auditing her accounting books.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Victor points suspicion toward Beatrice due to the financial audits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

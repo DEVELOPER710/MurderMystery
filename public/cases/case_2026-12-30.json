@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2026-12-30",
+  "case_number": 10,
+  "title": "Homicide at Horizon Tower",
+  "briefing": {
+    "victim": "Dr. Julian Vance, 52 — Lead Research Scientist",
+    "cause_of_death": "Stab wound to the chest from a specialized surgical scalpel at approximately 10:15 PM.",
+    "crime_scene": "Found inside his locked private laboratory on the 14th floor. The biometric lock was disabled from the master terminal inside, and the window was bolted shut from the inside.",
+    "timeline_anchor": "At 10:10 PM, the building's emergency smoke purge system activated for 5 minutes, filling the 14th-floor corridors with harmless white vapor and cutting visibility to zero."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Marcus had access to the master keycard and was seen arguing with Julian over funding."
+    },
+    {
+      "id": "v_2",
+      "text": "Elena slipped into the lab during the smoke purge using a suppressed ventilation shaft and knew about the exact weapon used before it was announced."
+    },
+    {
+      "id": "v_3",
+      "text": "Talia used her administrative override to lock down the floor and protect her stolen research files."
+    },
+    {
+      "id": "v_4",
+      "text": "Dr. Hayes manipulated the building's climate control to force the smoke purge and wanted Julian's position."
+    }
+  ],
+  "correct_verdict_id": "v_2",
+  "solution_explanation": "Elena claimed she was in the ground-floor lobby throughout the entire evening, yet she accidentally revealed intimate details about the specific surgical scalpel used—information that was never publicly released. Furthermore, her alternative entry via the vertical ventilation shaft explains how she bypassed the biometric lab door while it remained locked from the inside.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Marcus Sterling",
+      "role": "Financial Director",
+      "relation": "Administrator who recently denied Julian's request for a critical grant extension.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the smoke purge started at 10:10 PM?",
+              "answer": "I was in the 12th-floor conference room reviewing quarterly spreadsheets with the auditing team.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus claims he was in the 12th-floor conference room during the smoke purge."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you deny Julian's grant extension?",
+              "answer": "Yes, the board voted against it because his recent trials failed to yield marketable data.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus denied Julian's grant due to failed trial data."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Who had access to the 14th-floor master terminal?",
+              "answer": "Only Julian and Talia had the high-level clearance required to override the biometric lab locks.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Only Julian and Talia possessed master terminal clearance."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone heading to the 14th floor before 10:10 PM?",
+              "answer": "I saw Elena walking toward the service elevators with her heavy tool bag around 10:00 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus saw Elena heading toward the service elevators at 10:00 PM."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Were you arguing with Julian earlier tonight?",
+              "answer": "We had a sharp disagreement in the cafeteria at 5:00 PM, but nothing physical.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus and Julian argued briefly in the cafeteria."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Was Talia in the conference room with you?",
+              "answer": "No, she left early to handle security audits on the upper levels.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Talia was absent from the conference room performing audits."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Why were your fingerprints near the server room?",
+              "answer": "I checked the backup power grid right after the smoke cleared to ensure our servers were safe.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus checked the power grid after the smoke cleared."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "Did Elena have a reason to visit the upper labs?",
+              "answer": "She was contracted to inspect the HVAC ventilation units near the 14th ceiling.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena was contracted for HVAC maintenance near the 14th floor."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Could anyone bypass the interior window latch?",
+              "answer": "Impossible. The windows are double-paned vacuum seals built to withstand high altitude winds.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The lab windows are securely sealed against high-altitude winds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Elena Rostova",
+      "role": "HVAC Maintenance Engineer",
+      "relation": "Contractor who had full access to the building's ventilation and air shafts.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you during the 10:10 PM smoke purge?",
+              "answer": "Trapped in the ground-floor lobby because the security gates automatically dropped when the alarm tripped.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena claims she was trapped in the ground-floor lobby."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "What tools do you carry in your maintenance bag?",
+              "answer": "Standard wrenches, a pipe cutter, and assorted diagnostic meters. Nothing out of the ordinary.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena claims her bag contains only standard maintenance tools."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "How does the smoke purge system operate?",
+              "answer": "It floods the selected floor with non-toxic aerosol to clear out contaminants, but maintenance shafts remain accessible.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Maintenance shafts remain accessible during a floor smoke purge."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Why were you near the 14th-floor service elevator at 10:00 PM?",
+              "answer": "I wasn't! I told you, I was downstairs fixing a faulty pressure valve in the lobby basement.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena denies being near the 14th floor before the purge."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "How do you know the injury was caused by a surgical scalpel?",
+              "answer": "Wait—I never said it was a scalpel! I only heard someone got hurt with a sharp tool.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena accidentally revealed details about the surgical scalpel weapon."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Did Dr. Vance ever complain about your work?",
+              "answer": "He complained that the lab ventilation was too loud during his recordings, but we fixed it last week.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena claims ventilation noise issues were resolved last week."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Could someone crawl through the ventilation ducts to enter the lab?",
+              "answer": "The vertical intake shaft drops right down into the corner of Julian's private laboratory ceiling.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The vertical intake shaft provides direct entry into Julian's lab ceiling."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Did anyone see you in the lobby at 10:10 PM?",
+              "answer": "The receptionist stepped away for a coffee break, so nobody was at the front desk.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "No receptionist was present in the lobby to verify Elena's alibi."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Why did you have Julian's laboratory access card in your locker?",
+              "answer": "He lent it to me three days ago so I could check the air filters inside his office!",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena claims Julian lent her his lab access card previously."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Dr. Hayes Thorne",
+      "role": "Senior Research Associate",
+      "relation": "Ambitious colleague who stood to inherit Julian's lead position on the patent board.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you when the smoke purge activated?",
+              "answer": "In my own laboratory on the 13th floor, running late-night synthesis tests.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Hayes was working in his 13th-floor lab during the purge."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did you want Julian's position on the patent board?",
+              "answer": "Naturally, we all wanted recognition, but science is a collaborative effort, not a competition.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Hayes acknowledges professional ambition."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Who triggered the smoke purge system?",
+              "answer": "It can be manually tripped from any floor's emergency control box using a standard override code.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The smoke purge can be triggered from any floor's emergency box."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Did you hear anything unusual from the 14th floor?",
+              "answer": "The ceiling acoustics are terrible; I couldn't hear anything over the hum of my own centrifuges.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Centrifuges blocked any sound from the floor above."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Were you and Julian collaborating on the new bio-formula?",
+              "answer": "We were co-publishing, but Julian insisted on keeping sole custody of the primary data samples.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Julian kept sole custody of primary data samples."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Did anyone visit your lab around 10:00 PM?",
+              "answer": "Talia dropped by to collect some safety inspection reports before heading up to the roof.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Talia visited Dr. Hayes's lab at 10:00 PM to collect reports."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Could you have reached the 14th floor during the smoke purge?",
+              "answer": "The stairwell doors lock automatically during a purge for safety, so nobody could move between floors.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Stairwell doors lock automatically during a smoke purge."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did Julian mention receiving threats recently?",
+              "answer": "He said someone had been trying to access his digital files from an unauthorized external terminal.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian reported unauthorized attempts to access his digital files."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Why was your lab coat found near the 14th-floor washroom?",
+              "answer": "I lent it to an intern earlier because the AC on our floor was malfunctioning.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Hayes claims he lent his lab coat to an intern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Talia Vance",
+      "role": "Head of Corporate Security",
+      "relation": "Julian's estranged sister tasked with overseeing building safety protocols.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when the emergency smoke purge started?",
+              "answer": "I was in the security control room on the ground floor monitoring the building diagnostic boards.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Talia claims she was in the ground-floor security control room."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did you have problems with your brother Julian?",
+              "answer": "We had family disagreements, but professionally I always ensured his laboratory had top-tier protection.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Talia maintained professional protection for Julian's lab despite family friction."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Why did the security cameras fail on the 14th floor?",
+              "answer": "The smoke purge automatically blinds optical cameras to prevent sensor damage from the dense aerosol fog.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Smoke purge aerosol temporarily blinds optical security cameras."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Marcus said you left the conference room early to audit upper levels. Is that true?",
+              "answer": "I was checking the 13th-floor safety logs with Hayes, not auditing anything on the 14th floor.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Talia confirms she was checking 13th-floor logs with Dr. Hayes."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Did anyone else have the override code for the smoke purge?",
+              "answer": "Only the chief security officers and the lead facility engineer—which is Elena.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Only security officers and Elena possessed the smoke purge override code."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Were there signs of forced entry into Julian's lab?",
+              "answer": "None at all. The physical deadbolt was untouched and the biometric scanner showed an authorized exit log.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian's lab showed no signs of forced physical entry."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "How did the killer escape if the door was locked from the inside?",
+              "answer": "If they didn't use the door, they must have utilized the ventilation duct network leading straight to the roof.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The ventilation network provides an alternate escape route to the roof."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did you lock down the 14th floor after the murder?",
+              "answer": "Immediately upon receiving the distress signal, yes. I sealed every sector to contain suspects.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Talia sealed the 14th floor immediately after the distress signal."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Why were your security keys found near the victim's desk?",
+              "answer": "I inspected his lab yesterday morning during routine maintenance checks!",
+              "clue_type": "red_herring",
+              "notebook_summary": "Talia left her keys during routine maintenance checks."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2027-01-01",
+  "case_number": 12,
+  "title": "Death at Velvet Horizon",
+  "briefing": {
+    "victim": "Julian Vance, 42 — Luxury Resort General Manager",
+    "cause_of_death": "Blunt force trauma to the crown of the head from a heavy brass paperweight at approximately 10:15 PM.",
+    "crime_scene": "Found inside his locked penthouse suite. The balcony door was bolted from the inside, and the room's master key was found hanging on its proper peg.",
+    "timeline_anchor": "Between 10:10 PM and 10:20 PM, the resort's main fuse blew due to an engineered surge, disabling the smart-lock logs and plunging the penthouse corridor into darkness."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Marcus slipped out of the banquet hall to destroy audit records and used his engineering access to bypass the smart-locks."
+    },
+    {
+      "id": "v_2",
+      "text": "Dr. Aris claimed he was in the quiet library, yet he inadvertently described the sparking breaker box and knew the secret penthouse route."
+    },
+    {
+      "id": "v_3",
+      "text": "Elena staged a robbery, but she was trapped at the front desk when the main elevator malfunctioned."
+    },
+    {
+      "id": "v_4",
+      "text": "Dr. Aris used his medical credentials to access the service elevator during the blackout, slipping past security unnoticed."
+    }
+  ],
+  "correct_verdict_id": "v_2",
+  "solution_explanation": "Dr. Aris claimed he was isolated in the resort library during the 10:10 PM blackout, yet he accidentally revealed detailed knowledge about the fuse box sparking and the unmapped maintenance elevator leading straight to the penthouse—details impossible to know from the windowless library. Furthermore, multiple witnesses confirm he was absent from the library during the surge.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Marcus Sterling",
+      "role": "Chief Resort Engineer",
+      "relation": "Longtime employee whose safety violations Julian was about to report to corporate.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the fuse blew at 10:10 PM?",
+              "answer": "I was down in the basement generator room trying to manually reset the main breaker panel. Half the maintenance crew saw me fighting with the switches.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus was in the basement generator room trying to reset the breaker during the surge."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you know Julian was going to report your safety violations?",
+              "answer": "He threatened me at 8:00 PM, sure. But getting fired is better than spending life in prison; why would I kill him?",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian threatened to report Marcus's safety violations earlier that evening."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "How did the penthouse smart-locks get disabled?",
+              "answer": "Someone cross-wired the low-voltage relay box in the hallway ceiling. It takes professional electrical tools to do that cleanly.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The smart-locks were disabled by cross-wiring the relay box in the ceiling using professional tools."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone heading toward the penthouse service stairs?",
+              "answer": "I saw Dr. Aris walking briskly past the linen depository toward the restricted service lift right around 10:05 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus saw Dr. Aris heading toward the restricted service lift at 10:05 PM."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Was the brass paperweight missing from Julian's desk before?",
+              "answer": "How would I know? I haven't stepped inside that office in months.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus claims he hasn't been in Julian's office in months."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Was Elena at the front desk when you went down to the basement?",
+              "answer": "Yes, she was panicking at the console trying to reset the guest keycard system.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena was observed at the front desk console during the blackout."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Why were your tools found near the hallway relay box?",
+              "answer": "I left my diagnostic kit in the hallway earlier while inspecting the HVAC filters. Anyone could have picked it up.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus's diagnostic kit was left unattended near the hallway relay box."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "What was Dr. Aris's relationship with Julian?",
+              "answer": "Volatile. Julian rejected the resort's medical liability payout to Dr. Aris's clinic just yesterday.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian rejected a major financial payout to Dr. Aris's clinic just yesterday."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Could anyone bypass the penthouse door without a key?",
+              "answer": "Only by using the hidden maintenance lift that opens directly behind the penthouse wet bar.",
+              "clue_type": "key_clue",
+              "notebook_summary": "A hidden maintenance lift opens directly behind the penthouse wet bar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Dr. Aris Thorne",
+      "role": "Resort Medical Consultant",
+      "relation": "Family friend whose private clinic faced bankruptcy before Julian cut off their subsidy.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you when the power surged at 10:10 PM?",
+              "answer": "Sitting quietly in the resort library reading a medical journal. I only noticed the trouble when the emergency lights flickered and the breaker box outside started sparking loudly.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dr. Aris claims he was in the library, yet describes hearing the breaker box spark outside."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Did you know about Julian's decision regarding your clinic subsidy?",
+              "answer": "It was disappointing news, but clinics lose and win grants all the time. It wasn't worth committing a crime over.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Aris downplays the impact of Julian cutting his clinic's subsidy."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Can anyone corroborate your time in the library?",
+              "answer": "The library was empty at that hour. People were all down at the grand ballroom for the cocktail gala.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "No witnesses can confirm Dr. Aris was in the library during the incident."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Why did Julian deny your clinic's funding renewal?",
+              "answer": "He claimed the resort needed to cut non-essential medical retainers. Pure corporate greed.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Aris claims Julian cut the funding out of corporate greed."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Did you visit the penthouse earlier in the evening?",
+              "answer": "I haven't set foot on the top floor in weeks. My card hasn't even scanned up there.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dr. Aris denies visiting the top floor, ignoring the unmapped service lift."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Did you see Marcus around 10:05 PM?",
+              "answer": "I was locked in the library; I didn't see anyone until the staff started running around after the blackout.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Aris claims he saw nobody until after the blackout began."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "How did you know the maintenance lift opens behind the penthouse bar?",
+              "answer": "I... well, someone mentioned it at dinner once! Everybody knows how these old resort buildings are designed.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dr. Aris stumbles when explaining how he knew about the hidden penthouse lift."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Were you wearing gloves during the evening gala?",
+              "answer": "It's a formal event, so yes, I wore leather dress gloves to match my tuxedo.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Aris wore leather dress gloves during the evening gala."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Who do you suspect killed Julian?",
+              "answer": "Marcus, obviously. He had the engineering skills to sabotage the power and hated Julian's guts.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Aris attempts to cast suspicion onto Marcus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Elena Rostova",
+      "role": "Head Concierge",
+      "relation": "Trusted employee who was secretly embezzling resort guest deposits.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you stationed when the power failed?",
+              "answer": "At the main concierge desk in the lobby. I was trying to print out emergency itineraries for arriving VIP guests.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena was at the main lobby concierge desk printing itineraries during the power failure."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did Julian discover your embezzlement scheme?",
+              "answer": "What scheme? My books are audited every month. Julian praised my management just last week.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena denies any knowledge of embezzlement and claims Julian praised her."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Did anyone pass by your desk toward the service elevators around 10:05 PM?",
+              "answer": "Dr. Aris walked by in a hurry carrying a heavy medical case, heading straight toward the staff service corridor.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena saw Dr. Aris heading toward the service corridor carrying a heavy medical case at 10:05 PM."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Could anyone hear the breaker box sparking from the lobby?",
+              "answer": "Only if you were right outside the service alcove. The lobby is way too far away to hear electrical shorts.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The lobby is too far from the service alcove to hear the breaker box sparking."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Did you see Marcus leave the basement during the evening?",
+              "answer": "He came up to grab tools around 9:45 PM, but went right back down before the lights went out.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena confirms Marcus returned to the basement before the blackout."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Why was a ledger page found in the lobby shredder?",
+              "answer": "Just routine disposal of old guest reservation requests from three months ago.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena claims the shredder contained old reservation requests."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Did you notice anyone tampering with the keycard system?",
+              "answer": "Not directly, but the system logs showed a manual override token was plugged in right before the server went dark.",
+              "clue_type": "red_herring",
+              "notebook_summary": "A manual override token was plugged into the keycard system before it went dark."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Was Dr. Aris carrying anything unusual when you saw him?",
+              "answer": "Just his locked metallic doctor's bag, but he looked extremely tense—nothing like his usual relaxed self.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dr. Aris looked extremely tense while carrying his locked metallic doctor's bag."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Were you working alone at the desk?",
+              "answer": "The night receptionist was right beside me until the lights blew, handing out flashlights to guests.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The night receptionist confirms Elena was at the desk when the lights blew."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Maya Lin",
+      "role": "Resort Investor & Guest",
+      "relation": "Major shareholder whose buyout offer Julian recently blocked at the board meeting.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you during the 10:10 PM blackout?",
+              "answer": "Having a late-night drink at the terrace lounge with three other investors. We were stuck there until the emergency generator kicked in.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Maya was at the terrace lounge with other investors during the blackout."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "How did you feel about Julian blocking your buyout offer?",
+              "answer": "Frustrated, naturally. But blocking a business deal is standard corporate friction, not a motive for murder.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Maya downplays her frustration over Julian blocking her buyout offer."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did you notice anything strange on the top floor earlier?",
+              "answer": "I took the glass elevator up to the penthouse floor at 9:50 PM to drop off a document, but Julian's door was locked tight.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Maya dropped off a document at the penthouse at 9:50 PM and found the door locked."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you see anyone else in the penthouse corridor at 9:50 PM?",
+              "answer": "Dr. Aris was standing near the service lift alcove looking like he was waiting for someone.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Maya saw Dr. Aris waiting near the service lift alcove at 9:50 PM."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Why did you want to buy out the resort so quickly?",
+              "answer": "The property has massive potential if we modernize the amenities and replace old management.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Maya wanted to modernize the resort and replace old management."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Who can verify your presence at the terrace lounge?",
+              "answer": "Any of the investors at my table—specifically Senator Vance and Mrs. Gable.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Senator Vance and Mrs. Gable can verify Maya's presence at the terrace lounge."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Did you hear any loud noises from the penthouse after 10:00 PM?",
+              "answer": "From the terrace? Heavens no, the lounge music and wind drown out everything from the upper levels.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Lounge music and wind make upper-level noises inaudible from the terrace lounge."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did you leave your signed buyout papers in Julian's office?",
+              "answer": "I slid them right under his double doors while I was up there at 9:50 PM.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Maya slid her signed buyout papers under Julian's door at 9:50 PM."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Did Elena seem nervous when you spoke to her earlier?",
+              "answer": "She always looks stressed out. Running front desk at a luxury resort is no joke.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Maya notes that Elena always appears stressed at the front desk."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
