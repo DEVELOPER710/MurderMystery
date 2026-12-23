@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2027-01-02",
+  "case_number": 13,
+  "title": "Silence in the Sculptor's Studio",
+  "briefing": {
+    "victim": "Julian Vance, 52 — Renowned Master Sculptor",
+    "cause_of_death": "Blunt force trauma to the left temple from a heavy bronze chisel, inflicted around 10:15 PM.",
+    "crime_scene": "Found inside his locked second-floor mezzanine studio. The room features only one reinforced glass door with a digital deadbolt, which can only be opened by a unique biometric fingerprint scan or a physical manual override key.",
+    "timeline_anchor": "At 10:10 PM, a sudden local transformer surge cut all lights and disabled the digital deadbolt keypad for exactly 10 minutes, restoring power automatically at 10:20 PM."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Mila fabricated her alibi and used the balcony ladder to sneak into the studio during the transformer surge."
+    },
+    {
+      "id": "v_2",
+      "text": "Dorian claimed he was isolated in the courtyard, yet he accidentally mentioned hearing the studio deadbolt click, an internal mechanism only audible from inside the mezzanine hallway."
+    },
+    {
+      "id": "v_3",
+      "text": "Julian kept the only override key inside his desk drawer, but Dorian had access to it because he regularly cleaned the studio tools."
+    },
+    {
+      "id": "v_4",
+      "text": "Rowan stole the master override key from the front office and waited until the lights went out to strike."
+    }
+  ],
+  "correct_verdict_id": "v_2",
+  "solution_explanation": "Dorian claimed he was standing outside in the courtyard during the 10:10 PM transformer surge, yet he accidentally revealed he heard the electronic deadbolt lock engage—a sound only audible from the interior mezzanine hallway right outside Julian's studio door. Furthermore, other suspects confirm Dorian was not in the courtyard when the lights failed.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Mila Rossi",
+      "role": "Art Dealer",
+      "relation": "Represented Julian and stood to make a massive commission on his upcoming gallery exhibition.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the power surged at 10:10 PM?",
+              "answer": "I was downstairs in the main exhibition gallery talking on my cell phone near the glass front doors. Plenty of passersby saw me.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Mila claims she was on her phone near the ground-floor gallery entrance during the surge."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you visit Julian's studio earlier in the evening?",
+              "answer": "Yes, around 9:45 PM to drop off contract paperwork. I scanned my thumbprint to open the door, left the papers on his desk, and left immediately.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Mila visited the studio at 9:45 PM and used her biometric print to enter."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Were you arguing with Julian about your commission percentage?",
+              "answer": "Never! Julian actually agreed to raise my commission to 30% yesterday. Why would I kill my best earner?",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian had recently raised Mila's commission to 30%."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone head up the mezzanine stairs before 10:10 PM?",
+              "answer": "I saw Dorian walking purposefully toward the mezzanine hallway carrying a heavy leather tool roll around 10:05 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Mila saw Dorian heading toward the mezzanine hallway with a tool roll at 10:05 PM."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "How do you know what weapon was used?",
+              "answer": "It's obvious—Julian's favorite bronze chisel is missing from his sculpting stand, and there's blood on the rug.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Mila knew the missing bronze chisel was the likely murder weapon."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Was Rowan in the gallery while the lights were out?",
+              "answer": "Rowan was right beside me at the front desk trying to reset the Wi-Fi router when the power dropped.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Mila confirms Rowan was at the front desk when the power failed."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Why did your fingerprint log show an exit scan at 10:00 PM?",
+              "answer": "Because that's when I finished dropping off the contracts and walked back down to the ground floor.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Mila's fingerprint log recorded her leaving the studio at 10:00 PM."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "What was Dorian's standing with Julian?",
+              "answer": "Awful. Julian caught Dorian stealing scrap bronze and threatened to blacklist him from the local sculptors' guild.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian threatened to blacklist Dorian for stealing scrap bronze."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Could anyone access the mezzanine without the stairs?",
+              "answer": "Only by climbing the exterior sculpture garden trellis, but it's completely rusted and unstable.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The exterior trellis is an unstable route to the mezzanine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Dorian Vance",
+      "role": "Apprentice Sculptor & Julian's Nephew",
+      "relation": "Disappointed nephew who relied on Julian's approval and funding for his own studio.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Why did the digital deadbolt fail during the transformer surge?",
+              "answer": "The backup battery in the door lock is completely dead. Whenever the main power drops, the door stays unlocked until the grid kicks back on.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dorian explains the deadbolt lacks a functioning battery backup."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Where were you during the 10:10 PM transformer surge?",
+              "answer": "Smoking a cigarette alone out in the back sculpture courtyard. I didn't step back inside until the lights came back at 10:20 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dorian claims he was smoking in the back courtyard during the entire power failure."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Who else knew how to bypass the biometric security?",
+              "answer": "Julian kept a physical override key in his desk drawer, but nobody else knew where it was hidden.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian hid a physical override key in his desk drawer."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did Julian confront you about the missing scrap bronze?",
+              "answer": "He brought it up yesterday, but we cleared the air. He was going to let me keep the scrap as part of my apprenticeship bonus.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dorian claims Julian forgave him regarding the scrap bronze."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Did you check on Julian after the lights returned at 10:20 PM?",
+              "answer": "I walked up to the studio at 10:22 PM because I heard the heavy deadbolt click shut from inside the hallway just before the lights came back on.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dorian claims he heard the deadbolt click from the hallway just before power returned."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Was the courtyard door locked from the outside?",
+              "answer": "Never. The courtyard gate is always propped open so fresh air circulates through the ground floor.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The courtyard gate remains unlatched at all times."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Did you see Mila leave the gallery earlier?",
+              "answer": "I saw her walking down the mezzanine stairs right around 10:00 PM looking very calm.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dorian confirms Mila came down the mezzanine stairs at 10:00 PM."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Why were your fingerprints found on Julian's desk drawer?",
+              "answer": "Because he asked me to fetch his measuring calipers from that exact drawer yesterday afternoon!",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dorian's prints are on Julian's desk drawer from fetching calipers yesterday."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Did Rowan have access to the second-floor studio?",
+              "answer": "Rowan only cleans the ground-floor gallery. He's not even allowed upstairs without Julian escorting him.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Rowan was restricted from entering the second-floor studio unescorted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Rowan Thorne",
+      "role": "Studio Caretaker & Janitor",
+      "relation": "Longtime employee who managed building maintenance and knew every lock and corner of the studio.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you when the power failed at 10:10 PM?",
+              "answer": "Stuck at the front reception desk trying to fix the router with Mila standing right next to me.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Rowan was at the reception desk with Mila during the power failure."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did you notice anything unusual in the building tonight?",
+              "answer": "Around 9:55 PM, I saw Dorian pacing near the base of the mezzanine stairs holding a bronze carving mallet.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Rowan saw Dorian pacing near the mezzanine stairs with a mallet at 9:55 PM."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Why did Julian scold you earlier today?",
+              "answer": "He complained that I polished his marble pedestals with the wrong solvent. It was a minor disagreement, nothing serious.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian scolded Rowan earlier over using the wrong polishing solvent."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Could anyone hear the deadbolt clicking from the courtyard?",
+              "answer": "No way. The courtyard is walled in by thick concrete; you couldn't hear a pin drop inside the mezzanine hallway from out there.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Thick courtyard walls block any sound originating from the interior mezzanine hallway."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Did you see Dorian go outside into the courtyard?",
+              "answer": "He went outside around 10:05 PM, but he came back inside through the side service door just two minutes later before the lights went out.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Rowan saw Dorian re-enter the building from the courtyard at 10:07 PM."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Why was a janitorial rag found in Julian's office?",
+              "answer": "Because I wiped down the entryway glass earlier in the evening. It's part of my routine.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Rowan used a janitorial rag to clean the entryway glass."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Who kept the master building keys?",
+              "answer": "Julian kept the master set on his personal key ring, but spare keys for the utility closets were in my supply cart.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian kept the master key ring on his person at all times."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did Mila stay at the reception desk the whole time?",
+              "answer": "She walked away for about three minutes to check her cell signal near the side entrance.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Mila briefly left the reception area to check her phone signal."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Were you planning to resign from your job?",
+              "answer": "Never considered it. The pay is good and Julian treated me fairly.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Rowan had no intentions of resigning from his position."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Dr. Clara Sterling",
+      "role": "Art Historian & Julian's Biographer",
+      "relation": "Wrote essays for Julian's catalog; recently discovered Julian plagiarized historical design notes from her.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when the power surged at 10:10 PM?",
+              "answer": "Sitting in the ground-floor research library organizing exhibition catalogs by myself.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara claims she was alone in the ground-floor research library during the surge."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did you confront Julian about the plagiarism?",
+              "answer": "I certainly did! I told him at 9:00 PM that he had better credit my research in the new catalog or face legal action.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara threatened Julian with legal action over plagiarism at 9:00 PM."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did anyone visit the library during the evening?",
+              "answer": "Dorian popped in around 9:30 PM to borrow a reference book on Renaissance bronzes.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dorian borrowed a book on Renaissance bronzes from the library at 9:30 PM."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you hear any commotion from upstairs around 10:15 PM?",
+              "answer": "I heard a dull thud through the ceiling vents, followed by footsteps rushing down the mezzanine stairs.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Clara heard a dull thud and footsteps rushing down the stairs during the blackout."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Did you leave the research library at any point?",
+              "answer": "Only to get a cup of water from the lobby cooler at 10:05 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara walked to the lobby water cooler at 10:05 PM."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "How did you react to the news of Julian's death?",
+              "answer": "I was shocked, though I won't pretend our professional relationship was friendly.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara admits her relationship with Julian was strictly professional and strained."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Did you see Dorian return to the building after going outside?",
+              "answer": "I saw him slip back through the side service door from the courtyard just before the lights went out.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Clara saw Dorian re-enter through the service door right before the power failure."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Were you aware of Julian's security system setup?",
+              "answer": "Only that the door locks automatically whenever power is restored. Everyone in the building knew that rule.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara knew the deadbolt engages automatically upon power restoration."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Was Mila anywhere near the library during the blackout?",
+              "answer": "No, Mila was upfront by the reception desk the entire time.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara confirms Mila remained near the front reception area."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

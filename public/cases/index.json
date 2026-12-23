@@ -70,5 +70,11 @@
     "number": 12,
     "title": "Death at Velvet Horizon",
     "file": "case_2027-01-01.json"
+  },
+  {
+    "date": "2027-01-02",
+    "number": 13,
+    "title": "Silence in the Sculptor's Studio",
+    "file": "case_2027-01-02.json"
   }
 ]
