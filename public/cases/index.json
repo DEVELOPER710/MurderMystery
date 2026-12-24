@@ -76,5 +76,11 @@
     "number": 13,
     "title": "Silence in the Sculptor's Studio",
     "file": "case_2027-01-02.json"
+  },
+  {
+    "date": "2027-01-03",
+    "number": 14,
+    "title": "Shadows over Emberwood Conservatory",
+    "file": "case_2027-01-03.json"
   }
 ]

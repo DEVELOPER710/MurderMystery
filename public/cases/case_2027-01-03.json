@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2027-01-03",
+  "case_number": 14,
+  "title": "Shadows over Emberwood Conservatory",
+  "briefing": {
+    "victim": "Dr. Julian Vance, 52 — Botanist and Director of Emberwood Conservatory",
+    "cause_of_death": "Blunt force trauma to the temple from a heavy brass astrolabe at approximately 9:20 PM.",
+    "crime_scene": "Found inside his locked second-floor study. The conservatory's automated climate control system malfunctioned at 9:15 PM, filling the lower display rooms with thick tropical fog and dropping visibility to zero for ten minutes.",
+    "timeline_anchor": "At 9:15 PM, a timed security lockdown closed all biometric doors, but the manual override panel in the boiler room remained active."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Arthur accessed the study using the janitorial master key and stole the rare seed catalog."
+    },
+    {
+      "id": "v_2",
+      "text": "Beatrice claimed she was trapped outside by the security lockdown, yet she knew the boiler room manual override had been used."
+    },
+    {
+      "id": "v_3",
+      "text": "Charles sabotaged the climate control system to cover up his financial embezzlement from the institute."
+    },
+    {
+      "id": "v_4",
+      "text": "Diana slipped through the garden courtyard during the fog to silence Julian before he exposed her plagiarism."
+    }
+  ],
+  "correct_verdict_id": "v_2",
+  "solution_explanation": "Beatrice claimed she was locked outside in the courtyard during the entire 9:15 PM fog event, yet she casually mentioned that the boiler room manual override was thrown—an internal detail impossible to know from outside the locked conservatory unless she had been inside or tampered with the climate system herself. Furthermore, other suspects place her near the boiler room right before the fog rolled in.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Arthur Pendelton",
+      "role": "Head Groundkeeper",
+      "relation": "Loyal employee of twenty years who recently had his pension slashed by Julian.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the fog system flooded the conservatory at 9:15 PM?",
+              "answer": "I was down in the potting shed locking up the fertilizer bags. Half the night staff saw me carrying crates out there.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Arthur was in the potting shed during the 9:15 PM fog."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you notice anything unusual with the climate control panels?",
+              "answer": "Someone flipped the manual override down in the boiler room. You could hear the heavy pneumatic valve hiss open from the hallway.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The manual override valve hissed loudly from the hallway."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Were you angry about your pension being cut?",
+              "answer": "Angry? I was furious! Julian was starving the grounds budget just to buy rare orchids from South America.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Arthur was angry about Julian cutting the grounds budget."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone near the boiler room before the fog started?",
+              "answer": "I saw Beatrice walking toward the sub-basement stairs carrying a wrench right around 9:05 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Arthur saw Beatrice heading toward the sub-basement stairs at 9:05 PM."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "How do you know the brass astrolabe was the murder weapon?",
+              "answer": "Everyone knew Julian kept that heavy thing on his mahogany desk as a paperweight.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Arthur knew the brass astrolabe was kept on Julian's desk."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Was Charles working late in the administrative wing?",
+              "answer": "Yeah, his office light was burning until past ten o'clock.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Charles was working in the administrative wing late into the night."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Why were your tools found near the second-floor study?",
+              "answer": "I was fixing a leaky radiator up there earlier in the afternoon, long before any murder took place.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Arthur's tools were upstairs because he fixed a radiator in the afternoon."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "What was Beatrice's attitude toward Julian lately?",
+              "answer": "Cold and distant. She threatened to walk out on her research grant if Julian didn't sign over publication rights.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice threatened to walk out over publication rights."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Could Diana have accessed the upper study during the fog?",
+              "answer": "Only if she used the exterior spiral staircase, but that gate is rusted shut.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The exterior spiral staircase gate is rusted shut."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Beatrice Lin",
+      "role": "Lead Orchid Researcher",
+      "relation": "Ambitious scientist whose career depended on Julian's upcoming grant approval.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Why did the climate control system suddenly flood the rooms with fog?",
+              "answer": "It's an automated safety protocol for rare specimens, but someone clearly forced the manual valve in the boiler room to trigger it on purpose.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice explains the fog was triggered by forcing the manual boiler valve."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Where were you between 9:10 PM and 9:30 PM?",
+              "answer": "I was locked outside in the courtyard the whole time because the biometric doors slammed shut when the fog alarm went off!",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrice claims she was locked outside in the courtyard during the fog."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Did you know anything about the boiler room manual override?",
+              "answer": "I just assumed someone used the boiler room override to make the fog happen, since that's the only way to bypass the digital locks.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice somehow knows about the boiler room override despite claiming she was locked outside."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did Julian deny your grant application earlier tonight?",
+              "answer": "We disagreed on the funding distribution, sure, but he promised to review my proposal again next week.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian supposedly promised to review Beatrice's grant proposal next week."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Did you check the study door after the fog cleared?",
+              "answer": "I went upstairs at 9:30 PM when the air cleared. The study door was bolted from the inside, but we found the astrolabe lying on the floor.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice found the astrolabe on the floor when the study door was opened at 9:30 PM."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Was Diana seen in the main exhibition hall tonight?",
+              "answer": "She was sketching the giant water lilies near the west wing right before the lights dimmed.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Diana was sketching water lilies in the west wing before the fog."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Did you see Arthur near the administrative offices?",
+              "answer": "He walked past my lab around nine o'clock heading toward the tool shed with his wheelbarrow.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Arthur was seen heading toward the tool shed at 9:00 PM."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Why were your lab gloves found near the boiler room?",
+              "answer": "I left them on the workbench earlier when I checked the temperature gauges for my orchid samples.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice's lab gloves were found near the boiler room temperature gauges."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Did Charles have a motive against Julian?",
+              "answer": "Charles was terrified Julian would discover the missing funds from the endowment account.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Charles feared Julian would discover missing endowment funds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Charles Vance",
+      "role": "Chief Financial Officer",
+      "relation": "Julian's estranged brother who managed the institute's failing accounts.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you during the 9:15 PM fog blackout?",
+              "answer": "At my desk in the finance office crunching numbers for the annual audit. My computer login logs prove I was active.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Charles's computer logs show he was active in the finance office."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did you notice Diana moving around the building?",
+              "answer": "She walked past my office door around 9:10 PM carrying her sketchbook and muttering to herself.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Charles saw Diana walk past his office at 9:10 PM."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Were there really missing funds in the endowment account?",
+              "answer": "An accounting error, nothing more! Julian was harsh, but he trusted me to fix the balance sheets.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Charles claims the missing funds were just an accounting error."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Could anyone hear the boiler room override from the finance office?",
+              "answer": "Not a chance. The thick concrete walls block all sub-basement mechanical noise completely.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Thick concrete walls prevent mechanical noise from reaching the finance office."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Did you see Arthur leave the grounds earlier?",
+              "answer": "He locked up the outer greenhouse gates right before the rain started at 8:45 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Arthur locked the greenhouse gates at 8:45 PM."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Why was your personal ledger found on Julian's desk?",
+              "answer": "I brought it up to him at eight o'clock so he could sign off on the quarterly tax filings.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Charles brought his ledger to Julian's desk at 8:00 PM for tax signatures."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Who had access to the master key for the second-floor study?",
+              "answer": "Only Julian, myself, and security. Though Arthur has a generic ring for maintenance doors.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Master keys to the study were held only by Julian, Charles, and security."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did Beatrice confirm your whereabouts during the evening?",
+              "answer": "She dropped off some paperwork at my office around 8:30 PM, but after that I was alone.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrice visited Charles's office at 8:30 PM."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "How did you react when the fog alarm went off?",
+              "answer": "I stayed put. Protocol says everyone stays in their designated sector during a climate emergency.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Charles stayed in his sector during the fog alarm per protocol."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Diana Vane",
+      "role": "Visiting Botanical Illustrator",
+      "relation": "Artist hired to catalog rare flora; recently accused Julian of stealing her research discoveries.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when the conservatory filled with fog at 9:15 PM?",
+              "answer": "Sitting right on the bench by the lotus pond sketching the night bloomers. I couldn't see my own hand in front of my face!",
+              "clue_type": "key_clue",
+              "notebook_summary": "Diana claims she was sitting by the lotus pond when the fog hit."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did Julian really steal your research discoveries?",
+              "answer": "He published my genetic mapping of the Amazonian lily under his own name! Anyone would be furious.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Diana claims Julian stole and published her genetic mapping work."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did anyone see you by the lotus pond?",
+              "answer": "The guards were busy checking the security panels, so I was completely by myself.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "No witnesses can verify Diana was by the lotus pond."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Why did Charles see you walking past his office at 9:10 PM?",
+              "answer": "I... I was heading to the restroom near the administrative wing before settling down by the pond!",
+              "clue_type": "key_clue",
+              "notebook_summary": "Diana admits she was near the administrative wing right before the fog started."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Did you ever go up to Julian's second-floor study tonight?",
+              "answer": "Never! My badge doesn't even have clearance for the upper level.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Diana claims her badge lacks clearance for the upper level."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Did you speak to Beatrice during the evening?",
+              "answer": "We exchanged a brief nod in the corridor around eight o'clock, nothing more.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Diana nodded to Beatrice in the corridor at 8:00 PM."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "How did you feel when you heard Julian was murdered?",
+              "answer": "Shocked, of course. True, he ruined my career, but I wanted justice through the academic board, not violence.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Diana claims she wanted academic justice rather than violence."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did you notice who triggered the climate control system?",
+              "answer": "It must have been Arthur—he's the only one who constantly complains about the humidity settings.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Diana tries to blame Arthur for tampering with the humidity settings."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "What were you carrying in your sketchbook pouch?",
+              "answer": "Just charcoal pencils, erasers, and my botanical color swatches.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Diana claims her pouch contained only pencils and color swatches."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
