@@ -1,0 +1,381 @@
+{
+  "case_id": "d-2027-01-04",
+  "case_number": 15,
+  "title": "The Clockwork Alibi",
+  "briefing": {
+    "victim": "Julian Sterling, 52 — Horologist and Clocktower Curator",
+    "cause_of_death": "Blunt force trauma to the forehead with a brass pendulum at approximately 10:15 PM inside the clockwork chamber.",
+    "crime_scene": "The private workshop atop the historic belfry. The heavy oak door was bolted from the inside using a deadbolt, but a narrow maintenance hatch leading to the external balcony was left unlatched.",
+    "timeline_anchor": "At precisely 10:10 PM, the master hourly chimes rang out across the town square, drowning out all sound from the upper belfry for five minutes."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Beatrice claimed she was cataloging books in the archive, but her lantern wax was found near the belfry hatch."
+    },
+    {
+      "id": "v_2",
+      "text": "Gideon stated he was fixing the mechanical chimes in the courtyard, yet he displayed intimate knowledge of the belfry's internal floorboards and secret mechanism."
+    },
+    {
+      "id": "v_3",
+      "text": "Vera insisted she was resting in her quarters, but the library ledger showed her key was used to unlock the lower stairwell."
+    },
+    {
+      "id": "v_4",
+      "text": "Marcus insisted he was sharpening tools in the shed, but his hammer marks matched the dents on the deadbolt."
+    }
+  ],
+  "correct_verdict_id": "v_2",
+  "solution_explanation": "Gideon claimed he was working exclusively on the exterior courtyard clock faces during the 10:10 PM chimes, yet he inadvertently demonstrated knowledge of the interior belfry's warped floorboards and hidden latch mechanism—details that can only be observed or understood from inside the restricted clockwork chamber where the murder took place. Furthermore, multiple witnesses place him near the belfry stairs right before the chimes rang.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Beatrice Vance",
+      "role": "Assistant Curator",
+      "relation": "Long-time employee passed over for promotion in favor of an outsider.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the hourly chimes rang at 10:10 PM?",
+              "answer": "I was in the basement archive cataloging 18th-century ledger books by candlelight.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrice claims she was in the basement archive during the 10:10 PM chimes."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you have a key to the upper clockwork chamber?",
+              "answer": "Only Julian held the master key to the inner belfry door. I had to make do with the general archive keys.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian kept the sole master key to the inner belfry door."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Were you upset about being passed over for the curator position?",
+              "answer": "Naturally, but Julian promised to recommend me for the state museum position next month.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice was disappointed about the promotion, but claimed Julian promised her another post."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did anyone see you in the basement archive?",
+              "answer": "The night watchman walked past at 10:05 PM and saw me working at my desk.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The night watchman verified Beatrice was in the basement at 10:05 PM."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Did you notice anything unusual about the clock tower doors tonight?",
+              "answer": "The maintenance hatch leading to the external balcony was left unlatched all evening. Anyone could have slipped in from the outside scaffolding.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The external balcony maintenance hatch was left unlatched, allowing outside access."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Did you argue with Julian yesterday?",
+              "answer": "We had a disagreement over pendulum calibration, nothing more.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice had a minor technical disagreement with Julian."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Who else knew about the unlatched balcony hatch?",
+              "answer": "Only Julian, Gideon, and anyone who routinely worked on the tower's exterior facade.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Only Julian, Gideon, and exterior workers knew about the unlatched balcony hatch."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "Did you hear the brass pendulum fall?",
+              "answer": "The hourly chimes are deafening; you couldn't hear a cannon fire during the ten past ten strike, let alone a falling weight.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The loud hourly chimes make hearing any interior struggle impossible."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Why was your apron stained with machine oil?",
+              "answer": "From oiling the gear teeth on the ground-floor grandfather clocks this morning.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice's apron oil came from ground-floor clock maintenance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Gideon Thorne",
+      "role": "Apprentice Horologist",
+      "relation": "Ambitious junior clockmaker heavily in debt to local lenders.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you during the 10:10 PM chimes?",
+              "answer": "I was in the courtyard testing the synchronization of the south dial face. Ask anyone, the gear assembly requires two people to monitor.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Gideon claims he was checking the south dial face in the courtyard."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Did you go inside the upper belfry tower at all tonight?",
+              "answer": "Not at all. The stairs are entirely too dark, and Julian locked the interior door right after evening inspection.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Gideon claims he never went inside the upper belfry tower."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "How do you know about the warped floorboards near the clockwork chamber's north wall?",
+              "answer": "I... well, everybody knows that oak warps when the humidity gets high in the belfry chamber.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon revealed interior knowledge about warped floorboards inside the belfry chamber."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did you see anyone heading toward the belfry stairs before 10:10 PM?",
+              "answer": "I saw Marcus walking up the spiral staircase around 9:50 PM carrying a heavy leather tool roll.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Gideon claims he saw Marcus heading up the spiral staircase at 9:50 PM."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Were you having financial difficulties recently?",
+              "answer": "Who isn't? But Julian gave me a cash advance yesterday afternoon, so my debts are cleared.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Gideon received a cash advance from Julian to clear his debts."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "How could someone enter the locked workshop without the master key?",
+              "answer": "By scaling the external scaffolding and slipping through the maintenance hatch right onto the warped floorboards by the north wall.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon detailed the exact route using the scaffold, hatch, and north wall floorboards."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Did anyone corroborate your courtyard alibi?",
+              "answer": "The courtyard was empty because of the rain. I was out there entirely by myself.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Gideon admits no one could confirm his presence in the rain-slicked courtyard."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Why were your fingerprints on the brass pendulum?",
+              "answer": "I helped Julian polish the heavy brass weights during our afternoon shift! Anyone's prints would be on it.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Gideon claims his fingerprints on the pendulum came from afternoon polishing."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Did you know Julian was planning to replace you?",
+              "answer": "He told me last week I was the best apprentice he'd ever trained. He would never replace me.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Gideon denies knowing Julian intended to dismiss him."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Vera Sterling",
+      "role": "Julian's Estranged Sister",
+      "relation": "Visiting relative disputing the division of their family estate.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you when the murder took place?",
+              "answer": "Resting in my guest quarters on the second floor. I had a severe migraine and went to bed early.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Vera claims she was resting in her second-floor guest quarters with a migraine."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did you hear any unusual sounds from the tower above?",
+              "answer": "The chimes are loud enough to wake the dead, but before that, I thought I heard hurried footsteps on the metal spiral stairs.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Vera heard hurried footsteps on the metal spiral stairs before the chimes."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Why were you arguing with Julian earlier that evening?",
+              "answer": "We were discussing the sale of our childhood estate. He wanted to donate it, and I needed the inheritance.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Vera and Julian argued over the sale and inheritance of their childhood estate."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Did anyone check on you during your migraine?",
+              "answer": "The housemaid brought me a cup of chamomile tea around 9:30 PM and left me alone.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The housemaid confirmed dropping off tea for Vera at 9:30 PM."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Did you possess a key to the tower stairs?",
+              "answer": "Julian gave me a guest key so I could access the garden path through the tower's ground-floor lobby.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Vera held a guest key granting access to the tower's ground-floor lobby."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Were you seen near the belfry around 10:00 PM?",
+              "answer": "Definitely not. My migraine kept me flat on my back in bed.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Vera maintains she never left her bed during the evening."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Did you notice anyone else leave their room?",
+              "answer": ",I saw Beatrice walking toward the basement archive around 9:45 PM carrying her brass lantern.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Vera saw Beatrice heading to the basement archive at 9:45 PM."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did Julian change his will recently?",
+              "answer": "He told me over dinner that he was leaving the entire clocktower property to the town council instead of family.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian planned to leave the clocktower property to the town council."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Could someone bypass the deadbolted door from the inside?",
+              "answer": "Only if they unlocked the deadbolt after the crime and escaped through the balcony hatch, leaving it bolted to fake a locked-room mystery.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The locked-room effect could be faked by unbolting the door and escaping via the balcony."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Marcus Brody",
+      "role": "Town Blacksmith",
+      "relation": "Contractor hired to repair the belfry's structural ironwork.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you at 10:10 PM?",
+              "answer": "Down in my forge at the base of the hill, banking the coals for the night.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus claims he was banking the coals at his forge down the hill during the chimes."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Why were you carrying heavy tools near the belfry?",
+              "answer": "I left my hammer and crowbar in the ground-floor tool locker before heading home for the evening.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus left his tool locker on the ground floor of the tower."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did Julian complain about your repair work?",
+              "answer": "Not at all. He inspected the iron braces this morning and paid my invoice in full.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian was satisfied with Marcus's ironwork and paid him in full."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did anyone see you leave the tower grounds?",
+              "answer": "The local tavern keeper saw me walk past his window at 10:20 PM on my way home.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The tavern keeper saw Marcus walking home at 10:20 PM."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Did you lend your tools to anyone tonight?",
+              "answer": "Gideon asked to borrow my heavy brass-headed mallet around 9:00 PM to adjust some gear pins.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon borrowed Marcus's heavy brass-headed mallet at 9:00 PM."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Did you hear any commotion from the upper belfry?",
+              "answer": "The wind howling through the weather vanes makes it impossible to hear anything up top.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Wind noise around the tower masks sounds from the upper belfry."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Did you return to the tower after picking up your tools?",
+              "answer": "I went straight home. I had no reason to climb back up those stairs in the dark.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus maintains he went straight home and did not return to the tower."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "What did Gideon do with your mallet?",
+              "answer": "He said he needed it for the tower's interior movement adjustments.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon took the mallet for interior movement adjustments."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Did Julian mention any threats against him?",
+              "answer": "He told me someone had been tampering with the exterior scaffolding bolts earlier in the week.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian reported someone tampering with the scaffolding earlier in the week."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "suspects_count": 4,
+  "rounds_per_suspect": 3,
+  "options_per_round": 3
+}
