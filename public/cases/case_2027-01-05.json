@@ -1,0 +1,379 @@
+{
+  "case_id": "d-2027-01-05",
+  "case_number": 16,
+  "title": "The Clockwork Coda",
+  "briefing": {
+    "victim": "Julian Vance, 44 — Master Horologist",
+    "cause_of_death": "Blunt force trauma to the skull inflicted with a heavy brass pendulum at roughly midnight.",
+    "crime_scene": "Found locked inside his subterranean clock workshop beneath the old clocktower. The mechanical deadbolt was thrown from the inside, but the workshop's ventilation shaft was large enough for a slim person to crawl through from the courtyard.",
+    "timeline_anchor": "At midnight precisely, the town's central belltower struck twelve, masking any sounds of struggle with its deafening chimes."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Gideon claims he was fixing a turret clock, but he had no way inside the sealed workshop."
+    },
+    {
+      "id": "v_2",
+      "text": "Selena denied leaving her desk, yet she uniquely mentioned the missing silver hand-winder found at the crime scene."
+    },
+    {
+      "id": "v_3",
+      "text": "Tobias had a motive regarding the stolen patents, but his alibi was verified by the night watchman."
+    },
+    {
+      "id": "v_4",
+      "text": "Selena knew details about the ventilation shaft and possessed the unique oil used on the workshop gears."
+    }
+  ],
+  "correct_verdict_id": "v_4",
+  "solution_explanation": "Selena claimed she never left her front desk, yet she revealed intimate knowledge of the interior ventilation shaft and possessed the specialized clock oil matching drops found near the grate. Furthermore, her alibi regarding the front desk ledger was contradicted by the watchman.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Gideon Vance",
+      "role": "Apprentice Horologist",
+      "relation": "Julian's estranged nephew who was written out of the will last month.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the midnight bell tolled?",
+              "answer": "I was up in the belfry manually adjusting the main chime hammer so it wouldn't jam during the midnight strike.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Gideon claims he was in the belfry fixing the chime hammer at midnight."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you know Julian removed you from his will?",
+              "answer": "Everyone in the workshop knew. He left his entire estate to the guild, leaving me with nothing but broken gears.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Gideon admits he was cut out of Julian's will in favor of the guild."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "How did the killer enter the workshop if the deadbolt was thrown?",
+              "answer": "Uncle Julian always left the ventilation grate unlocked in the courtyard for fresh air. Anyone slim enough could crawl right in.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The courtyard ventilation grate provides unlatched access into the workshop."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone near the courtyard around midnight?",
+              "answer": "I saw Selena carrying a brass lantern toward the south garden right before the clock struck twelve.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon saw Selena heading toward the south garden with a lantern near midnight."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Why was your pocketknife found inside the workshop?",
+              "answer": "Uncle Julian borrowed it yesterday to trim a leather watch strap and never gave it back!",
+              "clue_type": "red_herring",
+              "notebook_summary": "Gideon's pocketknife was left in the workshop after Julian borrowed it."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Did Tobias visit the workshop this evening?",
+              "answer": "He came by at 11:30 PM to drop off some rare sapphire bearings, but he left before I went up to the belfry.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Tobias dropped off sapphire bearings at 11:30 PM."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Did you hear any scuffling during the chimes?",
+              "answer": "The bells are so loud up in the belfry you couldn't hear a cannon fire next to you, let alone a scuffle.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The belfry chimes completely drown out any noise from below."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "Did Selena have a reason to resent Julian?",
+              "answer": "He rejected her master watch design last week, claiming it was plagiarized from an old Swiss blueprint.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian rejected Selena's design for alleged plagiarism last week."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Were you on good terms with your uncle?",
+              "answer": "We argued about my work ethic, but I never wished him dead.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Gideon and Julian had professional disagreements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Selena Brooks",
+      "role": "Workshop Administrator",
+      "relation": "Long-time assistant whose master design was recently rejected by Julian.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you when the clock struck midnight?",
+              "answer": "I was sitting at the front reception desk entering inventory numbers into the ledger until 12:30 AM.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Selena claims she was at the reception desk doing inventory."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "How do you know the murder weapon was a brass pendulum?",
+              "answer": "Wait, I didn't say it was a pendulum! I only assumed... because they found the grandfather clock broken open.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Selena accidentally revealed details about the brass pendulum weapon."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Did anyone verify you were at the front desk?",
+              "answer": "The night watchman walked past at midnight and saw me sitting right there under the desk lamp.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Selena claims the night watchman saw her at midnight."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Why were traces of specialized gear oil found on your coat?",
+              "answer": "I maintain the showroom clocks every evening; naturally, I handle lubricating oil all the time.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Selena explains her gear oil traces come from routine showroom maintenance."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Did you know about the ventilation shaft bypass?",
+              "answer": "Only Julian and I had the architectural blueprints that show how the ventilation shaft connects directly to the courtyard.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Only Selena and Julian knew the ventilation shaft layout from the blueprints."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Did you argue with Julian about your rejected design?",
+              "answer": "We had a professional disagreement, but he was going to help me rewrite it next month.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Selena downplays the dispute over her rejected design."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Did Gideon leave the belfry before midnight?",
+              "answer": "He was up there clanking away with his tools the whole hour; I could hear the echoes from my desk.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Selena confirms Gideon was stuck in the belfry during the hour."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Why was your silver hand-winder missing from your desk?",
+              "answer": "I must have misplaced it somewhere in the main hallway earlier today.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Selena's silver hand-winder went missing earlier in the day."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "What did you use the lantern for tonight?",
+              "answer": "I didn't use any lantern—Gideon must have imagined it or seen someone else in the gardens.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Selena denies using a lantern, contradicting Gideon's sighting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Tobias Thorne",
+      "role": "Visiting Merchant",
+      "relation": "Supplier of rare horological parts who was being squeezed for high debts by Julian.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "What time did you leave the clocktower tonight?",
+              "answer": "I left at exactly 11:35 PM after dropping off bearings. The night watchman logged me out at the front gate.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Tobias left the building at 11:35 PM, verified by the front gate log."
+            },
+            {
+              "idm_r1_b": {},
+              "id": "s3_r1_b",
+              "question": "Were you heavily in debt to Julian?",
+              "answer": "Julian lent me capital for my import business, but our payment schedule was completely manageable.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Tobias acknowledges a business loan from Julian."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Did anyone else visit the workshop late at night?",
+              "answer": "As I was leaving, I saw Selena sneaking toward the courtyard ventilation grate with a toolkit.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Tobias saw Selena heading toward the courtyard ventilation grate with a toolkit before he left."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Did you hear any arguments between Julian and Selena?",
+              "answer": "Earlier in the evening, they were shouting about stolen blueprints and ruined reputations.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Tobias heard Julian and Selena shouting about stolen blueprints."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Why are your delivery receipts found in Julian's trash?",
+              "answer": "Because he inspected the sapphire bearings I brought and tossed the paperwork away.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Julian discarded Tobias's delivery receipts."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Could anyone fit through the workshop ventilation shaft?",
+              "answer": "Only someone slight of build—definitely not someone broad-shouldered like me.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Tobias confirms only a person of slender build could use the ventilation shaft."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Did you see Gideon in the belfry?",
+              "answer": "I saw him climbing the interior ladder around 11:20 PM with his wrench set.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Tobias saw Gideon heading to the belfry at 11:20 PM."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did Julian threaten to ruin your import business?",
+              "answer": "Never. He was a stern mentor, not a blackmailer.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Tobias denies Julian blackmailed him."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Did you notice anything unusual about the workshop door?",
+              "answer": "It was bolted from the inside when I knocked at 11:30 PM, which is why I left the parts on his side table.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The workshop door was already bolted from the inside at 11:30 PM."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Martha Higgins",
+      "role": "Night Watchman",
+      "relation": "Loyal employee who patrols the grounds and controls perimeter access.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you during the midnight bell strike?",
+              "answer": "I was doing my perimeter check around the south garden and perimeter wall.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Martha was patrolling the south garden during midnight."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did you see Selena at her reception desk at midnight?",
+              "answer": "No, her desk was completely empty when I walked past at midnight. Her ledger was open, but she was nowhere around.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Martha proves Selena lied about being at her reception desk at midnight."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Was the courtyard gate locked tonight?",
+              "answer": "Always locked after 10:00 PM, though the small ventilation grate remains open for air circulation.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The courtyard gate was locked, leaving only the ventilation grate accessible."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you let Tobias out of the building?",
+              "answer": "Yes, I signed him out at the front gate at 11:35 PM sharp.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Martha personally signed Tobias out at 11:35 PM."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Did you notice anyone carrying a lantern near the south garden?",
+              "answer": "I saw a dim lantern light moving near the courtyard ventilation shaft right around 11:50 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Martha spotted a lantern near the courtyard ventilation shaft at 11:50 PM."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Did Gideon come down from the belfry before midnight?",
+              "answer": "Not once. I saw his shadow working up by the clock face until long after midnight.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Gideon remained visible near the clock face past midnight."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Who had access to the workshop's spare keys?",
+              "answer": "Only Julian and Selena possessed keys to the inner chambers.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Only Julian and Selena held inner chamber keys."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did you hear any unusual sounds during your patrol?",
+              "answer": "Just the chimes ringing out and the wind blowing through the courtyard grates.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Martha heard nothing unusual besides the chimes and wind."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Did you see anything else near the ventilation grate after the murder?",
+              "answer": "I found a silver hand-winder dropped right beside the courtyard grate during my 12:15 PM sweep.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Martha found a silver hand-winder dropped by the courtyard ventilation grate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

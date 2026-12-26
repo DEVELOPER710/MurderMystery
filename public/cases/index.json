@@ -88,5 +88,11 @@
     "number": 15,
     "title": "The Clockwork Alibi",
     "file": "case_2027-01-04.json"
+  },
+  {
+    "date": "2027-01-05",
+    "number": 16,
+    "title": "The Clockwork Coda",
+    "file": "case_2027-01-05.json"
   }
 ]
