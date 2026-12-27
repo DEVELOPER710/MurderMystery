@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2027-01-06",
+  "case_number": 17,
+  "title": "Murder Beneath the Northern Lights",
+  "briefing": {
+    "victim": "Dr. Aris Thorne, 52 — Arctic Research Station Director",
+    "cause_of_death": "Blunt force trauma to the forehead delivered with a heavy brass astrolabe at approximately 10:15 PM inside his private quarters.",
+    "crime_scene": "The door was locked from the inside using a deadbolt. The only window was frozen shut from the exterior with frost, and the station's main power grid failed precisely at 10:10 PM, plunging the facility into darkness for ten minutes.",
+    "timeline_anchor": "At 10:10 PM, the station's primary diesel generator suffered an intentional fuel-line sabotage, causing a total blackout until emergency batteries restored lighting at 10:20 PM."
+  },
+  "culprit_id": "suspect_3",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Dr. Vance accessed the private quarters through the ventilation shaft using his engineering credentials."
+    },
+    {
+      "id": "v_2",
+      "text": "Helena manipulated the exterior frost seal on the window to fake a locked-room mystery."
+    },
+    {
+      "id": "v_3",
+      "text": "Soren claimed he was in the heated greenhouse, yet he had wet boots and mud from outside despite the sub-zero blizzard."
+    },
+    {
+      "id": "v_4",
+      "text": "Astrid used the master override code to bypass the digital lock on the director's door."
+    }
+  ],
+  "correct_verdict_id": "v_3",
+  "solution_explanation": "Soren claimed he spent the entire evening inside the humid, tropical greenhouse during the blizzard. However, when questioned, he slipped up by mentioning he tracked melting snow and mud into the hallway—an impossibility since the greenhouse uses synthetic turf and soil-free hydroponics, proving he was outside near the director's quarters during the storm.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Dr. Maya Vance",
+      "role": "Chief Engineer",
+      "relation": "Fiercely opposed Dr. Thorne's decision to cut funding for her geothermal probe project.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the generator failed at 10:10 PM?",
+              "answer": "I was down in the sub-level reactor room manually adjusting the cooling valves. Several technicians saw me down there.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Vance was in the sub-level reactor room during the power failure."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you disable the fuel-line to trigger the blackout?",
+              "answer": "Why would I? A blackout stops my geothermal telemetry tests dead in their tracks. That sabotage hurt my research more than anyone's.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Vance claims the blackout disrupted her geothermal telemetry tests."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Were you arguing with Dr. Thorne earlier tonight?",
+              "answer": "We had a disagreement at dinner about budget allocations, but it didn't get physical. Everyone knows how stubborn he was.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Vance had a dinner argument with Thorne over budget allocations."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone near the director's quarters around 10:05 PM?",
+              "answer": "I saw Soren rushing down the east corridor wearing his heavy parka and carrying a wet tool pouch.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dr. Vance saw Soren running down the east corridor with a tool pouch before the blackout."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "How was the director's door locked if he was killed inside?",
+              "answer": "He used a mechanical deadbolt from the inside that can only be thrown manually—wait, unless someone reached through the hatch?",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Vance notes the door uses an internal mechanical deadbolt."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Who had access to the master tool locker?",
+              "answer": "Only engineering staff. My keycard log will show I never opened it tonight.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Engineering keycard logs confirm Dr. Vance did not open the master tool locker."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Why did your ID badge scan near the sector four airlock at 10:08 PM?",
+              "answer": "I told you, I was checking the external coolant intake valve right outside sector four when the wind picked up.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Vance's badge scanned near the sector four airlock at 10:08 PM."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "What do you know about the brass astrolabe on Thorne's desk?",
+              "answer": "It was a gift from the university—heavy solid brass, sharp edges. Perfect paperweight, or weapon.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The astrolabe was a heavy brass university gift kept on Thorne's desk."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Could someone enter the quarters without breaking the window frost?",
+              "answer": "Not unless they had the internal deadbolt latch tool we use for maintenance emergencies.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "An internal latch tool is required to bypass the deadbolt from outside."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Helena Rostova",
+      "role": "Meteorologist",
+      "relation": "Ex-partner of Dr. Thorne; recently passed over for a prestigious polar expedition leadership role.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you when the lights went out at 10:10 PM?",
+              "answer": "I was logging weather balloon telemetry in the observation dome on the top floor.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Helena was logging weather telemetry in the top-floor observation dome."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Did you resent Dr. Thorne for denying you the expedition lead?",
+              "answer": "Of course I was disappointed, but career setbacks don't drive me to murder. I wanted to prove him wrong with superior science.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Helena was disappointed about the expedition lead but denies malice."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Did anyone visit the observation dome during your shift?",
+              "answer": "Astrid brought me a cup of black coffee around 9:50 PM, and then she headed back downstairs.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Astrid visited Helena in the observation dome around 9:50 PM."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did you hear anything unusual during the ten-minute blackout?",
+              "answer": "Just the wind howling against the triple-pane glass and someone heavy walking briskly down the metal grating outside the dome.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Helena heard someone walking on the metal grating outside the dome during the blackout."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Why was your lab coat found near the generator shed?",
+              "answer": "I left it hanging on the communal coat rack by the mess hall yesterday! Anyone could have grabbed it.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Helena's lab coat was found near the generator shed."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Could you see the director's quarters window from your dome?",
+              "answer": "No, the angle of the roof overhang completely blocks the view of the east wing windows.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The observation dome does not have a line of sight to the east wing windows."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Did Soren talk to you about his evening plans?",
+              "answer": "He mentioned he was going to spend the whole night in the tropical greenhouse tending to the citrus saplings.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Soren told Helena he planned to spend the night in the greenhouse."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Did you leave the observation dome before emergency power restored?",
+              "answer": "I stayed put right at my console because my instruments run on backup batteries that kept failing.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Helena stayed at her console throughout the blackout due to instrument failures."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "What is your opinion on the astrolabe weapon theory?",
+              "answer": "It's entirely plausible. Dr. Thorne polished that heavy brass instrument every single Sunday.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Helena confirms Thorne regularly polished the brass astrolabe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Soren Lindqvist",
+      "role": "Botanist",
+      "relation": "Quiet researcher whose illegal cannabis cultivation in the station greenhouse was discovered by Dr. Thorne earlier today.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you during the generator failure from 10:10 to 10:20 PM?",
+              "answer": "Locked inside the tropical greenhouse tending to the orchids. It's warm, humid, and completely isolated from the rest of the station.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Soren claims he was locked inside the humid tropical greenhouse during the blackout."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did Dr. Thorne threaten your research position?",
+              "answer": "He was just a demanding director. We didn't have any major disagreements that couldn't be resolved over coffee.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Soren downplays any friction with Dr. Thorne."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "How is the greenhouse climate maintained during a power outage?",
+              "answer": "It has independent thermal insulation panels, though the humidity drops instantly when the main water pumps stall.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The greenhouse has independent thermal insulation."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Did anyone see you in the greenhouse during the evening?",
+              "answer": "Nobody came in, but Astrid walked past the glass exterior wall around 9:45 PM and waved at me.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Astrid saw Soren inside the greenhouse around 9:45 PM."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Why did security find muddy bootprints outside the director's window?",
+              "answer": "That must be from someone tracking melting snow and mud from the hallway after rushing in from the blizzard.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Soren mentions tracking melting snow and mud from the hallway into the station."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Did you know about the generator fuel-line valve location?",
+              "answer": "Every researcher has to review safety protocols during orientation, so I suppose anyone could find it.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Soren acknowledges station safety protocols cover the generator valve."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "What is the flooring material inside the greenhouse?",
+              "answer": "It's all synthetic turf and soil-free hydroponic troughs—no natural dirt or mud anywhere in there.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The greenhouse features synthetic turf and hydroponics with zero natural soil or mud."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did you leave the greenhouse at any point before midnight?",
+              "answer": "Not once. I stayed inside nursing my plants until the emergency alarms stopped blaring.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Soren maintains he never left the greenhouse all night."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Did Dr. Thorne inspect your greenhouse crops recently?",
+              "answer": "He looked around earlier in the week, but everything was standard botanical research.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Soren claims Thorne inspected standard botanical research earlier in the week."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Astrid Holm",
+      "role": "Communications Officer",
+      "relation": "Trusted confidante of Dr. Thorne who managed station communications and kept records of all staff disciplinary actions.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when the power grid went down at 10:10 PM?",
+              "answer": "I was at the radio transceiver room trying to contact base camp in Tromsø before the satellite link froze over.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Astrid was in the radio transceiver room during the power grid failure."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did Dr. Thorne share confidential disciplinary files with you?",
+              "answer": "As communications officer, I file all official memos. I knew about Soren's illegal crop and Maya's budget cuts.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Astrid managed confidential files and knew about Soren's illegal crop."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did you leave the radio room during the blackout?",
+              "answer": "I didn't dare move in pitch black darkness until the emergency red lights flickered back on.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Astrid stayed put in the radio room until emergency lights came on."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you see anyone in the corridors before 10:10 PM?",
+              "answer": "I saw Soren walking away from the east wing corridor carrying a suspiciously heavy leather satchel around 10:00 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Astrid saw Soren walking from the east wing with a heavy satchel at 10:00 PM."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Why were your fingerprints on the fuse box cover?",
+              "answer": "I checked the emergency comms fuses when the station lost power to see if our backup radio channel was fried.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Astrid touched the fuse box to check emergency comms fuses."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "What was your relationship with Dr. Thorne like?",
+              "answer": "Strictly professional. He relied on me to keep station logs accurate and orderly.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Astrid describes her relationship with Thorne as strictly professional."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Did you notice anything unusual about the station logs tonight?",
+              "answer": "The automated airlock log for the east wing was wiped right after the generator failed, which shouldn't happen automatically.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The east wing airlock log was manually wiped right after the generator failed."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did you speak with Helena after visiting her in the observation dome?",
+              "answer": "I went straight back to the comms desk on the main floor without stopping anywhere else.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Astrid went straight from the dome to the comms desk."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Who do you suspect was behind the generator sabotage?",
+              "answer": "It has to be someone with engineering access—probably Dr. Vance trying to force a funding review.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Astrid suspects Dr. Vance of sabotaging the generator."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
