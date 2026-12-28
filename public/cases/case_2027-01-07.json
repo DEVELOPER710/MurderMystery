@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2027-01-07",
+  "case_number": 18,
+  "title": "Poison at the Grand Orchid Gala",
+  "briefing": {
+    "victim": "Julian Vance, 45 — Luxury Resort Developer",
+    "cause_of_death": "Cyanide poisoning ingested via a customized cocktail at approximately 10:15 PM during the grand opening toast.",
+    "crime_scene": "Happened in the private garden gazebo. The victim's half-empty glass contained potassium cyanide, and a silver monogrammed cufflink was found clutched in his hand.",
+    "timeline_anchor": "At exactly 10:10 PM, the garden pavilion lights flickered due to a brief generator test, plunging the outdoor seating area into total darkness for two minutes."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Beatrice dropped the cyanide capsule into Julian's champagne flute while pretending to toast him."
+    },
+    {
+      "id": "v_2",
+      "text": "Gideon claimed he was at the main bar during the blackout, yet he panicked and revealed he saw the blue flash of a chemical test kit inside the dark gazebo."
+    },
+    {
+      "id": "v_3",
+      "text": "Marcus had a motive regarding the land deeds, but he was confirmed to be arguing with the head chef in the kitchen."
+    },
+    {
+      "id": "v_4",
+      "text": "Celeste wanted revenge for the failed merger, but her alibi regarding the kitchen exit is airtight."
+    }
+  ],
+  "correct_verdict_id": "v_2",
+  "solution_explanation": "Gideon insisted he never left the main bar during the 10:10 PM blackout, yet he accidentally slipped and mentioned seeing a blue chemical luminescence test inside the pitch-black garden gazebo—something only the killer or someone physically present at the murder scene could have witnessed. Furthermore, other witnesses place him slipping into the garden right before the lights went out.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Beatrice Vance",
+      "role": "Chief Financial Officer",
+      "relation": "Julian's estranged sister who stood to inherit his company shares.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you during the 10:10 PM blackout?",
+              "answer": "I was standing right next to the chocolate fountain inside the grand ballroom, chatting with the mayor. Everyone saw me.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrice was at the ballroom chocolate fountain talking to the mayor during the blackout."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you know about Julian's cyanide poisoning before the police announced it?",
+              "answer": "Of course not! Wait... how do you know it was cyanide and not a heart attack? The paramedics haven't even said anything publicly yet.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice accidentally revealed knowledge of the cyanide poisoning before public disclosure."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Were you fighting with Julian over the inheritance?",
+              "answer": "We disagreed on business strategy, but murder? That's absurd. He was my brother.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice admits to business disagreements with Julian."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see Gideon leave the bar area tonight?",
+              "answer": "I saw Gideon slipping through the glass double doors toward the dark garden just seconds before the generator test started.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice saw Gideon heading into the garden right before the blackout."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Did anyone lend you a silver cufflink tonight?",
+              "answer": "I don't wear cufflinks. Only men's formal attire requires them.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice does not wear cufflinks."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Were you near the gazebo at any point during the evening?",
+              "answer": "Not at all. I stayed inside where it was warm and crowded.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrice stayed inside the ballroom all evening."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Why did Julian change his will yesterday?",
+              "answer": "He told me he was leaving everything to a charity foundation and cutting both me and Marcus out.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian changed his will yesterday to disinherit Beatrice and Marcus."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "Did you speak to Marcus right after the murder?",
+              "answer": "He came running back inside looking pale, shouting for a doctor.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus alerted everyone inside when Julian was found."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Do you know whose silver cufflink was found in Julian's hand?",
+              "answer": "It certainly wasn't mine. Ask the men who were dressed in tuxedos.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The cufflink belongs to one of the men in tuxedos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Gideon Cross",
+      "role": "Lead Mixologist",
+      "relation": "Fired by Julian last week; rehired secretly for one night to manage the VIP bar.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you when the lights flickered at 10:10 PM?",
+              "answer": "I was stuck behind the main indoor bar pouring champagne for a dozen angry guests. I didn't step foot outside.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Gideon claims he was stuck behind the main indoor bar during the blackout."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Why were you fired by Julian last week?",
+              "answer": "He accused me of stealing expensive vintage cognac, but it was just a inventory miscount. He apologized and brought me back for tonight.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Gideon was falsely accused of stealing cognac, leading to a temporary firing."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "How did the poison get into Julian's custom cocktail?",
+              "answer": "Someone must have slipped it in during the dark! From inside the bar, I even caught a weird blue chemical luminescence flash coming straight from the dark gazebo.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon claims he saw a blue chemical flash from the dark gazebo during the blackout."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did you see anyone near the gazebo before the lights went out?",
+              "answer": "Marcus walked past the patio with a glass of wine around 10:05 PM, looking pretty angry.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon saw Marcus walking near the patio at 10:05 PM."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Is that your silver monogrammed cufflink found in Julian's hand?",
+              "answer": "My cuffs? No, I wear button-up shirts behind the bar so they don't get wet. Wait, my left sleeve missing a button? Ah, must have lost it earlier.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Gideon claims he doesn't wear cufflinks, yet a button is missing from his sleeve."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Could anyone else access the private cocktail shaker?",
+              "answer": "Only the catering staff, but they all stayed in the kitchen area.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Catering staff stayed restricted to the kitchen."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Did Beatrice visit your bar tonight?",
+              "answer": "She ordered a sparkling water right before the toast and walked back to the ballroom.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrice ordered water at the bar before returning to the ballroom."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Why did you have a bottle of potassium cyanide in your locker?",
+              "answer": "That's absurd! Someone must have planted it there. I'm a bartender, not a chemist!",
+              "clue_type": "red_herring",
+              "notebook_summary": "Potassium cyanide was found in Gideon's locker."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "How could you see inside the gazebo if you were at the indoor bar?",
+              "answer": "I meant... I assumed there was a flash! Everyone knows fancy cocktail garnishes sometimes use glowing ice cubes.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon nervously stumbles over how he supposedly saw inside the dark gazebo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Marcus Thorne",
+      "role": "Lead Architect",
+      "relation": "Owed Julian ₹50 Lakhs for project penalties and breached contract.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you during the 10:10 PM blackout?",
+              "answer": "I was in the kitchen screaming at the head chef because my catered canapés were served cold. Half the kitchen staff will back me up.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus was arguing with the head chef in the kitchen during the blackout."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did you threaten Julian over the project penalties?",
+              "answer": "It was a heated business dispute, not a death threat. He was squeezing my firm out of the resort expansion.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus admits to a heated business dispute over project penalties."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Did you lose a silver monogrammed cufflink?",
+              "answer": "Yeah, I noticed one missing when I washed my hands in the kitchen sink around 10:15 PM. Must have dropped it earlier.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus lost his silver cufflink in the kitchen sink area before the murder."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Who did you see heading toward the garden before the lights cut?",
+              "answer": "I saw Gideon darting across the lawn holding a small glass vial right as the generator test began.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus saw Gideon running across the lawn with a small glass vial."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Did Celeste talk to you at all tonight?",
+              "answer": "She told me Julian was planning to ruin both of our companies by midnight.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Celeste told Marcus that Julian was ruining their companies."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Were you near the gazebo when Julian died?",
+              "answer": "No way. I was stuck in the blazing hot kitchen dealing with the chef.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus remained in the kitchen during the entire incident."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Why was your signature found on Julian's guest drink ticket?",
+              "answer": "Because he asked me to approve the custom cocktail order for the VIP table earlier that evening.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus approved the VIP cocktail order earlier in the evening."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did you see Beatrice in the ballroom?",
+              "answer": "She was right by the chocolate fountain talking to local politicians.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus confirms Beatrice was by the chocolate fountain."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Did Gideon have a motive against Julian?",
+              "answer": "Everyone knew Julian humiliated him last week and fired him without severance.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Everyone knew Julian humiliated and fired Gideon last week."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Celeste Duval",
+      "role": "Marketing Director",
+      "relation": "Former business partner whose firm was hostilely acquired by Julian.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when Julian was poisoned?",
+              "answer": "I was trapped inside the ladies' lounge because the electronic door latch jammed during the power flicker.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Celeste was trapped inside the ladies' lounge due to the power flicker."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did you send Julian that threatening text message today?",
+              "answer": "'You'll get what's coming to you tonight' was about the corporate lawsuit, not physical harm!",
+              "clue_type": "red_herring",
+              "notebook_summary": "Celeste sent Julian a threatening text message regarding a lawsuit."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did you notice anything unusual during the blackout?",
+              "answer": "I heard someone running down the gravel path outside the lounge window right after the lights went out.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Celeste heard someone running down the gravel path outside during the blackout."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you see Gideon around the bar tonight?",
+              "answer": "He was sweating profusely and kept staring at the private gazebo before the toast.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Gideon was sweating and staring at the private gazebo before the toast."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Could Marcus have slipped into the garden?",
+              "answer": "He was locked in an argument with the kitchen staff, so he couldn't have been in the garden.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Celeste confirms Marcus was stuck in the kitchen."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Why did you have a key to Julian's private office?",
+              "answer": "We used to share the executive suite before the hostile takeover. I haven't used that key in months.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Celeste possessed an old key to Julian's executive suite."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Who do you think had access to potassium cyanide?",
+              "answer": "Gideon! He handles all the specialized molecular mixology lab equipment for the resort bar.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon handles specialized molecular mixology lab equipment containing chemicals."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did Beatrice seem upset tonight?",
+              "answer": "Not at all. She looked relieved, like a massive weight had been lifted off her shoulders.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrice appeared relieved during the gala."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Did you drink any of the champagne toast?",
+              "answer": "I don't drink alcohol, so I only had sparkling mineral water all night.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Celeste only drank mineral water."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
