@@ -106,5 +106,11 @@
     "number": 18,
     "title": "Poison at the Grand Orchid Gala",
     "file": "case_2027-01-07.json"
+  },
+  {
+    "date": "2027-01-08",
+    "number": 19,
+    "title": "Murder in the Curator's Study",
+    "file": "case_2027-01-08.json"
   }
 ]

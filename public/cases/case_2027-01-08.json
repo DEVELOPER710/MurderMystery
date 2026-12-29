@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2027-01-08",
+  "case_number": 19,
+  "title": "Murder in the Curator's Study",
+  "briefing": {
+    "victim": "Julian Vance, 52 — Chief Art Curator",
+    "cause_of_death": "Stab wound to the chest from an antique silver letter opener at approximately 10:15 PM.",
+    "crime_scene": "Found inside his locked second-floor study. The museum's main security gates locked automatically during a 10:10 PM power surge, and the room could only be unlocked with Julian's fingerprint or a master digital fob.",
+    "timeline_anchor": "At 10:10 PM, the museum's emergency generator engaged for five minutes after a brief lightning storm tripped the main transformer."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Arthur lacked a valid alibi for the storm and harbored deep professional resentment over the forged painting scandal."
+    },
+    {
+      "id": "v_2",
+      "text": "Beatrice claimed she was in the west wing during the surge, yet she accidentally mentioned hearing the study's unique grandfather clock chime at 10:12 PM—a sound muffled and completely inaudible outside the heavy oak door."
+    },
+    {
+      "id": "v_3",
+      "text": "Charles had access to the master digital fobs and was spotted near the second-floor stairwell right before the power cut."
+    },
+    {
+      "id": "v_4",
+      "text": "Diana was observed near Julian's private office arguing about missing restoration funds shortly before the murder."
+    }
+  ],
+  "correct_verdict_id": "v_2",
+  "solution_explanation": "Beatrice claimed she was inspecting paintings in the distant west wing during the 10:10 PM power surge. However, she slipped up by stating she heard Julian's study clock chime at 10:12 PM. The study is heavily soundproofed, and its interior grandfather clock can only be heard from inside the room or directly outside its sealed door, proving she was right by the crime scene when Julian was killed.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Arthur Pendelton",
+      "role": "Assistant Curator",
+      "relation": "Longtime employee passed over for promotion; recently discovered Julian was blaming him for a forged artifact purchase.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the power surged at 10:10 PM?",
+              "answer": "I was down in the basement archive checking the humidity gauges because of the storm.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Arthur was in the basement archive during the surge."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you know Julian was going to blame you for the forged painting?",
+              "answer": "I found out yesterday. He was drafting a disciplinary memo to the board, but I planned to clear my name at tomorrow's meeting.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian was drafting a memo blaming Arthur for a forgery."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Who else had access to the master digital fobs?",
+              "answer": "Only Julian, Charles the head of security, and Beatrice as the lead restorer.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Master fobs were held only by Julian, Charles, and Beatrice."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone near the second-floor stairs around 10:05 PM?",
+              "answer": "I saw Charles walking up toward the private offices with his security tablet out.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Charles was seen heading toward the private offices at 10:05 PM."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Did anyone verify you were in the basement?",
+              "answer": "The automatic archive door logs record my fob scanning down there at 10:02 PM and exiting at 10:20 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Basement door logs confirm Arthur's presence from 10:02 to 10:20 PM."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Were you arguing with Julian earlier tonight?",
+              "answer": "Not arguing, just discussing inventory numbers. He seemed stressed about an audit.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Arthur discussed inventory with Julian earlier."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Could anyone hear noises from inside Julian's study during the blackout?",
+              "answer": "No, those rooms are lined with acoustic panels. You can't hear a thing from the hallway, let alone outside.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian's study is heavily soundproofed against outside noise."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "Did you touch the silver letter opener on Julian's desk?",
+              "answer": "I haven't been inside his office in weeks.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Arthur denies entering Julian's office recently."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "What do you think happened to Beatrice tonight?",
+              "answer": "She claimed she was in the west wing restoring the Renaissance canvas, but she loves wandering around the upper galleries.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Arthur notes Beatrice claims she was in the west wing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Beatrice Thorne",
+      "role": "Lead Art Restorer",
+      "relation": "Julian's former collaborator who was recently denied funding for her restoration laboratory.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you when the power surged?",
+              "answer": "I was working alone in the west wing gallery examining a varnish layer under my UV lamp.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrice claims she was working alone in the west wing."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Did Julian deny your lab funding request?",
+              "answer": "He did, but funding cuts happen all the time in this museum. It wasn't worth killing him over.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian denied Beatrice's lab funding request."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Did you hear anything unusual during the five-minute power outage?",
+              "answer": "Just the thunder outside—and right after the lights flickered, I clearly heard Julian's antique grandfather clock chime twice at 10:12 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice claims she heard the study's grandfather clock chime at 10:12 PM."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did anyone see you in the west wing during the surge?",
+              "answer": "No, the public galleries were completely empty after closing time at 9:00 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "No witnesses can confirm Beatrice was in the west wing."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "How did you feel about Julian's management style?",
+              "answer": "He was a tyrant who micromanaged every brushstroke and kept all the grant money for himself.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice resented Julian's micromanagement and financial control."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Was your master digital fob used tonight?",
+              "answer": "I kept it in my workbench drawer in the restoration lab the entire evening.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice claims her master fob stayed in her lab drawer."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Is the grandfather clock inside Julian's study loud?",
+              "answer": "It's an antique, but its chimes are deeply muffled by the thick oak door and wall panels.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrice acknowledges the study door muffles the grandfather clock."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Did Charles speak with you before the museum closed?",
+              "answer": "He dropped by my lab at 9:45 PM to drop off some solvent bottles.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Charles visited Beatrice's lab at 9:45 PM."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Did you touch the silver letter opener found at the scene?",
+              "answer": "I've never touched it in my life; I use scalpel blades for my work.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrice denies ever touching the murder weapon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Charles Vance",
+      "role": "Head of Security",
+      "relation": "Julian's estranged nephew who was deep in gambling debt and asked Julian for a loan.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you during the 10:10 PM power surge?",
+              "answer": "I was in the ground-floor security control room resetting the main breaker panel when the storm hit.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Charles was resetting the ground-floor breaker panel during the surge."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did Julian refuse to lend you money for your debts?",
+              "answer": "He said no, but I accepted it. Family disputes don't lead to murder.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian refused to give Charles a loan for his debts."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Why did Arthur see you heading toward the private offices at 10:05 PM?",
+              "answer": "I was checking the hallway fire extinguishers before doing my routine sweep.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Charles was checking hallway fire extinguishers right before the surge."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Did the security cameras record anything during the power surge?",
+              "answer": "The main grid went down, but our backup battery kept the hallway cameras rolling. Unfortunately, the hallway outside Julian's study has a blind spot right by the corner.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Hallway cameras have a blind spot right outside Julian's study."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Did you visit Beatrice before closing?",
+              "answer": "Yeah, I brought her some chemical solvents she requested for her lab around 9:45 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Charles dropped off solvents in Beatrice's lab at 9:45 PM."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Did anyone help you reset the breaker box?",
+              "answer": "I did it alone. It's my job when the storm trips the transformer.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Charles reset the breaker box by himself."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Did you notice anyone tampering with the digital locks?",
+              "answer": "Not on the logs. Only authorized fobs can bypass the electronic latch.",
+              "clue_type": "red_herring",
+              "notebook_summary": "No unauthorized fob tampering was recorded on the locks."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "When did you discover Julian's body?",
+              "answer": "Right after the generator turned off at 10:15 PM. I went upstairs to check his intercom and found the door unlocked.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Charles found the body right after the generator stopped at 10:15 PM."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Were you outside the west wing tonight?",
+              "answer": "Not at all, I stayed near the security desk and basement utility rooms all evening.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Charles claims he never went near the west wing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Diana Moore",
+      "role": "Chief Financial Officer",
+      "relation": "Museum administrator who uncovered financial discrepancies in Julian's departmental budget.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when the power cut out at 10:10 PM?",
+              "answer": "I was locked inside my ground-floor accounting office balancing the quarterly reports.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Diana was in her ground-floor accounting office during the power cut."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did you confront Julian about budget discrepancies?",
+              "answer": "I found missing acquisition funds in his department, yes. I told him he had until Friday to explain where the money went.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Diana confronted Julian about missing acquisition funds."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Could anyone corroborate your location in the office?",
+              "answer": "My office requires a keycard scan to enter, and my card logged me in at 8:00 PM and out at 10:30 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Diana's keycard logs confirm she stayed in her office all evening."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you go upstairs to the second-floor offices tonight?",
+              "answer": "I never went upstairs after the museum closed to visitors at 5:00 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Diana claims she never went upstairs after closing time."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Did Julian threaten you because of the audit?",
+              "answer": "He acted defensive, claiming the missing funds were spent on secret private acquisitions for the gallery.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian claimed missing funds were for secret acquisitions."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Did you notice anything unusual during the storm?",
+              "answer": "The lights flickered twice before going completely dark, which always happens when the old transformer gets overloaded.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Diana notes the transformer frequently flickers during storms."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Did you know Beatrice well?",
+              "answer": "Not really, she mostly kept to her lab in the west wing.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Diana confirms Beatrice's lab is located in the west wing."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Were you aware of the acoustic insulation in Julian's study?",
+              "answer": "Everyone on the administrative staff knows those rooms were built soundproof so curators could inspect artifacts in silence.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Administrative staff knew Julian's study was soundproof."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Did you have a master digital fob?",
+              "answer": "As CFO, I had a master card for the financial wing, but not for the curator's private study.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Diana had a financial master card, but no study fob."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
