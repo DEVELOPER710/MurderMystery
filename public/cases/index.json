@@ -112,5 +112,11 @@
     "number": 19,
     "title": "Murder in the Curator's Study",
     "file": "case_2027-01-08.json"
+  },
+  {
+    "date": "2027-01-09",
+    "number": 20,
+    "title": "Homicide at the Copper Key",
+    "file": "case_2027-01-09.json"
   }
 ]

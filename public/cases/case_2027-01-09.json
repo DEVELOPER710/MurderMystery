@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2027-01-09",
+  "case_number": 20,
+  "title": "Homicide at the Copper Key",
+  "briefing": {
+    "victim": "Julian Vance, 45 — Antiquarian Book Dealer",
+    "cause_of_death": "Stab wound to the chest with a brass letter opener at approximately 9:15 PM.",
+    "crime_scene": "Found locked inside his rare book vault. The heavy iron door could only be bolted from the inside or opened with a master brass key kept in the desk drawer. The window was bolted shut from within.",
+    "timeline_anchor": "At exactly 9:10 PM, a heavy thunderclap blew out the main fusebox in the basement, plunging the entire shop into complete darkness for five minutes until the emergency lamps kicked in."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Clara possessed the master brass key and was seen running from the alley right after the storm."
+    },
+    {
+      "id": "v_2",
+      "text": "Marcus claimed he was outside in the rain, yet he inadvertently revealed specific details about the interior bolt of the vault."
+    },
+    {
+      "id": "v_3",
+      "text": "Arthur lacked an alibi and held a deep grudge over stolen manuscripts."
+    },
+    {
+      "id": "v_4",
+      "text": "Marcus knew the exact position of the vault deadbolt, which was impossible to see from outside the dark room."
+    }
+  ],
+  "correct_verdict_id": "v_4",
+  "solution_explanation": "Marcus claimed he was standing outside the shop in the pouring rain during the 9:10 PM blackout, yet he spoke in detail about the vault door being jammed from the inside by its unique brass deadbolt—a feature entirely hidden from anyone outside the pitch-black room. Furthermore, other suspects place him inside the corridor near the vault just before the lights failed.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Clara Sterling",
+      "role": "Rare Book Restorer",
+      "relation": "Employee who suspected Julian was planning to fire her and replace her with a cheaper apprentice.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the power went out at 9:10 PM?",
+              "answer": "I was in the basement storage room looking for archival tape. The emergency generator down there flickered on almost immediately.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara was in the basement storage room during the blackout."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you take the master brass key from Julian's desk?",
+              "answer": "I didn't need to take it. Julian kept it hanging right on the wall hook beside his ledger all evening.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The master brass key was left hanging on the wall hook beside Julian's ledger."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Were you fighting with Julian about your employment?",
+              "answer": "We had a disagreement earlier, but he told me my restoration work was irreplaceable.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian praised Clara's restoration work earlier in the day."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone near the rare book vault around 9:05 PM?",
+              "answer": "I saw Marcus sneaking down the main hallway toward the vault with a heavy umbrella tucked under his arm.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Clara saw Marcus heading toward the vault with an umbrella at 9:05 PM."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "How do you know what weapon was used?",
+              "answer": "Everyone in the shop knows Julian kept that heavy brass letter opener on his mahogany desk.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The brass letter opener from the desk was common knowledge."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Was Arthur near the basement during the blackout?",
+              "answer": "No, Arthur was upstairs cataloging inventory near the front window the entire evening.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Arthur was cataloging inventory near the front window upstairs."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Why were your fingerprints on the basement fusebox?",
+              "answer": "Because I went to check the backup switches when the lights went out!",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara touched the basement fusebox to check the backup switches."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "Did Marcus have a reason to visit Julian tonight?",
+              "answer": "Marcus claimed he was returning a borrowed book, but Julian banned him from the shop last week.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus was banned from the shop last week despite claiming he was returning a book."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Could someone lock the vault from the outside?",
+              "answer": "Only if they used the master brass key to throw the interior deadbolt mechanism from the exterior lock cylinder.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The vault can be locked from the outside using the master brass key."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Marcus Vance",
+      "role": "Julian's Estranged Brother",
+      "relation": "Disinherited sibling heavily in debt who demanded a cash payout from the shop's assets.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you when the lights cut out at 9:10 PM?",
+              "answer": "Standing outside on the front porch under the awning, trying to stay dry in that terrible thunderstorm.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus claims he was standing outside on the front porch during the blackout."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Did you manage to speak with Julian before he died?",
+              "answer": "He refused to let me inside! He locked himself in that vault and dropped the brass deadbolt so I couldn't bug him.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus reveals intimate knowledge of the vault deadbolt position."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Why did Julian disinherit you from the family trust?",
+              "answer": "Because I borrowed a few rare first editions to pay off some poker debts. Honest mistakes.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus stole rare first editions to pay off gambling debts."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did anyone see you standing on the front porch?",
+              "answer": "Arthur glanced out the front window around 9:15 PM and definitely saw me standing right there.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus claims Arthur saw him outside through the front window."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "How did you know the vault door was bolted from the inside?",
+              "answer": "I... I heard the heavy metal click echoing through the air vents when he locked it before the storm hit.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus nervously changes his story about how he knew the vault was bolted."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Did you borrow Clara's umbrella tonight?",
+              "answer": "I don't even know where Clara keeps her things. I had my own umbrella.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus denies using Clara's umbrella."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Why was a muddy boot print found inside the private hallway?",
+              "answer": "That's ridiculous, I stayed entirely on the outside porch the whole time.",
+              "clue_type": "red_herring",
+              "notebook_summary": "A muddy boot print was found in the private hallway."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Did you touch the master brass key on the wall hook?",
+              "answer": "I never stepped foot past the front foyer, so I didn't see any keys.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus denies entering the foyer where the key hook is located."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "What did you do when the emergency lights came on at 9:15 PM?",
+              "answer": "I knocked on the front door again, and when nobody answered, I walked around the block.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus walked around the block after the lights returned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Arthur Pendelton",
+      "role": "Senior Shop Assistant",
+      "relation": "Loyal employee of twenty years who managed shop sales and customer accounts.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you stationed during the 9:10 PM blackout?",
+              "answer": "At the front counter wrapping a customer's purchase under the emergency lantern light.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Arthur was wrapping a customer purchase at the front counter during the blackout."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did you notice anyone entering the restricted back hallway?",
+              "answer": "I saw Marcus slip past the counter toward the back around 9:05 PM, right before Julian went into the vault.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Arthur saw Marcus slip past the counter toward the back at 9:05 PM."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Did Julian ever accuse you of mishandling funds?",
+              "answer": "Never. Julian trusted me with the shop accounts more than he trusted his own brother.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian trusted Arthur completely with shop accounts."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Did you look out the front window and see Marcus at 9:15 PM?",
+              "answer": "I did. He was pacing back and forth on the wet pavement looking extremely agitated.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Arthur confirms Marcus was pacing outside on the pavement at 9:15 PM."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Where was the master brass key kept at closing time?",
+              "answer": "Always on the wall hook by the ledger, unless Julian took it out to open the vault door.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The master brass key was normally on the wall hook unless used for the vault."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Why is there a missing manuscript from the locked vault?",
+              "answer": "Only Julian and the person with the master key could have accessed it.",
+              "clue_type": "red_herring",
+              "notebook_summary": "A manuscript is missing from the locked vault."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Could anyone hear the vault locking mechanism from the front counter?",
+              "answer": "Absolute silence up front. You wouldn't hear a thing from the vault unless you were standing right outside its heavy iron door.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The vault locking mechanism cannot be heard from the front counter."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did Clara leave the basement during the storm?",
+              "answer": "She came up once to grab a ledger at 8:50 PM, but went right back down before things got dark.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara went back down to the basement before the blackout."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Did you have any arguments with Julian recently?",
+              "answer": "We discussed retiring my position next year, but it was all amicable.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Arthur discussed retiring next year amicably."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Dr. Helena Voss",
+      "role": "Regular Collector & Historian",
+      "relation": "Frequent buyer who spent thousands at the shop; rumored to be buying stolen artifacts.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when the power failed at 9:10 PM?",
+              "answer": "Browsing the medical history section near the back aisle, waiting for Julian to appraise a rare translation.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Voss was browsing the medical history section during the blackout."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did you see anyone near the vault before the lights went out?",
+              "answer": "I saw Marcus arguing with Julian through the glass pane of the office door around 9:00 PM.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dr. Voss saw Marcus arguing with Julian at 9:00 PM."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Were you buying stolen items from Julian?",
+              "answer": "I am a respected academic! I only purchase authenticated, legal texts.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Voss denies purchasing stolen items."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you hear anything unusual from inside the vault during the blackout?",
+              "answer": "Just a muffled scuffle and a heavy thid, followed by the metallic clang of a deadbolt sliding shut.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dr. Voss heard a scuffle and a deadbolt sliding shut from the vault during the blackout."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Did you leave the shop before the police arrived?",
+              "answer": "I stayed near the front exit with Arthur the entire time the lights were out.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Voss stayed near the front exit with Arthur during the blackout."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Why did Julian look stressed before closing?",
+              "answer": "He mentioned someone was trying to blackmail him over family secrets.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian was being blackmailed over family secrets."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Did you notice Marcus outside after the murder?",
+              "answer": "Yes, he was banging on the front window pretending he had been locked out in the rain the whole time.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dr. Voss observed Marcus pretending he was locked outside the whole time."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Were you carrying a heavy leather satchel?",
+              "answer": "Naturally, I carry my research notes everywhere I go.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dr. Voss carried a heavy leather satchel for research notes."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Did you see Clara during your visit?",
+              "answer": "She headed down the basement stairs right before I arrived at 8:45 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dr. Voss saw Clara head down to the basement at 8:45 PM."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
