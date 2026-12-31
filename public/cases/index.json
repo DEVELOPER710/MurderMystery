@@ -118,5 +118,11 @@
     "number": 20,
     "title": "Homicide at the Copper Key",
     "file": "case_2027-01-09.json"
+  },
+  {
+    "date": "2027-01-10",
+    "number": 21,
+    "title": "Death at the Azure Lighthouse",
+    "file": "case_2027-01-10.json"
   }
 ]

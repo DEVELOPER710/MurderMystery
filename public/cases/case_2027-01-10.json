@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2027-01-10",
+  "case_number": 21,
+  "title": "Death at the Azure Lighthouse",
+  "briefing": {
+    "victim": "Julian Vance, 42 — Marine Biologist and Lighthouse Curator",
+    "cause_of_death": "Blunt force trauma to the forehead with a heavy brass telescope at approximately 10:15 PM inside the lantern room.",
+    "crime_scene": "The lighthouse keeper's top-floor observation deck was locked from the inside. The storm shutters were bolted shut, and the victim's journal, which contained proof of grant embezzlement, was missing.",
+    "timeline_anchor": "At 10:10 PM, a sudden rogue wave shorted the lighthouse's main diesel generator, causing a total blackout in the coastal tower for 8 minutes until the emergency battery engaged."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Dr. Maya claimed she was locked in the marine laboratory, but her muddy boots point to the cliff path."
+    },
+    {
+      "id": "v_2",
+      "text": "Gideon turned off the exterior floodlight and used the service ladder to slip past the locked observation door undetected."
+    },
+    {
+      "id": "v_3",
+      "text": "Leo stayed in the engine room, yet he somehow knew the heavy brass telescope was missing before anyone entered the tower."
+    },
+    {
+      "id": "v_4",
+      "text": "Chloe was on the lower landing during the blackout and could have easily climbed the spiral stairs to confront Julian."
+    }
+  ],
+  "correct_verdict_id": "v_2",
+  "solution_explanation": "Gideon claimed he was trapped inside the locked basement gear room during the 10:10 PM blackout, yet other testimonies place him climbing the exterior service ladder. Furthermore, he accidentally revealed intimate knowledge about the position of the heavy brass telescope inside the sealed lantern room before the body was even discovered.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Dr. Maya Lin",
+      "role": "Senior Researcher",
+      "relation": "Colleague who suspected Julian was planning to take sole credit for their deep-sea research.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the power failed at 10:10 PM?",
+              "answer": "I was in the basement laboratory securing the water samples. The emergency backup light flickered right above my desk.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Maya was in the basement lab during the 10:10 PM power failure."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you argue with Julian earlier tonight?",
+              "answer": "We had a minor disagreement over the grant budget at dinner, but nothing that would make me wish him harm.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Maya had a minor budget disagreement with Julian at dinner."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Who had access to the upper lantern room?",
+              "answer": "Only Julian held the master key, though Gideon was always tinkering with the maintenance hatches outside the tower.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon frequently tinkered with the exterior maintenance hatches of the tower."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone near the spiral staircase around 10:00 PM?",
+              "answer": "I saw Gideon hauling a heavy toolbox up the exterior service ladder toward the upper catwalk just before the storm hit.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Maya saw Gideon carrying a toolbox up the exterior service ladder before the storm."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Were you aware Julian was embezzling research funds?",
+              "answer": "Everyone in the institute suspected it. He bought a luxury yacht last month on a curator's salary.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Staff suspected Julian was embezzling funds to buy a yacht."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Could anyone hear footsteps from the basement?",
+              "answer": "The old stone walls absorb all sound. You couldn't hear someone walking upstairs even if they stomped.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Thick stone walls prevent basement occupants from hearing upstairs movement."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Did you leave the laboratory at all during the night?",
+              "answer": "I stepped out to the courtyard for fresh air around 9:45 PM, but came right back inside when the wind picked up.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Maya stepped into the courtyard briefly at 9:45 PM."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "What do you know about the missing research journal?",
+              "answer": "Julian kept all his financial notes locked in his desk drawer, not the lantern room.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian kept financial notes in his desk, not the lantern room."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Did Gideon mention anything unusual to you?",
+              "answer": "He kept complaining that Julian was going to shut down the weather station and fire everyone.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon feared Julian was going to shut down the weather station and fire the staff."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Gideon Vance",
+      "role": "Assistant Lighthouse Keeper",
+      "relation": "Julian's estranged younger brother who was facing eviction from the property.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you during the 10:10 PM blackout?",
+              "answer": "I was locked inside the generator shed trying to fix the blown fuse. Pitch black out there!",
+              "clue_type": "red_herring",
+              "notebook_summary": "Gideon claims he was locked inside the dark generator shed during the blackout."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Did you have a motive to fight with your brother?",
+              "answer": "He was evicting me from the cottage next week. Where was I supposed to go? But family is family.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian was evicting Gideon from his cottage next week."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "How did the killer enter the locked lantern room?",
+              "answer": "By sliding through the exterior ventilation hatch and using the heavy brass telescope standing right by the window to smash... wait, I mean, nobody knew about that hatch!",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon accidentally revealed details about the murder weapon and the ventilation hatch before anyone else."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did anyone see you near the generator shed?",
+              "answer": "Chloe walked past with the tea cart around 10:00 PM and saw me struggling with the breaker switch.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Chloe saw Gideon working by the generator shed at 10:00 PM."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Why were your muddy bootprints found on the upper observation deck?",
+              "answer": "I went up there earlier in the afternoon to clean the salt spray off the glass windows!",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon admits his muddy boots were on the upper observation deck earlier in the day."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Did Julian keep the lantern room door bolted from the inside?",
+              "answer": "Always. He hated drafts. Only a thin wire through the latch could drop the interior lock shut from the outside.",
+              "clue_type": "key_clue",
+              "notebook_summary": "An interior lock can be dropped shut from the outside using a thin wire."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "What were you doing with the exterior service ladder?",
+              "answer": "Checking the lightning rod before the storm hit. Standard protocol.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Gideon claims he used the service ladder to check the lightning rod."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Did you take Julian's embezzlement journal?",
+              "answer": "Why would I want his boring financial papers? I wanted his house, not his math homework.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Gideon denies taking the financial journal."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Did you own a heavy brass telescope?",
+              "answer": "No, the only heavy brass scope in the entire complex was bolted to the mount in Julian's lantern room.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon confirms the only heavy brass telescope was kept in the lantern room."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Leo Thorne",
+      "role": "Chief Engineer",
+      "relation": "Responsible for lighthouse maintenance; heavily in debt to local loan sharks.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you when the power grid failed?",
+              "answer": "Down in the main engine room bleeding the fuel lines. It's loud down there; I didn't hear a thing until the emergency lights kicked on.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Leo was bleeding fuel lines in the loud engine room during the blackout."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did Julian threaten your job recently?",
+              "answer": "He threatened to dock my pay because the foghorn acted up last Tuesday. False alarm, really.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian threatened to dock Leo's pay over a malfunctioning foghorn."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Did you notice anyone tampering with the generator?",
+              "answer": "Someone jammed a wooden wedge into the main breaker box outside to trip the power intentionally.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The main breaker box was intentionally tripped with a wooden wedge."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Did you see Gideon during your shift?",
+              "answer": "Yeah, he hurried past the engine room hatch carrying a greasy wrench right after the lights went out.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Leo saw Gideon hurry past the engine room hatch right after the power cut."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Why was your wrench found on the upper catwalk?",
+              "answer": "I left my toolkit down in the workshop! Someone must have borrowed it.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Leo claims someone borrowed his toolkit from the workshop."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Could someone climb the outside of the tower in this storm?",
+              "answer": "Only a lunatic. The wind off the cliffs would blow you straight into the rocks unless you used the safety harness on the service ladder.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Climbing the tower exterior requires using the safety harness on the service ladder."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Did you know about Julian's missing research grant?",
+              "answer": "Everyone knew. He bragged about keeping the embezzled cash in a leather pouch in his desk.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Leo believed Julian kept embezzled cash in his desk pouch."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Was the lantern room door locked when you went up to investigate?",
+              "answer": "Locked tight from the inside. We had to use a crowbar to pry it open once the emergency lights restored.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The lantern room door had to be pried open with a crowbar after the blackout."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Did you talk to Chloe around 10:00 PM?",
+              "answer": "She brought me a cup of black coffee while I was checking the turbine pressure.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Leo was drinking coffee with Chloe near the turbine at 10:00 PM."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Chloe Sterling",
+      "role": "Estate Cook and Housekeeper",
+      "relation": "Loyal employee who was secretly engaged to Julian's rival researcher.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you during the 10:10 PM blackout?",
+              "answer": "In the ground-floor kitchen cleaning up dinner dishes by candlelight.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Chloe was cleaning dishes in the ground-floor kitchen during the blackout."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did you hear any commotion from upstairs?",
+              "answer": "Just the wind howling against the glass. The storm was ferocious tonight.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Chloe only heard the wind howling during the storm."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did anyone pass through the kitchen before the power went out?",
+              "answer": "Gideon rushed through around 10:05 PM heading toward the exterior cliffside stairs in a huge hurry.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon rushed through the kitchen toward the cliffside stairs at 10:05 PM."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you notice anything missing from Julian's office?",
+              "answer": "His leather journal was gone from the bookshelf when I brought his tea up earlier in the evening.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian's journal was missing from his bookshelf earlier in the evening."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Did you see Maya leave her laboratory?",
+              "answer": "She never left the basement; I dropped off a mug of tea for her down there at 9:50 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Chloe confirms Maya was in the basement lab drinking tea at 9:50 PM."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Who had access to the service ladder safety harness key?",
+              "answer": "Only Julian and Gideon kept copies of the harness locker key on their keyrings.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Only Julian and Gideon possessed keys to the service ladder safety harness locker."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "Did Gideon mention where he was going?",
+              "answer": "He muttered something about stopping Julian before it was too late to save his cottage.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Gideon muttered about stopping Julian to save his cottage before the murder."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Were the interior stairs guarded?",
+              "answer": "The spiral staircase was completely empty because everyone was taking shelter from the gale winds downstairs.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The interior spiral staircase was deserted during the storm."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "What is your opinion of Julian?",
+              "answer": "He was a cold man, but he didn't deserve whatever happened to him in that dark tower.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Chloe felt Julian was a cold man."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
