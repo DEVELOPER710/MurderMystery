@@ -124,5 +124,11 @@
     "number": 21,
     "title": "Death at the Azure Lighthouse",
     "file": "case_2027-01-10.json"
+  },
+  {
+    "date": "2027-01-11",
+    "number": 22,
+    "title": "Blood on the Silicon Stage",
+    "file": "case_2027-01-11.json"
   }
 ]

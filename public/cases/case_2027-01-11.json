@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2027-01-11",
+  "case_number": 22,
+  "title": "Blood on the Silicon Stage",
+  "briefing": {
+    "victim": "Julian Cross, 42 — Tech CEO and Founder of Nexus Dynamics",
+    "cause_of_death": "Stab wound to the chest with a custom titanium letter opener at approximately 10:20 PM.",
+    "crime_scene": "Found locked inside his private server-room office on the 8th floor. The digital keypad lock required a dynamic pin generated every hour, and Julian's terminal showed the door was locked from the inside at 10:15 PM.",
+    "timeline_anchor": "At 10:15 PM, the building's automated climate control system purged nitrogen gas into the server room for a 3-minute safety drill, forcing anyone inside to evacuate unless they manually overrode the valve using the physical bypass switch."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Marcus hacked the master database and eliminated the financial audit files before Julian could expose his embezzlement."
+    },
+    {
+      "id": "v_2",
+      "text": "Elena claimed she was in the cafeteria during the nitrogen purge, but she knew the exact manual override code required to stay inside the sealed server room."
+    },
+    {
+      "id": "v_3",
+      "text": "Sarah manipulated the security terminal to lock the server room remotely from the ground floor to trap Julian."
+    },
+    {
+      "id": "v_4",
+      "text": "David used his administrative credentials to disable the internal fire escape sensors on the 8th floor."
+    }
+  ],
+  "correct_verdict_id": "v_2",
+  "solution_explanation": "Elena claimed she was downstairs in the cafeteria when the 10:15 PM nitrogen purge forced an evacuation of the server room. However, she accidentally revealed intimate knowledge of the physical manual override switch inside the sealed office—a hidden mechanism known only to those present inside the room during the purge or those who locked themselves in with the victim.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Marcus Vance",
+      "role": "Chief Financial Officer",
+      "relation": "Long-time business partner whose department was under internal audit for missing R&D funds.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you at 10:15 PM when the nitrogen purge started?",
+              "answer": "I was in the 3rd-floor conference room hosting a video call with our Tokyo investors. My login logs prove I was active on the terminal.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus was logged into a video call on the 3rd floor during the purge."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Were you worried about Julian's ongoing financial audit?",
+              "answer": "Not at all. The audit was clearing my department; Julian actually emailed me at 10:00 PM saying my figures were fully verified.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian emailed Marcus at 10:00 PM stating his financial figures were verified."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Who had access to the server room's manual override switch?",
+              "answer": "Only senior executives and the lead systems engineer. You have to physically flip a toggle behind the main server rack to stay inside during a purge.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The manual override toggle is located physically behind the main server rack."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone heading up to the 8th floor before 10:15 PM?",
+              "answer": "I saw Elena walking toward the executive elevator bank around 10:05 PM carrying a heavily padded laptop case.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus saw Elena heading to the 8th-floor elevators at 10:05 PM."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "Why were your financial reports flagged last week?",
+              "answer": "A routine software glitch in the accounting module. It was patched days ago.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus claims flagged reports were due to a software glitch."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Was Sarah working late on the ground floor?",
+              "answer": "Yes, she was at the reception desk managing courier pickups until 10:30 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Sarah was managing courier pickups at the front desk until 10:30 PM."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Could someone enter the server room without the dynamic PIN?",
+              "answer": "Only if they used the master maintenance key card kept in the ground-floor security locker.",
+              "clue_type": "red_herring",
+              "notebook_summary": "A master maintenance key card is kept in the ground-floor security locker."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "What was Elena's relationship with Julian recently?",
+              "answer": "Strained. Julian rejected her prototype software architecture yesterday and threatened to strip her team's funding.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian rejected Elena's software architecture and threatened her funding."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Did David leave the server room floor tonight?",
+              "answer": "David was down in the basement hardware lab running diagnostics the entire evening.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "David was running diagnostics in the basement hardware lab all evening."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Elena Rostova",
+      "role": "Lead Software Architect",
+      "relation": "Head of the AI development division whose flagship project was recently cancelled by Julian.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Where were you when the nitrogen purge alarm sounded at 10:15 PM?",
+              "answer": "I was down in the ground-floor cafeteria grabbing a late coffee. Ask the barista, I was standing right at the counter.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena claims she was at the ground-floor cafeteria counter during the purge."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "How do you feel about Julian cancelling your AI project?",
+              "answer": "Disappointed, obviously, but science moves on. I was already pitching my code to rival firms.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena claims she was already moving on to pitch her code elsewhere."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "What happens during the server room nitrogen purge?",
+              "answer": "All oxygen is displaced to put out potential electrical fires, and unless you flip the manual override toggle behind the rack, you'll pass out in seconds.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena demonstrates detailed knowledge of the hidden manual override toggle."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did Julian call you into his office tonight?",
+              "answer": "No, I didn't speak to him after the morning board meeting. I stayed away from the 8th floor entirely.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Elena claims she never went to the 8th floor after the morning meeting."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "Why was your employee ID logged at the 8th-floor elevator at 10:08 PM?",
+              "answer": "I... I went up briefly to drop off a flash drive on David's desk, but came straight back down before the purge started.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena's ID scanned on the 8th floor at 10:08 PM, contradicting her alibi."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Did anyone join you in the cafeteria around 10:15 PM?",
+              "answer": "Sarah was restocking the napkin dispensers right next to me when the emergency klaxons went off.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena claims Sarah was near her in the cafeteria during the klaxons."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Can the server room door be locked from the outside during a purge?",
+              "answer": "Only by someone holding the master administrative override console at the main security desk.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The server room can be locked externally via the master security console."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "How did you know about the manual override switch details?",
+              "answer": "Everyone on the engineering team reads the standard safety manual when they get hired.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena defends her knowledge of the override switch using standard onboarding manuals."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Did Marcus have any reason to harm Julian?",
+              "answer": "Only if he wanted to hide the massive accounting discrepancies in his division.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Elena suspects Marcus had motives regarding financial discrepancies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "David Ortiz",
+      "role": "Systems Infrastructure Engineer",
+      "relation": "Head technician responsible for maintaining the building's automated security and climate systems.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Where were you when the nitrogen purge triggered at 10:15 PM?",
+              "answer": "In the basement server annex replacing a faulty cooling pump. My keycard logged me down there from 9:30 to 11:00 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "David was in the basement server annex replacing a pump during the purge."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did you program the 10:15 PM nitrogen purge for Julian's office?",
+              "answer": "The system runs automated weekly safety cycles on all floors. I didn't manually trigger this one.",
+              "clue_type": "red_herring",
+              "notebook_summary": "David states the nitrogen purge was part of an automated weekly safety cycle."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Did you notice anyone tampering with the 8th-floor climate controls?",
+              "answer": "Somebody accessed the local override terminal on the 8th-floor landing at 10:10 PM to extend the nitrogen release time by two minutes.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The 8th-floor climate terminal was accessed at 10:10 PM to extend the purge."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Could Elena have reached the server room before the purge?",
+              "answer": "Easily. The executive elevator from the lobby goes straight to the 8th-floor private foyer in 45 seconds.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The elevator reaches the 8th-floor private foyer from the lobby in 45 seconds."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Did you have any disputes with Julian?",
+              "answer": "He yelled at me yesterday because the server backup took ten minutes longer than usual. Standard boss behavior.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian scolded David over a slow server backup."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Was Sarah in the cafeteria at 10:15 PM?",
+              "answer": "I saw her walking past the basement service stairs heading up to the ground floor right around 10:12 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Sarah was seen heading to the ground floor via basement stairs at 10:12 PM."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Why would someone extend the nitrogen purge duration?",
+              "answer": "To ensure that anyone trapped inside wouldn't survive long enough to reach the door.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Extending the purge ensures anyone trapped inside cannot survive."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did Marcus visit the basement today?",
+              "answer": "No, Marcus never sets foot down here. He hates the noise of the cooling units.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus never visits the noisy basement cooling units."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Was the titanium letter opener missing from your toolkit?",
+              "answer": "That wasn't my tool—it was a custom corporate gift sitting right on Julian's desk.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The murder weapon was a corporate gift from Julian's desk, not a tool."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Sarah Lin",
+      "role": "Receptionist & Executive Assistant",
+      "relation": "Manages Julian's daily schedule and controls visitor access to the upper executive suites.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when the nitrogen purge went off at 10:15 PM?",
+              "answer": "At the front reception desk logging the night courier packages. I didn't leave the lobby until 10:30 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Sarah claims she was logging courier packages at the front desk during the purge."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did anyone visit Julian after hours tonight?",
+              "answer": "Elena went up around 10:05 PM, and Marcus was pacing near the elevator bank shortly after.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Sarah saw Elena go upstairs at 10:05 PM and Marcus near the elevators."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Were you aware of any tension between Julian and his staff?",
+              "answer": "Julian was under immense stress from the board over falling stock prices, but nothing out of the ordinary.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian was stressed over falling stock prices."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you leave the reception desk to go to the cafeteria?",
+              "answer": "Only for two minutes at 10:10 PM to grab a fresh bottle of water before the night rush.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Sarah briefly visited the cafeteria for water at 10:10 PM."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Who had the temporary override codes for the 8th floor?",
+              "answer": "Julian kept his master credentials programmed into his desk terminal, but I managed the backup keys in reception.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Sarah managed backup keys at reception while Julian used his desk terminal."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Did you see Elena come back down from the 8th floor?",
+              "answer": "No, I didn't see her return to the lobby at all after she went up with her laptop case.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Sarah confirms Elena never returned to the lobby after going upstairs."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "What did Elena say when she took the executive elevator?",
+              "answer": "She didn't say a word. She just looked straight ahead, gripping her laptop case like her life depended on it.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Elena looked tense and gripped her laptop case tightly in the elevator."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Could David have left the basement without logging out?",
+              "answer": "His badge scanners are biometric; he can't bypass them without triggering an alert.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "David's biometric badge scanners make it impossible for him to leave undetected."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Why did Julian keep a titanium letter opener on his desk?",
+              "answer": "It was a promotional item from a hardware vendor we partnered with last year.",
+              "clue_type": "red_herring",
+              "notebook_summary": "The letter opener was a promotional item from a hardware vendor."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
