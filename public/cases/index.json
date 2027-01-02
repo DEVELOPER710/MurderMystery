@@ -130,5 +130,11 @@
     "number": 22,
     "title": "Blood on the Silicon Stage",
     "file": "case_2027-01-11.json"
+  },
+  {
+    "date": "2027-01-12",
+    "number": 23,
+    "title": "Murder in the Maestro's Suite",
+    "file": "case_2027-01-12.json"
   }
 ]

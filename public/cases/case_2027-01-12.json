@@ -1,0 +1,378 @@
+{
+  "case_id": "d-2027-01-12",
+  "case_number": 23,
+  "title": "Murder in the Maestro's Suite",
+  "briefing": {
+    "victim": "Julian Vance, 52 — Renowned Symphony Conductor",
+    "cause_of_death": "Blunt force trauma to the temple from a heavy brass metronome at approximately 10:15 PM.",
+    "crime_scene": "Found inside his locked penthouse studio. The heavy oak balcony door was unlatched from the inside, but the main door was deadbolted from the inside with the key missing from the key hook.",
+    "timeline_anchor": "At 10:10 PM, the building's central fire alarm went off for four minutes, causing all residents to evacuate into the ground-floor courtyard and disabling the electronic elevator logs."
+  },
+  "culprit_id": "suspect_2",
+  "verdict_options": [
+    {
+      "id": "v_1",
+      "text": "Beatrix had access to the master skeleton key and hated Julian for ruining her audition."
+    },
+    {
+      "id": "v_2",
+      "text": "Dorian triggered the fire alarm manually and claimed to be on the back patio despite freezing weather."
+    },
+    {
+      "id": "v_3",
+      "text": "Clara slipped upstairs during the fire alarm to stop Julian from revealing her forged orchestra credentials."
+    },
+    {
+      "id": "v_4",
+      "text": "Julian was killed by Dorian, who used the fire alarm to mask his entry and knew specific details about the heavy brass metronome."
+    }
+  ],
+  "correct_verdict_id": "v_4",
+  "solution_explanation": "Dorian claimed he was isolated on the freezing back patio during the 10:10 PM fire alarm, yet he accidentally slipped up and mentioned the heavy brass metronome was missing before anyone else entered the room. Furthermore, other suspects confirm he was missing from the courtyard during the alarm, and he had the opportunity to slip down the fire escape.",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name": "Beatrix Vance",
+      "role": "First Violinist & Ex-Wife",
+      "relation": "Divorced Julian three years ago; currently fighting for alimony arrears totaling $40,000.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s1_r1_a",
+              "question": "Where were you when the fire alarm sounded at 10:10 PM?",
+              "answer": "Standing right by the courtyard fountain with Clara. Half the orchestra members saw us shivering together by the benches.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrix claims she was by the courtyard fountain with Clara during the fire alarm."
+            },
+            {
+              "id": "s1_r1_b",
+              "question": "Did you take the master skeleton key from the lobby hook?",
+              "answer": "I touched it out of habit at 10:05 PM to see if it was there, but I left it hanging when the receptionist walked past.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrix touched the master skeleton key at 10:05 PM but left it hanging."
+            },
+            {
+              "id": "s1_r1_c",
+              "question": "Were you arguing with Julian over alimony earlier tonight?",
+              "answer": "He promised to pay the $40,000 arrears tomorrow morning after our concert. Why would I kill my only source of back-pay?",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian promised to pay Beatrix's alimony arrears tomorrow morning."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s1_r2_a",
+              "question": "Did you see anyone head toward the penthouse stairs before 10:10 PM?",
+              "answer": "I saw Dorian walking briskly past the mezzanine hallway toward the fire exit around 10:02 PM. He looked extremely agitated.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Beatrix saw Dorian head toward the mezzanine fire exit at 10:02 PM."
+            },
+            {
+              "id": "s1_r2_b",
+              "question": "How did you know the brass metronome was used as the weapon?",
+              "answer": "Wait—how do you know it was the metronome? I only assumed because it's the heaviest thing on his desk!",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrix guessed the heavy desk item was the metronome."
+            },
+            {
+              "id": "s1_r2_c",
+              "question": "Was Clara standing next to you the entire time during the alarm?",
+              "answer": "Yes, we walked out of the green room together the second the alarm shrieked.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrix confirms Clara evacuated with her immediately when the alarm started."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s1_r3_a",
+              "question": "Why were your fingerprints found on the penthouse door handle?",
+              "answer": "I knocked on his door at 9:45 PM to drop off my sheet music corrections. He didn't answer, so I slid them under.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Beatrix's prints are on the penthouse door because she dropped off sheet music earlier."
+            },
+            {
+              "id": "s1_r3_b",
+              "question": "What was Dorian's relationship with Julian really like?",
+              "answer": "Abysmal. Julian threatened to strip Dorian of his solo performance slot and blacklist him from the philharmonic today.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Julian threatened to strip Dorian of his solo performance and blacklist him."
+            },
+            {
+              "id": "s1_r3_c",
+              "question": "Could someone reach the penthouse without taking the elevator?",
+              "answer": "Only by scaling the exterior fire escape from the mezzanine level.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The exterior fire escape connects the mezzanine directly to the penthouse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_2",
+      "name": "Dorian Sterling",
+      "role": "Assistant Conductor & Protégé",
+      "relation": "Ambitious understudy who desperately wanted the lead conductor position for the upcoming world tour.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s2_r1_a",
+              "question": "Why did the fire alarm go off at 10:10 PM?",
+              "answer": "Faulty smoke detector in the basement kitchen probably. The wiring in this old building is a complete hazard.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dorian claims a faulty basement detector caused the fire alarm."
+            },
+            {
+              "id": "s2_r1_b",
+              "question": "Where were you between 10:00 PM and 10:20 PM?",
+              "answer": "Out on the cold back patio getting some fresh air. The heavy metal patio door was jammed, so I was stuck outside the whole time.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Dorian claims he was trapped outside on the back patio during the alarm."
+            },
+            {
+              "id": "s2_r1_c",
+              "question": "Who else knew how to manually trigger the fire alarm system?",
+              "answer": "Anyone with access to the hallway utility boxes. You just pull the glass-break lever—though it makes a piercing siren right next to the ear.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Pulling the hallway fire alarm lever produces an immediate, piercing local siren."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s2_r2_a",
+              "question": "Did Julian confront you about your solo performance today?",
+              "answer": "He gave me some constructive feedback, nothing more. We were on great terms artistically.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dorian downplays any professional conflict with Julian."
+            },
+            {
+              "id": "s2_r2_b",
+              "question": "How did you find the crime scene after the alarm stopped?",
+              "answer": "I went up at 10:20 PM to check on Julian, and I saw the heavy brass metronome lying shattered on the floor next to him.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dorian revealed details about the metronome being on the floor before anyone entered."
+            },
+            {
+              "id": "s2_r2_c",
+              "question": "Was the back patio door locked from the outside?",
+              "answer": "No, it opens inward, but the wind kept blowing it shut against the frame.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "The patio door can swing shut due to the wind."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s2_r3_a",
+              "question": "Did anyone see you on the patio during the 10:10 PM alarm?",
+              "answer": "It was pitch dark out there, so nobody would have noticed me standing by the railing.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "No witnesses can confirm Dorian was on the back patio."
+            },
+            {
+              "id": "s2_r3_b",
+              "question": "Why were your muddy footprints found on the fire escape stairs?",
+              "answer": "I went up to check the roof garden earlier this afternoon when it was raining! That's all.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dorian's muddy prints are on the fire escape stairs from earlier."
+            },
+            {
+              "id": "s2_r3_c",
+              "question": "Did Clara have a motive to dislike Julian?",
+              "answer": "She was terrified of him. He found out her conservatory degree was completely fabricated.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Dorian points out Julian discovered Clara's degree was forged."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_3",
+      "name": "Clara Higgins",
+      "role": "Orchestra Manager",
+      "relation": "Administrative head who handled payroll and had access to confidential personnel records.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s3_r1_a",
+              "question": "Did you leave Beatrix's side during the fire alarm?",
+              "answer": "Not for a single second. We stayed right by the fountain until the fire marshal cleared the building.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara stayed with Beatrix by the fountain during the entire alarm."
+            },
+            {
+              "id": "s3_r1_b",
+              "question": "Did you speak with Julian before the evening rehearsal?",
+              "answer": "He called me into his office at 9:15 PM to review the audit reports, but everything was in order.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian reviewed audit reports with Clara at 9:15 PM."
+            },
+            {
+              "id": "s3_r1_c",
+              "question": "Who had access to the master key log tonight?",
+              "answer": "Only me and the front desk receptionist. Although anyone could grab the key off the hook if the desk was unattended.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The master key hangs on an easily accessible hook at the front desk."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s3_r2_a",
+              "question": "Could you hear anything from the upper floors during the alarm?",
+              "answer": "The alarm siren was deafening. It echoed off the marble walls so loudly you couldn't hear footsteps or shouting from the stairs.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The loud alarm siren made it impossible to hear anything from the stairwells."
+            },
+            {
+              "id": "s3_r2_b",
+              "question": "Did you see Dorian in the courtyard during the evacuation?",
+              "answer": "No, I noticed his absence. While everyone else rushed out of the building, Dorian was nowhere in sight.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Clara confirms Dorian was missing from the courtyard evacuation."
+            },
+            {
+              "id": "s3_r2_c",
+              "question": "Why was a financial ledger found torn in your wastebasket?",
+              "answer": "Just old travel expense sheets from last season that needed discarding. Nothing suspicious.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara claims torn ledger pages were just old travel expenses."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s3_r3_a",
+              "question": "Who held the spare key to the penthouse balcony?",
+              "answer": "Julian kept a duplicate balcony key inside his desk drawer, but Dorian always knew where it was hidden.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Dorian knew where Julian kept the spare balcony key."
+            },
+            {
+              "id": "s3_r3_b",
+              "question": "Did Beatrix leave the fountain area at all?",
+              "answer": "She tried to walk toward the lobby once, but I pulled her back so we wouldn't lose our spot in the cold.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Beatrix briefly tried to walk toward the lobby during the evacuation."
+            },
+            {
+              "id": "s3_r3_c",
+              "question": "Were you worried about Julian exposing your credentials?",
+              "answer": "Why would he? My credentials are fully certified by the state academy.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Clara denies having any forged credentials."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspect_4",
+      "name": "Marcus Thorne",
+      "role": "Lead Cellist",
+      "relation": "Veteran musician who was slated to retire next season with a pension backed by Julian.",
+      "rounds": [
+        {
+          "round": 1,
+          "options": [
+            {
+              "id": "s4_r1_a",
+              "question": "Where were you when the fire alarm went off?",
+              "answer": "In the basement locker room changing out of my formal tailcoat. I didn't even hear the alarm over the heavy metal doors until 10:14 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus was in the basement locker room during the first few minutes of the alarm."
+            },
+            {
+              "id": "s4_r1_b",
+              "question": "Did Julian support your upcoming retirement pension?",
+              "answer": "Fully. He signed off on my full pension bonus just yesterday afternoon.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Julian approved Marcus's full pension bonus yesterday."
+            },
+            {
+              "id": "s4_r1_c",
+              "question": "Did you notice anyone tampering with the fire alarm box?",
+              "answer": "I saw someone in a dark rehearsal hoodie rushing away from the mezzanine alarm lever right after it started shrieking.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus saw someone in a dark hoodie running from the mezzanine alarm lever."
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "options": [
+            {
+              "id": "s4_r2_a",
+              "question": "Did you see Dorian near the basement or stairs around 10:05 PM?",
+              "answer": "He sprinted past the basement stairs carrying a heavy instrument case just before the alarm went off.",
+              "clue_type": "key_clue",
+              "notebook_summary": "Marcus saw Dorian sprinting past the stairs carrying a heavy case before the alarm."
+            },
+            {
+              "id": "s4_r2_b",
+              "question": "Why did you have a bottle of solvent in your cello case?",
+              "answer": "To clean my instrument rosin off the fingerboard! It's standard maintenance gear.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus uses solvent to clean rosin off his cello."
+            },
+            {
+              "id": "s4_r2_c",
+              "question": "Were you on the courtyard during the evacuation?",
+              "answer": "Eventually, yes. I joined the rest of the orchestra by the fountain around 10:15 PM.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus joined the courtyard group by 10:15 PM."
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "options": [
+            {
+              "id": "s4_r3_a",
+              "question": "What did you think of Julian's leadership style?",
+              "answer": "Brilliant conductor, but a tyrant behind closed doors. Everyone walked on eggshells around him.",
+              "clue_type": "red_herring",
+              "notebook_summary": "Marcus acknowledges Julian was a strict tyrant behind closed doors."
+            },
+            {
+              "id": "s4_r3_b",
+              "question": "Did anyone else use the fire escape stairs tonight?",
+              "answer": "Only someone trying to avoid the lobby cameras. The fire escape leads straight up to the penthouse balcony door.",
+              "clue_type": "key_clue",
+              "notebook_summary": "The fire escape provides a camera-free route directly to the penthouse balcony."
+            },
+            {
+              "id": "s4_r3_c",
+              "question": "Did you speak with Beatrix or Clara during the alarm?",
+              "answer": "I saw them standing by the fountain looking freezing and confused when I walked out of the basement.",
+              "clue_type": "alibi_link",
+              "notebook_summary": "Marcus confirms Beatrix and Clara were at the fountain when he arrived outside."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
